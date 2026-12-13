@@ -1,0 +1,27 @@
+# NorthPeak Staffing – Apache config (generated from source/htaccess)
+Options -Indexes
+DirectorySlash Off
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+
+RewriteEngine On
+#__STAGING_GATE__
+
+# CV builder lives in /cv/ (relative asset paths need the trailing slash)
+RewriteRule ^cv$ /cv/ [R=301,L]
+
+# Pretty URLs: /about -> /about/index.html (same URLs as the old site)
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^(.+?)/?$ /$1/index.html [L]
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(webp|svg|woff2|css|js)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

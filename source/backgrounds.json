@@ -1,0 +1,54 @@
+{
+  "_comment": "Background images of Duda rows/columns by element id (same ids across languages). Values are original CDN file names; build resolves them to optimized files.",
+  "by_page": {
+    "home": {
+      "1110185042": "pexels-photo-4921154-26b2fffe-e9f1dc01.jpeg",
+      "1652738513": "man_wearing_red_hat_on_rooftop.jpg",
+      "1968577961": "20250730_1912_Panoramatick-C3-A1-zimn-C3-AD-krajina_remix_01k1e4xrxzfvdsadt3g3q3f7h6_LE_upscale_balanced_x4-1920w.jpg"
+    },
+    "home:de-at": {
+      "1968577961": "20250730_1955_Windmills-at-Sunrise_remix_01k1e7c17sf1hs7wk59s1mactt_LE_upscale_balanced_x4-1920w.jpg"
+    },
+    "about": {
+      "1188551301": "ChatGPT+Image+Jul+14-+2026+at+09_20_58+PM-2880w.png",
+      "1347238644": "IMG-20231218-WA0001-2880w.png",
+      "1903411788": "ChatGPT+Image+Jul+14-+2026+at+01_06_59+PM.png"
+    },
+    "contact": {
+      "1858649083": "20250801_2250_Embracing+Diversity+Together_remix_01k1kp7tbcf919yztpy7srvdfg-2880w.png"
+    },
+    "reception": {
+      "1869744900": "Bell-0d2fe449-2880w.png"
+    },
+    "housekeeping-and-technician": {
+      "1869744900": "smiling-chambermaid-opening-curtains-room-29ed9083-2880w.jpg"
+    },
+    "kitchen": {
+      "1869744900": "ChatGPT+Image+Jul+17-+2025+at+11_23_52+AM-2880w.png"
+    },
+    "servis": {
+      "1869744900": "cheerful-asian-girl-barista-bartender-counter-raising-arm-waving-clients-processing-2880w.jpg"
+    },
+    "specialities": {
+      "1869980933": "photo-1569864358642-9d1684040f43-2880w.jpg",
+      "1516774812": "photo-1569864358642-9d1684040f43-2880w.jpg"
+    },
+    "our-services-for-employers": {
+      "1192737174": "ChatGPT+Image+Jul+12-+2026+at+09_23_48+PM-2880w.png",
+      "1363381629": "ChatGPT+Image+Jul+12-+2026+at+08_58_48+PM-2880w.png",
+      "1486738290": "ChatGPT+Image+Jul+12-+2026+at+09_02_09+PM-2880w.png",
+      "1900443754": "banner.png"
+    },
+    "blog": {
+      "1662811305": "e20120c3-0ff1-4d9b-b99e-0cf35ea7662d.png"
+    },
+    "post": {
+      "1325247579": "photo-1545377446-446f9f6bd95b-2880w.jpg"
+    }
+  },
+  "dark": {
+    "1070161153": "#062840",
+    "1044626977": "#000000",
+    "1516774812": "#000000"
+  }
+}
