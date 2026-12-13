@@ -196,6 +196,8 @@ def widget(el, ctx):
         if 'postArticle' in cls:
             return '<!--BLOGLIST-->'
         return ''
+    if el.find(class_='postArticle') or el.find(class_='dmBlogSearch'):
+        return '<!--BLOGLIST-->'
     imgs = el.find_all('img') if el.name != 'img' else [el]
     if imgs and not el.find(class_='dmNewParagraph'):
         res = []
