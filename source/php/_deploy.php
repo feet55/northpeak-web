@@ -5,7 +5,7 @@
  * Call:  https://<host>/_deploy.php?run=1
  * - clones / updates the repo into ../.repo (shallow)
  * - copies repo/site/* into this folder, removes files that no longer exist
- * - keeps: cv (CV builder link), .well-known, anything listed in $KEEP
+ * - keeps: .well-known and anything listed in $KEEP
  * - on the staging host (new.*) it inserts the password gate into .htaccess
  */
 declare(strict_types=1);
@@ -19,7 +19,7 @@ $ROOT     = __DIR__;                       // web root of this host
 $BASE     = dirname($ROOT);                // /northpeakstaffing.com
 $REPO     = $BASE . '/.repo';
 $STATE    = $BASE . '/.deploy';
-$KEEP     = ['cv', '.well-known', '.user.ini'];
+$KEEP     = ['.well-known', '.user.ini'];
 $STAGING  = str_starts_with(strtolower($_SERVER['HTTP_HOST'] ?? ''), 'new.');
 
 if (($_GET['run'] ?? '') !== '1') { echo "NorthPeak deploy. Use ?run=1\n"; exit; }
@@ -81,20 +81,14 @@ try {
     $seen = [];
     $copied = copy_tree("$REPO/site", $ROOT, $seen);
     // deploy + gate scripts come from repo/source/php
-    foreach (['_deploy.php', '_gate.php'] as $f) {
+    foreach (['_deploy.php', '_gate.php', '_cv.php'] as $f) {
         $s = "$REPO/source/php/$f";
         if (is_file($s)) { copy($s, "$ROOT/$f"); $seen[$f] = true; }
     }
     $removed = prune($ROOT, $seen, $KEEP);
 
-    // CV builder: same code as cv.northpeakstaffing.com
-    $cv = "$ROOT/cv";
-    if (!file_exists($cv) && !is_link($cv)) {
-        $ok = @symlink('../cv', $cv);
-        echo "cv symlink: " . ($ok ? 'created' : 'FAILED') . "\n";
-    } else {
-        echo "cv: " . (is_link($cv) ? 'symlink -> ' . readlink($cv) : 'directory') . "\n";
-    }
+    // CV builder is served by _cv.php straight from ../cv (see .htaccess); remove old symlink if any
+    if (is_link("$ROOT/cv")) @unlink("$ROOT/cv");
 
     // .htaccess – staging gate
     $ht = @file_get_contents("$ROOT/.htaccess") ?: '';

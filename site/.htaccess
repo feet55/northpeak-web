@@ -9,6 +9,7 @@ RewriteEngine On
 
 # CV builder lives in /cv/ (relative asset paths need the trailing slash)
 RewriteRule ^cv$ /cv/ [R=301,L]
+RewriteRule ^cv/(.*)$ /_cv.php?__cvp=$1 [L,QSA,B]
 
 # Pretty URLs: /about -> /about/index.html (same URLs as the old site)
 RewriteCond %{REQUEST_FILENAME} -d
