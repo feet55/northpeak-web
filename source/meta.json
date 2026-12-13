@@ -23,240 +23,240 @@
   "about": {
    "en": {
     "path": "/about",
-    "title": "NorthPeak Staffing | Our Story & Hospitality Experience",
-    "desc": "Discover the story behind NorthPeak Staffing and how more than 15 years of hands-on hospitality experience shaped our practical approach to recruitment.",
+    "title": "About Us – Our Story & Hospitality Experience | NorthPeak Staffing",
+    "desc": "The story behind NorthPeak Staffing: 15+ years of hands-on hospitality experience in Europe and New Zealand shaped our practical, personal approach to recruitment.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/about",
-    "title": "NorthPeak Staffing | Our Story & Hospitality Experience",
-    "desc": "Discover the story behind NorthPeak Staffing and how more than 15 years of hands-on hospitality experience shaped our practical approach to recruitment.",
+    "title": "O nás – náš příběh a zkušenosti z hotelnictví | NorthPeak Staffing",
+    "desc": "Příběh NorthPeak Staffing: více než 15 let praxe v hotelnictví v Evropě a na Novém Zélandu formuje náš osobní a praktický přístup k náboru.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/about",
-    "title": "Über uns | NorthPeak Staffing",
-    "desc": "Erfahren Sie mehr über NorthPeak Staffing, unsere Erfahrung in Hotellerie und Gastronomie und unseren persönlichen Ansatz bei der Personalvermittlung.",
+    "title": "Über uns – unsere Geschichte & Erfahrung | NorthPeak Staffing",
+    "desc": "Die Geschichte von NorthPeak Staffing: über 15 Jahre Praxis in Hotellerie und Gastronomie in Europa und Neuseeland prägen unseren persönlichen Ansatz in der Personalvermittlung.",
     "og": "symbol.webp"
    }
   },
   "specialities": {
    "en": {
     "path": "/specialities",
-    "title": "Work Abroad with Us | NorthPeak Staffing",
-    "desc": "xplore seasonal jobs in top hotels and restaurants. We’ll guide you through the whole process — from application to arrival. Let’s grow together.",
+    "title": "Hospitality Jobs Abroad with Accommodation | NorthPeak Staffing",
+    "desc": "Explore seasonal jobs in hotels, restaurants and on river cruise ships in Austria, Germany and the Netherlands. We guide you from application to arrival.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/specialities",
-    "title": "Work Abroad with Us | NorthPeak Staffing",
-    "desc": "xplore seasonal jobs in top hotels and restaurants. We’ll guide you through the whole process — from application to arrival. Let’s grow together.",
+    "title": "Práce v hotelnictví v zahraničí s ubytováním | NorthPeak Staffing",
+    "desc": "Sezónní práce v hotelech, restauracích a na říčních lodích v Rakousku, Německu a Nizozemsku. Provedeme vás celým procesem – od přihlášky po nástup.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/specialities",
-    "title": "Jobs & Saisonstellen in Europa | NorthPeak",
-    "desc": "Entdecke aktuelle Jobs in Hotellerie und Gastronomie in Österreich, Deutschland und Europa. Saisonstellen mit Unterkunft und fairen Bedingungen.",
+    "title": "Jobs in Hotellerie & Gastronomie mit Unterkunft | NorthPeak Staffing",
+    "desc": "Saisonstellen in Hotels, Restaurants und auf Flusskreuzfahrtschiffen in Österreich, Deutschland und den Niederlanden – mit Unterkunft und Begleitung von der Bewerbung bis zum Start.",
     "og": "symbol.webp"
    }
   },
   "our-services-for-employers": {
    "en": {
     "path": "/our-services-for-employers",
-    "title": "Hire Staff Easily | NorthPeak for Employers",
-    "desc": "Don’t waste money on job ads. We bring you people, not profiles — ready to work and grow with you.",
+    "title": "Hospitality Staff for Hotels & Restaurants | NorthPeak for Employers",
+    "desc": "Qualified seasonal and long-term staff for hotels and restaurants in Austria, Germany and Europe. Careful pre-selection, verified candidates, 14-day replacement guarantee.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/our-services-for-employers",
-    "title": "Hire Staff Easily | NorthPeak for Employers",
-    "desc": "Don’t waste money on job ads. We bring you people, not profiles — ready to work and grow with you.",
+    "title": "Personál pro hotely a restaurace | NorthPeak pro zaměstnavatele",
+    "desc": "Kvalifikovaný sezónní i dlouhodobý personál pro hotely a restaurace v Rakousku, Německu a Evropě. Pečlivý předvýběr, ověření kandidáti, 14denní garance náhrady.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/our-services-for-employers",
-    "title": "Personal für Hotels & Gastronomie | NorthPeak",
-    "desc": "Finden Sie qualifiziertes Personal für Hotels und Gastronomie in Österreich, Deutschland und Europa. Persönliche Vermittlung mit Branchenkenntnis.",
+    "title": "Personal für Hotellerie & Gastronomie | NorthPeak für Arbeitgeber",
+    "desc": "Qualifiziertes Saison- und Dauerpersonal für Hotels und Restaurants in Österreich, Deutschland und Europa. Sorgfältige Vorauswahl, geprüfte Bewerber, 14 Tage Ersatzgarantie.",
     "og": "symbol.webp"
    }
   },
   "contact": {
    "en": {
     "path": "/contact",
-    "title": "Get in Touch | NorthPeak Staffing",
-    "desc": "We’d love to hear from you. Contact us for job opportunities, hiring help, or just to connect.",
+    "title": "Contact | NorthPeak Staffing",
+    "desc": "Get in touch with NorthPeak Staffing about hospitality jobs abroad or staffing for your hotel or restaurant. Phone +420 773 233 229, info@northpeakstaffing.com.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/contact",
-    "title": "Get in Touch | NorthPeak Staffing",
-    "desc": "We’d love to hear from you. Contact us for job opportunities, hiring help, or just to connect.",
+    "title": "Kontakt | NorthPeak Staffing",
+    "desc": "Ozvěte se nám kvůli práci v hotelnictví v zahraničí nebo personálu pro váš hotel či restauraci. Telefon +420 773 233 229, info@northpeakstaffing.com.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/contact",
-    "title": "Kontakt | NorthPeak Staffing Europa",
-    "desc": "Kontaktieren Sie NorthPeak Staffing für Personalvermittlung, Saisonpersonal und Jobs in Hotellerie und Gastronomie in Österreich, Deutschland und Europa.",
+    "title": "Kontakt | NorthPeak Staffing",
+    "desc": "Kontaktieren Sie NorthPeak Staffing zu Jobs in Hotellerie und Gastronomie im Ausland oder zu Personal für Ihren Betrieb. Telefon +420 773 233 229, info@northpeakstaffing.com.",
     "og": "symbol.webp"
    }
   },
   "build-your-cv": {
    "en": {
     "path": "/build-your-cv",
-    "title": "Hospitality CV Builder | Northpeak Staffing",
-    "desc": "Create a professional CV for seasonal hospitality jobs. Use our free builder to showcase your skills & apply confidently!",
+    "title": "Free Hospitality CV Builder | NorthPeak Staffing",
+    "desc": "Create a professional CV for hotel and restaurant jobs in minutes. Free, no registration, in English and German – download a finished PDF.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/build-your-cv",
-    "title": "Hospitality CV Builder | Northpeak Staffing",
-    "desc": "Create a professional CV for seasonal hospitality jobs. Use our free builder to showcase your skills & apply confidently!",
+    "title": "Vytvořte si životopis zdarma – CV Builder | NorthPeak Staffing",
+    "desc": "Profesionální životopis pro práci v hotelech a restauracích za pár minut. Zdarma, bez registrace, v angličtině i němčině – hotové PDF ke stažení.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/build-your-cv",
-    "title": "Hospitality CV Builder | Northpeak Staffing",
-    "desc": "Create a professional CV for seasonal hospitality jobs. Use our free builder to showcase your skills & apply confidently!",
+    "title": "Lebenslauf kostenlos erstellen – CV Builder | NorthPeak Staffing",
+    "desc": "Erstelle in wenigen Minuten einen professionellen Lebenslauf für Jobs in Hotellerie und Gastronomie. Kostenlos, ohne Registrierung, auf Deutsch und Englisch – als fertiges PDF.",
     "og": "symbol.webp"
    }
   },
   "blog": {
    "en": {
     "path": "/blog",
-    "title": "Seasonal Hospitality Jobs | Northpeak Staffing | AT",
-    "desc": "Find seasonal hospitality jobs in Austria. Get insights on salaries & locations. Start your journey to a rewarding job today!",
+    "title": "Blog – Seasonal Hospitality Jobs in Austria & Europe | NorthPeak Staffing",
+    "desc": "Guides and real stories about seasonal hospitality jobs in Austria and Europe: salaries, best regions, languages and what working abroad is really like.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/blog",
-    "title": "Sezónní práce v pohostinství | Northpeak Staffing | AT",
-    "desc": "Zjistěte, jak najít sezónní práci v pohostinství v Rakousku. Získejte tipy na platy a nejlepší regiony pro práci.",
+    "title": "Blog – sezónní práce v hotelnictví v Rakousku a Evropě | NorthPeak Staffing",
+    "desc": "Průvodci a skutečné příběhy o sezónní práci v hotelnictví v Rakousku a Evropě: platy, nejlepší regiony, jazyky a jaká je práce v zahraničí doopravdy.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/blog",
-    "title": "Saisonjobs im Gastgewerbe | Northpeak Staffing | AT",
-    "desc": "Erfahren Sie alles über Saisonjobs im Gastgewerbe. Holen Sie sich Tipps zu Gehältern, besten Arbeitsorten und wie Sie einen Job im Ausland finden.",
+    "title": "Blog – Saisonjobs in Hotellerie & Gastronomie | NorthPeak Staffing",
+    "desc": "Ratgeber und Erfahrungsberichte zu Saisonjobs in Österreich und Europa: Gehälter, die besten Regionen, Sprachen und wie die Arbeit im Ausland wirklich ist.",
     "og": "symbol.webp"
    }
   },
   "kitchen": {
    "en": {
     "path": "/kitchen",
-    "title": "Kitchen Staff for Hotels | NorthPeak Staffing",
-    "desc": "We supply hotels and restaurants with skilled kitchen staff. Reliable chefs, assistants, and seasonal workers across Austria and Germany.",
+    "title": "Kitchen Jobs Abroad – Chef, Commis, Kitchen Helper | NorthPeak Staffing",
+    "desc": "Seasonal kitchen jobs in hotels and restaurants in Austria and Germany: Chef de Partie, Commis de Cuisine and kitchen helpers. Accommodation and meals included.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/kitchen",
-    "title": "Práce v kuchyni | Northpeak Staffing | DACH",
-    "desc": "Hledáme šéfkuchaře a commis de cuisine pro sezónní pozice. Nabízíme atraktivní plat a benefity. Připojte se k našemu týmu!",
+    "title": "Práce v kuchyni v zahraničí – kuchař, commis, pomocná síla | NorthPeak Staffing",
+    "desc": "Sezónní práce v kuchyni hotelů a restaurací v Rakousku a Německu: Chef de Partie, Commis de Cuisine i pomocné síly. Ubytování a strava zdarma.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/kitchen",
-    "title": "Küchenjobs | Northpeak Staffing | DACH",
-    "desc": "Finde Küchenjobs in der saisonalen Gastronomie! Wir suchen Köche & Commis de Cuisine für unvergessliche kulinarische Erlebnisse.",
+    "title": "Küchenjobs – Koch, Commis, Küchenhilfe | NorthPeak Staffing",
+    "desc": "Saisonjobs in der Küche von Hotels und Restaurants in Österreich und Deutschland: Chef de Partie, Commis de Cuisine und Küchenhilfen. Unterkunft und Verpflegung inklusive.",
     "og": "symbol.webp"
    }
   },
   "reception": {
    "en": {
     "path": "/reception",
-    "title": "Hotel Reception Staff | NorthPeak Staffing",
-    "desc": "We provide hotels with experienced reception staff. Friendly, multilingual front desk professionals for seasonal placements in Austria and Germany.",
+    "title": "Hotel Receptionist Jobs Abroad | NorthPeak Staffing",
+    "desc": "Seasonal front office and reception jobs in hotels in Austria and Germany. Net salary €1,850–2,500, free accommodation and meals.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/reception",
-    "title": "Sezónní recepční v pohostinství | Northpeak Staffing |",
-    "desc": "Hledáme recepční pro sezónní práci v pohostinství. Nabízíme plat 1 850 – 2 500 €, ubytování a stravu zdarma. Přihlaste se nyní!",
+    "title": "Práce na recepci hotelu v zahraničí | NorthPeak Staffing",
+    "desc": "Sezónní práce na recepci a ve front office hotelů v Rakousku a Německu. Čistá mzda 1 850–2 500 €, ubytování a strava zdarma.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/reception",
-    "title": "saisonalen Gastgewerbe | Northpeak Staffing | DACH",
-    "desc": "Werde Rezeptionist:in in den Alpen. Genieße ein attraktives Gehalt, kostenlose Unterkunft & Verpflegung. Jetzt bewerben!",
+    "title": "Jobs an der Hotelrezeption | NorthPeak Staffing",
+    "desc": "Saisonjobs an der Rezeption und im Front Office von Hotels in Österreich und Deutschland. Netto 1.850–2.500 €, kostenlose Unterkunft und Verpflegung.",
     "og": "symbol.webp"
    }
   },
   "servis": {
    "en": {
     "path": "/servis",
-    "title": "Seasonal Staffing for Hotels | NorthPeak Agency",
-    "desc": "We connect hotels with reliable seasonal staff. Fast, efficient, and tailored staffing solutions for the hospitality industry across Europe.",
+    "title": "Service & Bar Jobs Abroad – Waiter, Bartender, F&B | NorthPeak Staffing",
+    "desc": "Seasonal service and bar jobs in hotels in Austria and Germany: Chef de Rang, Commis de Rang, bartender and F&B manager. Accommodation and meals included.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/servis",
-    "title": "Práce v servisu v hotelu – číšník, barman, F&B manager",
-    "desc": "Hledáme zkušené i začínající pracovníky do servisu v hotelu. Číšník, barman nebo F&amp;B manager – stabilní práce a skvělý tým čekají na tebe.",
+    "title": "Práce v servisu a na baru – číšník, barman, F&B manager | NorthPeak Staffing",
+    "desc": "Sezónní práce v servisu a na baru hotelů v Rakousku a Německu: Chef de Rang, Commis de Rang, barman i F&B manager. Ubytování a strava zdarma.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/servis",
-    "title": "Externe Rekrutierung | Northpeak Staffing | Alpen",
-    "desc": "Wir rekrutieren für saisonale Gastronomiejobs. Bewerben Sie sich jetzt für Chef de Rang oder Commis de Rang!",
+    "title": "Jobs im Service & an der Bar – Kellner, Barkeeper, F&B | NorthPeak Staffing",
+    "desc": "Saisonjobs im Service und an der Bar in Hotels in Österreich und Deutschland: Chef de Rang, Commis de Rang, Barkeeper und F&B Manager. Unterkunft und Verpflegung inklusive.",
     "og": "symbol.webp"
    }
   },
   "housekeeping-and-technician": {
    "en": {
     "path": "/housekeeping-and-technician",
-    "title": "Housekeepers & Technicians | NorthPeak Staffing",
-    "desc": "We provide hotels with skilled housekeepers and technicians. Reliable, fast, and seasonal staffing solutions across Austria and Germany.",
+    "title": "Housekeeping & Hotel Technician Jobs | NorthPeak Staffing",
+    "desc": "Seasonal jobs for room attendants, housekeepers and hotel technicians in Austria and Germany. Accommodation and meals included.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/housekeeping-and-technician",
-    "title": "Housekeeping a technik v hotelu | NorthPeak",
-    "desc": "Práce housekeeping a technik v hotelu. Hledáme pracovníky pro úklid a hotelovou údržbu s možností růstu.",
+    "title": "Práce v housekeepingu a údržbě hotelu | NorthPeak Staffing",
+    "desc": "Sezónní práce pro pokojské, úklid a hotelové techniky v Rakousku a Německu. Ubytování a strava zdarma.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/housekeeping-and-technician",
-    "title": "Housekeeping & Hausmeister | Northpeak Staffing | DACH",
-    "desc": "Suchen Sie Jobs im Housekeeping & als Hausmeister? Bewerben Sie sich für spannende Stellen in den Alpen mit attraktivem Gehalt und Unterkunft!",
+    "title": "Jobs im Housekeeping & in der Haustechnik | NorthPeak Staffing",
+    "desc": "Saisonjobs als Zimmermädchen, im Housekeeping und in der Haustechnik in Österreich und Deutschland. Unterkunft und Verpflegung inklusive.",
     "og": "symbol.webp"
    }
   },
   "privacy-policy": {
    "en": {
     "path": "/privacy-policy",
-    "title": "Privacy Policy | How We Use Your Data",
-    "desc": "Learn how we collect, store, and use your personal data. We value your privacy and comply with all relevant data protection regulations.",
+    "title": "Privacy Policy | NorthPeak Staffing",
+    "desc": "How NorthPeak Staffing collects, stores and uses personal data, and your rights under the GDPR.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/privacy-policy",
-    "title": "Privacy Policy | How We Use Your Data",
-    "desc": "Learn how we collect, store, and use your personal data. We value your privacy and comply with all relevant data protection regulations.",
+    "title": "Ochrana osobních údajů (GDPR) | NorthPeak Staffing",
+    "desc": "Jak NorthPeak Staffing shromažďuje, uchovává a zpracovává osobní údaje a jaká máte práva podle GDPR.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/privacy-policy",
-    "title": "Datenschutz | NorthPeak Staffing",
-    "desc": "Informationen zum Datenschutz bei NorthPeak Staffing: Verarbeitung personenbezogener Daten, Ihre Rechte und Kontaktmöglichkeiten gemäß DSGVO.",
+    "title": "Datenschutzerklärung | NorthPeak Staffing",
+    "desc": "Wie NorthPeak Staffing personenbezogene Daten erhebt, speichert und verarbeitet und welche Rechte Sie gemäß DSGVO haben.",
     "og": "symbol.webp"
    }
   },
   "terms": {
    "en": {
     "path": "/terms---conditions",
-    "title": "Terms and conditions",
-    "desc": "Review our Terms & Conditions for recruitment services. Understand client responsibilities & placement fees. Contact us for details.",
+    "title": "Terms & Conditions | NorthPeak Staffing",
+    "desc": "Terms and conditions of the recruitment partnership with NorthPeak Staffing: services, placement fees, replacement policy and client responsibilities.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/terms-conditions",
-    "title": "Obchodní podmínky náboru | Northpeak Staffing | DACH",
-    "desc": "Seznamte se s obchodními podmínkami Northpeak Staffing pro nábor sezónních pracovníků v pohostinství. Zjistěte více o našich službách.",
+    "title": "Obchodní podmínky | NorthPeak Staffing",
+    "desc": "Obchodní podmínky spolupráce s NorthPeak Staffing při náboru personálu: služby, poplatky za umístění, garance náhrady a povinnosti klienta.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/terms-conditions",
-    "title": "Allgemeine Geschäftsbedingungen | Northpeak Staffing",
-    "desc": "Erfahren Sie mehr über die AGB von Northpeak Staffing für die Personalvermittlung in der Gastronomie. Kontaktieren Sie uns für Details!",
+    "title": "Allgemeine Geschäftsbedingungen | NorthPeak Staffing",
+    "desc": "AGB der Personalvermittlung von NorthPeak Staffing: Leistungen, Vermittlungsgebühren, Ersatzregelung und Pflichten des Auftraggebers.",
     "og": "symbol.webp"
    }
   }

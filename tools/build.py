@@ -38,71 +38,16 @@ SOCIAL = [
     ('WhatsApp', 'https://wa.me/420773233229', 'M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.8 9.8 0 1 1 8.31 4.6zM20.4 3.6A11.8 11.8 0 0 0 1.82 17.82L.1 24l6.33-1.66a11.8 11.8 0 0 0 5.62 1.43h.01c6.51 0 11.81-5.3 11.81-11.81 0-3.16-1.23-6.12-3.47-8.36z'),
 ]
 
-TPL = r"""<!DOCTYPE html>
-<html lang="{{ t.html_lang }}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ title }}</title>
-<meta name="description" content="{{ desc }}">
-{% if staging %}<meta name="robots" content="noindex, nofollow">{% endif %}
-<link rel="canonical" href="{{ base }}{{ path }}">
-{% for l, p in alternates %}<link rel="alternate" hreflang="{{ l }}" href="{{ base }}{{ p }}">
-{% endfor %}<meta property="og:title" content="{{ title }}">
-<meta property="og:description" content="{{ desc }}">
-<meta property="og:type" content="{{ 'article' if post else 'website' }}">
-<meta property="og:url" content="{{ base }}{{ path }}">
-{% if og %}<meta property="og:image" content="{{ base }}/assets/img/{{ og }}">{% endif %}
-<link rel="icon" href="/assets/img/symbol.webp" type="image/webp">
-<link rel="preload" href="/assets/fonts/alice-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v={{ ver }}">
-</head>
-<body class="pg-{{ key }}{% if legal %} legal{% endif %}">
-<a class="skip" href="#main">{{ t.skip }}</a>
-<header class="hdr"><div class="in">
-  <a class="logo" href="{{ home }}" aria-label="NorthPeak Staffing"><img src="/assets/img/nobgcolor.svg" alt="NorthPeak Staffing – We grow together" width="101" height="64"></a>
-  <button class="burger" aria-expanded="false" aria-controls="nav">☰ {{ t.menu }}</button>
-  <nav class="nav" id="nav">
-    {% for k, label in t.nav %}<a href="{{ link(k) }}"{% if k == key %} aria-current="page"{% endif %}>{{ label }}</a>
-    {% endfor %}<a class="cta" href="{{ link('request') }}"{% if key == 'request' %} aria-current="page"{% endif %}>{{ t.cta }}</a>
-    <span class="langs">{% for l, href in switch %}<a href="{{ href }}" hreflang="{{ L[l].html_lang }}" lang="{{ L[l].html_lang }}" title="{{ L[l].lang_name }}"{% if l == lang %} aria-current="true"{% endif %}>{{ 'de' if l == 'de' else l }}</a>{% endfor %}</span>
-  </nav>
-</div></header>
-<main id="main">
-{{ body }}
-</main>
-<footer class="ftr"><div class="wrap">
-  <div class="cols">
-    <div class="brand">
-      <img src="/assets/img/nobgcolor.svg" alt="NorthPeak Staffing" width="111" height="70" loading="lazy">
-      <div><strong style="color:#fff">NorthPeak Staffing s.r.o.</strong><br>{{ t.company_reg }}<br>{{ t.company_id }}<br>{{ t.address }}</div>
-    </div>
-    <div>
-      <h4>NorthPeak</h4>
-      <ul>{% for k, label in t.footer_links %}<li><a href="{{ link(k) }}">{{ label }}</a></li>{% endfor %}</ul>
-    </div>
-    <div>
-      <h4>{{ t.follow }}</h4>
-      <ul>
-        <li><a href="tel:+420773233229">+420 773 233 229</a></li>
-        <li><a href="mailto:info@northpeakstaffing.com">info@northpeakstaffing.com</a></li>
-      </ul>
-      <div class="social">{% for name, href, path in social %}<a href="{{ href }}" target="_blank" rel="noopener" aria-label="{{ name }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ path }}"/></svg></a>{% endfor %}</div>
-    </div>
-  </div>
-  <div class="bottom"><span>© {{ year }} NorthPeak Staffing s.r.o. {{ t.all_rights }}</span><span>We grow together</span></div>
-</div></footer>
-<script>
-(function(){var b=document.querySelector('.burger'),n=document.getElementById('nav');
-b&&b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});})();
-</script>
-</body>
-</html>
-"""
 
-env = Environment(loader=BaseLoader(), autoescape=False)
-tpl = env.from_string(TPL)
+from jinja2 import FileSystemLoader
+env = Environment(loader=FileSystemLoader(os.path.join(SRC, 'templates')), autoescape=False)
+tpl = env.get_template('base.html')
+home_tpl = env.get_template('home.html')
+HOME = json.load(open(os.path.join(SRC, 'home.json')))
 VER = datetime.datetime.utcnow().strftime('%Y%m%d%H%M')
+
+SOCIAL = [x for x in SOCIAL if x[0] in ('WhatsApp', 'Instagram', 'LinkedIn')]
+SOCIAL.sort(key=lambda x: ['WhatsApp', 'Instagram', 'LinkedIn'].index(x[0]))
 
 def esc(s):
     return html.escape(s or '', quote=True)
@@ -130,13 +75,36 @@ def post_cards(lang, exclude=None, limit=None):
             break
     return '<div class="posts">' + ''.join(cards) + '</div>'
 
-def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=None, post=False, legal=False):
+def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=None, post=False, legal=False, jsonld=None):
     t = i18n[lang]
+    h = HOME[lang]
     link = lambda k: page_path(k, lang)
+    body = body.replace('class="grid"', 'class="cgrid"')
+    nav = [(k, h['nav'][k2]) for k, k2 in (('positions', 'positions'), ('process', 'process'), ('employers', 'employers'),
+                                              ('cv-builder', 'cv'), ('about', 'about'), ('blog', 'blog'))]
     return tpl.render(t=t, L=i18n, lang=lang, key=key, body=body, title=esc(title), desc=esc(desc), path=path,
                       og=og, alternates=alternates or [], switch=switch or [], post=post, legal=legal,
                       link=link, home=link('home'), social=SOCIAL, staging=STAGING, base=BASE_URL, ver=VER,
-                      year=datetime.date.today().year)
+                      year=datetime.date.today().year, nav=nav, links=HOME['links'], cta_jobs=h['cta_jobs'],
+                      jsonld=jsonld)
+
+def home_body(lang):
+    h = HOME[lang]
+    posts = []
+    for slug in HOME['blog']:
+        m = meta['posts'][slug]
+        posts.append({'slug': slug, 'thumb': m.get('thumb') or m.get('og'), 'title': m.get('list_title') or m['title'],
+                      'teaser': m.get('teaser') or m['desc'], 'badge': {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]})
+    return home_tpl.render(h=h, t=i18n[lang], img=HOME['images'], depts=HOME['departments'], links=HOME['links'],
+                           link=lambda k: page_path(k, lang), posts=posts, form_url=FORM_URL)
+
+ORG_JSONLD = json.dumps({
+    '@context': 'https://schema.org', '@type': 'EmploymentAgency', 'name': 'NorthPeak Staffing s.r.o.',
+    'url': BASE_URL, 'logo': BASE_URL + '/assets/img/symbol.webp', 'email': 'info@northpeakstaffing.com',
+    'telephone': '+420773233229', 'vatID': 'CZ23388161',
+    'address': {'@type': 'PostalAddress', 'streetAddress': 'Křepelčí 1019/6', 'addressLocality': 'Brno',
+                'postalCode': '641 00', 'addressCountry': 'CZ'},
+    'sameAs': [x[1] for x in SOCIAL]}, ensure_ascii=False)
 
 def fragment(lang, key):
     return open(os.path.join(SRC, 'pages', lang, key + '.html')).read()
@@ -155,7 +123,8 @@ def build():
             p = os.path.join(OUT, name)
             shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     # assets
-    shutil.copytree(os.path.join(SRC, 'assets', 'css'), os.path.join(OUT, 'assets', 'css'), dirs_exist_ok=True)
+    os.makedirs(os.path.join(OUT, 'assets', 'css'), exist_ok=True)
+    shutil.copytree(os.path.join(SRC, 'assets', 'js'), os.path.join(OUT, 'assets', 'js'), dirs_exist_ok=True)
     urls = []
     LEGAL = {'privacy-policy', 'terms'}
     keys = list(meta['pages'].keys()) + ['request']
@@ -172,6 +141,10 @@ def build():
                         f'<div class="wrap req-alt"><a href="{FORM_URL}" target="_blank" rel="noopener">{t["request_open"]} ↗</a></div>')
                 html_out = render(key, lang, body, f'{t["request_title"]} | NorthPeak Staffing', t['request_desc'], path,
                                   og='offering-2.webp', alternates=alternates, switch=switch)
+            elif key == 'home':
+                h = HOME[lang]
+                html_out = render(key, lang, home_body(lang), h['title'], h['desc'], path, og=HOME['images']['hero'],
+                                  alternates=alternates, switch=switch, jsonld=ORG_JSONLD)
             else:
                 m = meta['pages'][key][lang]
                 body = fix_links(fragment(lang, key), lang)
@@ -228,7 +201,13 @@ def build():
     open(os.path.join(OUT, 'robots.txt'), 'w').write(robots)
     shutil.copy(os.path.join(SRC, 'htaccess'), os.path.join(OUT, '.htaccess'))
     shutil.copy(os.path.join(SRC, '404.html'), os.path.join(OUT, '404.html'))
-    print('built', len(urls), 'pages', 'STAGING' if STAGING else 'PROD')
+    tw = os.path.join(ROOT, 'tools', 'tw')
+    import subprocess
+    subprocess.run(['npx', 'tailwindcss', '-c', 'tailwind.config.js', '-i', os.path.join(SRC, 'assets', 'css', 'input.css'),
+                    '-o', os.path.join(OUT, 'assets', 'css', 'site.css'), '--minify'], cwd=tw, check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    print('built', len(urls), 'pages', 'STAGING' if STAGING else 'PROD',
+          'css', os.path.getsize(os.path.join(OUT, 'assets', 'css', 'site.css')) // 1024, 'kB')
 
 if __name__ == '__main__':
     build()

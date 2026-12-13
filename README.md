@@ -6,9 +6,11 @@ Web **northpeakstaffing.com** – statický web (HTML/CSS) hostovaný na Active2
 - `source/pages/<en|cs|de>/*.html` – obsah stránek (čisté HTML fragmenty), `source/pages/posts/` – články blogu
 - `source/meta.json` – titulky a popisy stránek, data článků
 - `source/i18n.json` – texty menu, patičky a tlačítek ve 3 jazycích
-- `source/assets/css/site.css` – vzhled
+- `source/home.json` – texty úvodní stránky (3 jazyky), pozice a platy, odkazy
+- `source/templates/` – šablony (`base.html` hlavička/patička, `home.html` úvodní stránka)
+- `source/assets/css/input.css` – vzhled (Tailwind; design „Alpine Editorial & Boutique Hospitality“), `source/assets/js/site.js` – menu, modaly, animace
 - `site/` – **sestavený web** (to, co běží na hostingu; negeneruj ručně)
-- `tools/build.py` – sestavení: `python3 tools/build.py`
+- `tools/build.py` – sestavení: `python3 tools/build.py` (poprvé `cd tools/tw && npm install` kvůli Tailwindu)
 - `tools/convert.py` – jednorázový převod ze starého webu (Duda); znovu nespouštět, přepsal by úpravy obsahu
 - `source/php/_deploy.php` – nasazení na hosting, `_gate.php` – heslo na testovací verzi
 

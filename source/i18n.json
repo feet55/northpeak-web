@@ -5,25 +5,65 @@
     "lang_name": "English",
     "flag": "🇬🇧",
     "nav": [
-      ["home", "Home"],
-      ["specialities", "Jobs & Opportunities"],
-      ["about", "About us"],
-      ["contact", "Contact"],
-      ["blog", "Blog"],
-      ["build-your-cv", "Build your CV"]
+      [
+        "home",
+        "Home"
+      ],
+      [
+        "specialities",
+        "Jobs & Opportunities"
+      ],
+      [
+        "about",
+        "About us"
+      ],
+      [
+        "contact",
+        "Contact"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "build-your-cv",
+        "Build your CV"
+      ]
     ],
     "cta": "Hire staff",
     "footer_links": [
-      ["home", "Home"],
-      ["our-services-for-employers", "Our Services for Employers"],
-      ["request", "Recruitment request"],
-      ["blog", "Blog"],
-      ["privacy-policy", "Privacy policy"],
-      ["terms", "Terms & Conditions"]
+      [
+        "about",
+        "About us"
+      ],
+      [
+        "specialities",
+        "Jobs & Opportunities"
+      ],
+      [
+        "our-services-for-employers",
+        "Services for employers"
+      ],
+      [
+        "request",
+        "Staffing request"
+      ],
+      [
+        "build-your-cv",
+        "Build your CV"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "contact",
+        "Contact"
+      ]
     ],
-    "company_reg": "C 145694 registered at the Regional Court in Brno",
+    "company_reg": "Registered at the Regional Court in Brno, file C 145694",
     "company_id": "Company ID: 23388161",
-    "address": "Křepelčí 1019/6, Žebětín, 641 00 Brno, Czechia",
+    "address": "Křepelčí 1019/6, Žebětín, 641 00 Brno, Czech Republic",
     "follow": "Follow us",
     "read_more": "Read more",
     "more_posts": "More articles",
@@ -36,7 +76,13 @@
     "request_desc": "Send a recruitment request to NorthPeak Staffing – seasonal and long-term hospitality staff across Europe.",
     "menu": "Menu",
     "skip": "Skip to content",
-    "back_blog": "Back to blog"
+    "back_blog": "Back to blog",
+    "short": "EN",
+    "og_locale": "en_GB",
+    "footer_claim": "Seasonal and long-term hospitality jobs in Austria, Germany, the Netherlands and on river cruise ships. We grow together.",
+    "contact_h": "Contact",
+    "gdpr": "Privacy policy",
+    "terms": "Terms & Conditions"
   },
   "cs": {
     "html_lang": "cs",
@@ -44,24 +90,67 @@
     "lang_name": "Čeština",
     "flag": "🇨🇿",
     "nav": [
-      ["home", "Domovská stránka"],
-      ["specialities", "Pracovní místa a příležitosti"],
-      ["our-services-for-employers", "Naše služby pro zaměstnavatele"],
-      ["blog", "Blog"],
-      ["about", "O nás"],
-      ["build-your-cv", "Vytvořit životopis"],
-      ["contact", "Kontakt"]
+      [
+        "home",
+        "Domovská stránka"
+      ],
+      [
+        "specialities",
+        "Pracovní místa a příležitosti"
+      ],
+      [
+        "our-services-for-employers",
+        "Naše služby pro zaměstnavatele"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "about",
+        "O nás"
+      ],
+      [
+        "build-your-cv",
+        "Vytvořit životopis"
+      ],
+      [
+        "contact",
+        "Kontakt"
+      ]
     ],
     "cta": "Poptat personál",
     "footer_links": [
-      ["home", "Domovská stránka"],
-      ["our-services-for-employers", "Služby pro zaměstnavatele"],
-      ["request", "Poptávka personálu"],
-      ["blog", "Blog"],
-      ["privacy-policy", "Ochrana osobních údajů"],
-      ["terms", "Obchodní podmínky"]
+      [
+        "about",
+        "O nás"
+      ],
+      [
+        "specialities",
+        "Pracovní místa"
+      ],
+      [
+        "our-services-for-employers",
+        "Služby pro zaměstnavatele"
+      ],
+      [
+        "request",
+        "Poptávka personálu"
+      ],
+      [
+        "build-your-cv",
+        "Vytvořit životopis"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "contact",
+        "Kontakt"
+      ]
     ],
-    "company_reg": "C 145694 vedená u Krajského soudu v Brně",
+    "company_reg": "Zapsaná u Krajského soudu v Brně, sp. zn. C 145694",
     "company_id": "IČO: 23388161",
     "address": "Křepelčí 1019/6, Žebětín, 641 00 Brno",
     "follow": "Sledujte nás",
@@ -76,7 +165,13 @@
     "request_desc": "Pošlete poptávku personálu NorthPeak Staffing – sezónní i dlouhodobí pracovníci do hotelů a restaurací v Evropě.",
     "menu": "Menu",
     "skip": "Přeskočit na obsah",
-    "back_blog": "Zpět na blog"
+    "back_blog": "Zpět na blog",
+    "short": "CZ",
+    "og_locale": "cs_CZ",
+    "footer_claim": "Sezónní i dlouhodobá práce v hotelnictví a gastronomii v Rakousku, Německu, Nizozemsku a na říčních lodích. We grow together.",
+    "contact_h": "Kontakt",
+    "gdpr": "Ochrana osobních údajů (GDPR)",
+    "terms": "Obchodní podmínky"
   },
   "de": {
     "html_lang": "de-AT",
@@ -84,24 +179,67 @@
     "lang_name": "Deutsch",
     "flag": "🇦🇹",
     "nav": [
-      ["home", "Startseite"],
-      ["specialities", "Jobs & Stellenangebote"],
-      ["our-services-for-employers", "Für Arbeitgeber"],
-      ["blog", "Blog"],
-      ["about", "Über uns"],
-      ["build-your-cv", "Lebenslauf erstellen"],
-      ["contact", "Kontakt"]
+      [
+        "home",
+        "Startseite"
+      ],
+      [
+        "specialities",
+        "Jobs & Stellenangebote"
+      ],
+      [
+        "our-services-for-employers",
+        "Für Arbeitgeber"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "about",
+        "Über uns"
+      ],
+      [
+        "build-your-cv",
+        "Lebenslauf erstellen"
+      ],
+      [
+        "contact",
+        "Kontakt"
+      ]
     ],
     "cta": "Personal anfragen",
     "footer_links": [
-      ["home", "Startseite"],
-      ["our-services-for-employers", "Für Arbeitgeber"],
-      ["request", "Personalanfrage"],
-      ["blog", "Blog"],
-      ["privacy-policy", "Datenschutz"],
-      ["terms", "AGB"]
+      [
+        "about",
+        "Über uns"
+      ],
+      [
+        "specialities",
+        "Jobs & Stellenangebote"
+      ],
+      [
+        "our-services-for-employers",
+        "Für Arbeitgeber"
+      ],
+      [
+        "request",
+        "Personalanfrage"
+      ],
+      [
+        "build-your-cv",
+        "Lebenslauf erstellen"
+      ],
+      [
+        "blog",
+        "Blog"
+      ],
+      [
+        "contact",
+        "Kontakt"
+      ]
     ],
-    "company_reg": "C 145694, eingetragen beim Landesgericht Brünn",
+    "company_reg": "Eingetragen beim Landesgericht Brünn, C 145694",
     "company_id": "ID: 23388161",
     "address": "Křepelčí 1019/6, Žebětín, 641 00 Brünn, Tschechien",
     "follow": "Folgen Sie uns",
@@ -116,6 +254,12 @@
     "request_desc": "Senden Sie eine Personalanfrage an NorthPeak Staffing – Saison- und Dauerpersonal für Hotellerie und Gastronomie in Europa.",
     "menu": "Menü",
     "skip": "Zum Inhalt springen",
-    "back_blog": "Zurück zum Blog"
+    "back_blog": "Zurück zum Blog",
+    "short": "DE",
+    "og_locale": "de_AT",
+    "footer_claim": "Saison- und Dauerstellen in Hotellerie und Gastronomie in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen. We grow together.",
+    "contact_h": "Kontakt",
+    "gdpr": "Datenschutz",
+    "terms": "AGB"
   }
 }

@@ -269,6 +269,10 @@ def convert(raw_html, page_key, lang):
     return out
 
 def main():
+    import sys
+    if os.path.exists(os.path.join(SRC, 'meta.json')) and '--force' not in sys.argv:
+        sys.exit('source/meta.json already exists – the content has been edited since the conversion. '
+                 'Re-running would overwrite it. Use --force only if you really want to start over.')
     pages_dir = os.path.join(SRC, 'pages')
     meta = {'pages': {}, 'posts': {}}
     for lang in LANGS:
