@@ -1,6 +1,6 @@
 {# ============ HERO ============ #}
 <section id="top" class="relative isolate overflow-hidden">
-  <img src="/assets/img/{{ img.hero }}" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
+  <img src="/assets/img/{{ img.hero }}" alt="{{ h.alts.hero }}" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
   <div class="absolute inset-0 -z-10 bg-gradient-to-b from-navy/75 via-navy/55 to-navy/85"></div>
   <div class="container-x pb-14 pt-20 sm:pt-28 lg:pb-20 lg:pt-36">
     <p class="reveal inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-white backdrop-blur sm:text-sm">
@@ -38,7 +38,7 @@
       {% for key, dep in depts.items() %}
       <button type="button" class="dept-card reveal group" data-modal="role-{{ key }}" aria-haspopup="dialog">
         <span class="relative block aspect-[4/3] overflow-hidden rounded-3xl sm:aspect-[4/5]">
-          <img src="/assets/img/{{ img[key] }}" alt="" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+          <img src="/assets/img/{{ img[key] }}" alt="{{ h.alts[key] }}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
           <span class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/20 to-transparent"></span>
           <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3.5 py-1.5 text-xs font-bold text-navy shadow-card">{{ dep.salary }} <span class="font-medium text-slateMuted">{{ h.positions.net }}</span></span>
           <span class="absolute inset-x-0 bottom-0 p-6 text-left text-white">
@@ -58,7 +58,7 @@
 <dialog id="role-{{ key }}" class="modal" aria-labelledby="role-{{ key }}-h">
   <div class="modal-box">
     <div class="relative h-40 overflow-hidden sm:h-48">
-      <img src="/assets/img/{{ img[key] }}" alt="" class="h-full w-full object-cover" loading="lazy">
+      <img src="/assets/img/{{ img[key] }}" alt="{{ h.alts[key] }}" class="h-full w-full object-cover" loading="lazy">
       <div class="absolute inset-0 bg-gradient-to-t from-navy/90 to-navy/10"></div>
       <h3 id="role-{{ key }}-h" class="absolute bottom-5 left-6 font-serif text-3xl font-semibold text-white">{{ h.positions.names[key] }}</h3>
       <button type="button" class="modal-close" data-close aria-label="{{ h.positions.close }}">✕</button>
@@ -77,7 +77,8 @@
       <ul class="mt-3 flex flex-wrap gap-2">{% for b in h.positions.benefits %}<li class="rounded-full bg-ice px-3.5 py-1.5 text-sm font-medium">{{ b }}</li>{% endfor %}</ul>
       <p class="mt-5 text-xs text-slateMuted">{{ h.positions.modal_note }}</p>
       <div class="mt-7 flex flex-col gap-3 sm:flex-row">
-        <a href="{{ links.jobs }}" target="_blank" rel="noopener" class="btn-copper justify-center">{{ h.positions.modal_cta }} <span aria-hidden="true">↗</span></a>
+        <a href="{{ links.talent_pool }}" target="_blank" rel="noopener" class="btn-copper justify-center">{{ h.process.banner_cta }} <span aria-hidden="true">↗</span></a>
+        <a href="{{ links.jobs }}" target="_blank" rel="noopener" class="btn-outline justify-center">{{ h.positions.modal_cta }} <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
@@ -105,7 +106,7 @@
         <span class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white text-xl shadow-card" aria-hidden="true">⏱</span>
         <div><h3 class="font-serif text-2xl font-semibold">{{ h.process.banner_h }}</h3><p class="mt-1.5 max-w-xl text-slateMuted">{{ h.process.banner_p }}</p></div>
       </div>
-      <a href="{{ links.talent_pool }}" target="_blank" rel="noopener" class="btn-navy shrink-0">{{ h.process.banner_cta }} <span aria-hidden="true">↗</span></a>
+      <a href="{{ links.talent_pool }}" target="_blank" rel="noopener" class="btn-copper btn-lg shrink-0">{{ h.process.banner_cta }} <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
@@ -226,7 +227,7 @@
     <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {% for p in posts %}
       <a href="/{{ p.slug }}" class="reveal group flex flex-col overflow-hidden rounded-3xl border border-borderSubtle bg-white shadow-card transition hover:-translate-y-1 hover:shadow-elevated">
-        <div class="aspect-[16/10] overflow-hidden"><img src="/assets/img/{{ p.thumb }}" alt="" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></div>
+        <div class="aspect-[16/10] overflow-hidden"><img src="/assets/img/{{ p.thumb }}" alt="{{ p.title }}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></div>
         <div class="flex flex-1 flex-col p-6">
           <div class="flex items-center gap-2 text-xs font-semibold"><span class="rounded-md bg-copper-soft px-2 py-1 text-copper">{{ p.badge }}</span><span class="uppercase tracking-wider text-slateMuted">{{ h.blog.cats[loop.index0] }}</span></div>
           <h3 class="mt-3 font-serif text-lg font-semibold leading-snug">{{ p.title }}</h3>

@@ -1,660 +1,681 @@
 {
-  "_comment": "Texts of the homepage (design: Alpine Editorial & Boutique Hospitality). Salaries are indicative net monthly wages.",
-  "links": {
-    "jobs": "https://recruitcrm.io/jobs/NorthPeak_Staffing_sro_jobs",
-    "talent_pool": "https://recruitcrm.io/talent_pool_submission/NorthPeak_Staffing_sro",
-    "cv": "/cv/",
-    "email": "info@northpeakstaffing.com",
-    "phone": "+420 773 233 229",
-    "phone_href": "tel:+420773233229",
-    "google_reviews": "https://maps.google.com/?cid=17025693413410588925"
-  },
-  "images": {
-    "hero": "20250730-1912-panoramatick-c3-a1-zimn-c3-ad-krajina-remix-01.webp",
-    "service": "chatgpt-image-jul-13-2026-at-09-38-06-pm-1.webp",
-    "kitchen": "chatgpt-image-jul-13-2026-at-09-38-06-pm-2.webp",
-    "reception": "chatgpt-image-jul-13-2026-at-09-38-07-pm-4.webp",
-    "housekeeping": "chatgpt-image-jul-13-2026-at-09-38-07-pm-3.webp",
-    "cv_modern": "screenshot-2026-11-18-at-12-12-31-1-6d735414-75cbc43e.webp",
-    "cv_classic": "screenshot-2026-11-18-at-12-17-46.webp",
-    "cv_executive": "screenshot-2026-11-18-at-12-19-05.webp",
-    "founder": "chatgpt-image-jul-14-2026-at-01-06-59-pm.webp"
-  },
-  "departments": {
-    "service": {
-      "salary": "1 650 – 2 800 €",
-      "roles": [
-        {
-          "title": "Chef de Rang",
-          "salary": "1 800 – 2 500 €",
-          "lang": "DE B1+ & EN"
-        },
-        {
-          "title": "Commis de Rang",
-          "salary": "1 650 – 2 000 €",
-          "lang": "Basic DE & EN"
-        },
-        {
-          "title": "Bartender / Barman",
-          "salary": "1 800 – 2 500 €",
-          "lang": "Basic DE & good EN"
-        },
-        {
-          "title": "Food & Beverage Manager",
-          "salary": "2 000 – 2 800 €",
-          "lang": "DE B1–B2 & EN"
-        }
-      ]
+ "_comment": "Texts of the homepage (design: Alpine Editorial & Boutique Hospitality). Salaries are indicative net monthly wages.",
+ "links": {
+  "jobs": "https://recruitcrm.io/jobs/NorthPeak_Staffing_sro_jobs",
+  "talent_pool": "https://recruitcrm.io/talent_pool_submission/NorthPeak_Staffing_sro",
+  "cv": "/cv/",
+  "email": "info@northpeakstaffing.com",
+  "phone": "+420 773 233 229",
+  "phone_href": "tel:+420773233229",
+  "google_reviews": "https://maps.google.com/?cid=17025693413410588925"
+ },
+ "images": {
+  "hero": "snowy-alps-sunrise.webp",
+  "service": "waiter-hotel-restaurant.webp",
+  "kitchen": "chef-hotel-kitchen.webp",
+  "reception": "receptionist-hotel-front-desk.webp",
+  "housekeeping": "housekeeper-hotel-room.webp",
+  "cv_modern": "cv-template-modern.webp",
+  "cv_classic": "cv-template-classic.webp",
+  "cv_executive": "cv-template-executive.webp",
+  "founder": "founder-vojtech-machula-snowy-terrace.webp"
+ },
+ "departments": {
+  "service": {
+   "salary": "1 650 – 2 800 €",
+   "roles": [
+    {
+     "title": "Chef de Rang",
+     "salary": "1 800 – 2 500 €",
+     "lang": "DE B1+ & EN"
     },
-    "kitchen": {
-      "salary": "1 300 – 3 500 €",
-      "roles": [
-        {
-          "title": "Chef / Cook (Chef de Partie)",
-          "salary": "2 200 – 3 500 €",
-          "lang": "EN or DE A2–B1"
-        },
-        {
-          "title": "Commis de Cuisine",
-          "salary": "1 800 – 2 500 €",
-          "lang": "Basic DE & EN"
-        },
-        {
-          "title": "Kitchen Helper / Steward",
-          "salary": "1 300 – 1 700 €",
-          "lang": "Basic DE & EN"
-        }
-      ]
+    {
+     "title": "Commis de Rang",
+     "salary": "1 650 – 2 000 €",
+     "lang": "Basic DE & EN"
     },
-    "reception": {
-      "salary": "1 850 – 2 500 €",
-      "roles": [
-        {
-          "title": "Hotel Receptionist / Front Office",
-          "salary": "1 850 – 2 500 €",
-          "lang": "DE B2+ & EN B2+"
-        }
-      ]
+    {
+     "title": "Bartender / Barman",
+     "salary": "1 800 – 2 500 €",
+     "lang": "Basic DE & good EN"
     },
-    "housekeeping": {
-      "salary": "1 600 – 2 200 €",
-      "roles": [
-        {
-          "title": "Housekeeper / Room Attendant",
-          "salary": "1 600 – 2 000 €",
-          "lang": "Basic EN or DE"
-        },
-        {
-          "title": "Technician / Maintenance Worker",
-          "salary": "1 650 – 2 200 €",
-          "lang": "Basic conversational DE"
-        }
-      ]
+    {
+     "title": "Food & Beverage Manager",
+     "salary": "2 000 – 2 800 €",
+     "lang": "DE B1–B2 & EN"
     }
+   ]
   },
-  "blog": [
-    "salary-in-austria-hospitality-jobs-2026-what-you-really-earn",
-    "working-in-austria-vs-switzerland-salary-lifestyle-taxes-and-real-seasonal-job-reality-2026-guide",
-    "what-it-s-really-like-working-on-a-river-cruise-ship-my-8-year-story",
-    "personalmangel-in-der-hotellerie-warum-gute-mitarbeiter-nicht-das-eigentliche-problem-sind"
-  ],
-  "cs": {
-    "title": "NorthPeak Staffing – práce v hotelnictví v Rakousku a Německu s ubytováním",
-    "desc": "Ověřená sezónní práce v hotelech a restauracích v Rakousku, Německu, Nizozemsku a na říčních lodích. Ubytování a strava zdarma, žádné poplatky pro kandidáty.",
-    "nav": {
-      "positions": "Pozice",
-      "process": "Jak to funguje",
-      "employers": "Pro zaměstnavatele",
-      "cv": "CV Builder",
-      "about": "O nás",
-      "blog": "Blog"
+  "kitchen": {
+   "salary": "1 300 – 3 500 €",
+   "roles": [
+    {
+     "title": "Chef / Cook (Chef de Partie)",
+     "salary": "2 200 – 3 500 €",
+     "lang": "EN or DE A2–B1"
     },
-    "cta_jobs": "Aktuální pozice",
-    "hero": {
-      "eyebrow": "Rakousko · Německo · Nizozemsko · Říční lodě",
-      "h1": "Práce v hotelnictví napříč Evropou,",
-      "h1_em": "s ubytováním v ceně.",
-      "sub": "Propojujeme kuchaře, číšníky, recepční a pokojské s prověřenými hotely a restauracemi. Založili jsme NorthPeak po 15 letech v oboru – víme, co od práce v zahraničí čekat.",
-      "cta1": "Hledám práci v zahraničí",
-      "cta2": "Hledám personál do provozu",
-      "trust": [
-        [
-          "15+",
-          "let praxe v hotelnictví"
-        ],
-        [
-          "0 €",
-          "poplatky pro kandidáty"
-        ],
-        [
-          "100 %",
-          "ubytování & strava zdarma"
-        ],
-        [
-          "4+",
-          "evropské trhy & říční lodě"
-        ]
-      ]
+    {
+     "title": "Commis de Cuisine",
+     "salary": "1 800 – 2 500 €",
+     "lang": "Basic DE & EN"
     },
-    "positions": {
-      "eyebrow": "Obory a platy",
-      "h2": "Jakou práci hledáte?",
-      "intro": "Orientační čisté měsíční mzdy pro sezónní pozice. Klikněte na obor a uvidíte konkrétní role, jazykové požadavky a benefity.",
-      "net": "čistého",
-      "detail": "Detail pozic & platů",
-      "names": {
-        "service": "Servis & Bar",
-        "kitchen": "Kuchyně",
-        "reception": "Recepce",
-        "housekeeping": "Housekeeping & Technik"
-      },
-      "modal_role": "Pozice",
-      "modal_salary": "Čistá mzda / měsíc",
-      "modal_lang": "Jazyky",
-      "modal_benefits_h": "Co získáte",
-      "benefits": [
-        "Ubytování a strava zdarma",
-        "Spropitné navíc k mzdě",
-        "Pomoc se smlouvou a dokumenty",
-        "Podpora po celou sezónu"
-      ],
-      "modal_note": "Mzdy jsou orientační a závisí na zaměstnavateli, praxi a jazykových znalostech.",
-      "modal_cta": "Zobrazit aktuální nabídky",
-      "close": "Zavřít"
-    },
-    "process": {
-      "eyebrow": "Jak to funguje",
-      "h2": "Čtyři kroky k vaší další sezóně",
-      "steps": [
-        [
-          "Odešlete svou žádost",
-          "Vyplňte náš formulář nebo nám pošlete životopis – ukažte nám, kdo jste, co hledáte a kde se chcete rozvíjet."
-        ],
-        [
-          "Pojďme si promluvit!",
-          "Ozveme se vám na přátelský rozhovor – poznáme se, zodpovíme vaše otázky a ujasníme si, co vám bude sedět."
-        ],
-        [
-          "Najdeme vám shodu",
-          "Díky naší síti hotelů a restaurací vás propojíme s pracovištěm, které k vám pasuje a kde můžete růst."
-        ],
-        [
-          "Začněte své dobrodružství!",
-          "Podpoříme vás na celé cestě – od podpisu smlouvy až po zabydlení v nové práci v zahraničí."
-        ]
-      ],
-      "banner_h": "Vyplnění dotazníku zabere jen 2 minuty",
-      "banner_p": "Zařadíme vás do našeho talent poolu a pošleme vám nabídky, které opravdu odpovídají vašim zkušenostem.",
-      "banner_cta": "Vyplnit dotazník"
-    },
-    "employers": {
-      "eyebrow": "Pro zaměstnavatele",
-      "h2": "Správní lidé pro váš provoz –",
-      "h2_em": "bez zbytečného hledání.",
-      "p": "Hotelnictví a gastronomii známe z vlastní praxe. Proto u kandidátů nehodnotíme jen životopis, ale i skutečné znalosti, motivaci a to, jestli zapadnou do vašeho týmu.",
-      "benefits": [
-        "Více než 15 let praxe v hotelnictví a gastronomii",
-        "Pečlivý předvýběr – dostanete jen relevantní profily",
-        "Ověřené zkušenosti, jazykové znalosti a dostupnost",
-        "Kandidáti z EU a s platným pracovním oprávněním",
-        "14denní garance bezplatné náhrady"
-      ],
-      "cta": "Nezávazná poptávka",
-      "or": "nebo napište na",
-      "card_h": "Koho obsazujeme",
-      "depts": [
-        [
-          "Servis & Bar",
-          "Chef de Rang, Commis de Rang, číšníci s inkasem, barmani"
-        ],
-        [
-          "Kuchyně",
-          "Chef de Partie, Commis Chef, Sous Chef, pomocné síly"
-        ],
-        [
-          "Housekeeping",
-          "Pokojské, úklid, technici a údržba"
-        ],
-        [
-          "Recepce & Front Office",
-          "Recepční, noční recepční, guest relations"
-        ],
-        [
-          "Management",
-          "Vedoucí oddělení a vybrané manažerské pozice"
-        ]
-      ],
-      "modal_h": "Poptávka personálu",
-      "modal_p": "Vyplňte krátký formulář – shrnutí v PDF vám přijde e-mailem a ozveme se vám osobně.",
-      "modal_full": "Otevřít formulář na celou stránku",
-      "rev_label": "Hodnocení na Googlu",
-      "rev_count": "9 recenzí",
-      "rev_all": "Všechny recenze",
-      "rev_hotel": "Hotel",
-      "rev_candidate": "Kandidát/ka"
-    },
-    "cv": {
-      "badge": "Zcela zdarma pro kandidáty",
-      "h2": "Profesionální CV pro hotelnictví",
-      "h2_em": "za pár minut.",
-      "p": "Náš CV Builder vás provede krok za krokem – s předpřipravenými popisy pozic pro hotely a restaurace, v češtině, angličtině i němčině. Bez registrace, hotové PDF ke stažení.",
-      "tpl_label": "Vyberte šablonu",
-      "tpl": {
-        "modern": "Moderní",
-        "classic": "Klasický",
-        "executive": "Manažerský"
-      },
-      "cta": "Vytvořit CV zdarma"
-    },
-    "about": {
-      "eyebrow": "O nás",
-      "h2": "Hotelnictví znám zevnitř.",
-      "p1": "Hotelnictví a gastronomii jsem nepoznal od pracovního stolu, ale v každodenním provozu – při práci s hosty, řešení provozních problémů a postupném přebírání větší odpovědnosti v Evropě i na Novém Zélandu.",
-      "p2": "NorthPeak Staffing jsem založil, abych do náboru přinesl osobní a praktický přístup: pravdivé informace, realistická očekávání a spolehlivé zaměstnavatele.",
-      "quote": "Kvalitní nábor začíná skutečným pochopením každodenního provozu.",
-      "name": "Vojtěch Machula",
-      "role": "Zakladatel NorthPeak Staffing",
-      "more": "Celý příběh"
-    },
-    "blog": {
-      "eyebrow": "Blog & průvodce",
-      "h2": "Než vyrazíte za prací do zahraničí",
-      "all": "Všechny články",
-      "cats": [
-        "Platy",
-        "Průvodce",
-        "Příběh",
-        "Pro zaměstnavatele"
-      ]
+    {
+     "title": "Kitchen Helper / Steward",
+     "salary": "1 300 – 1 700 €",
+     "lang": "Basic DE & EN"
     }
+   ]
   },
-  "en": {
-    "title": "NorthPeak Staffing – Seasonal Hospitality Jobs with Accommodation in Europe",
-    "desc": "Verified seasonal hotel and restaurant jobs in Austria, Germany, the Netherlands and on river cruise ships. Free accommodation and meals, no fees for candidates.",
-    "nav": {
-      "positions": "Positions",
-      "process": "How it works",
-      "employers": "For employers",
-      "cv": "CV Builder",
-      "about": "About us",
-      "blog": "Blog"
-    },
-    "cta_jobs": "Current jobs",
-    "hero": {
-      "eyebrow": "Austria · Germany · Netherlands · River cruises",
-      "h1": "Hospitality jobs across Europe,",
-      "h1_em": "with accommodation included.",
-      "sub": "We connect chefs, waiters, receptionists and housekeepers with trusted hotels and restaurants. NorthPeak was founded after 15 years in the industry – we know what working abroad really looks like.",
-      "cta1": "I'm looking for a job abroad",
-      "cta2": "I need staff for my business",
-      "trust": [
-        [
-          "15+",
-          "years in hospitality"
-        ],
-        [
-          "€0",
-          "fees for candidates"
-        ],
-        [
-          "100%",
-          "free accommodation & meals"
-        ],
-        [
-          "4+",
-          "European markets & river cruises"
-        ]
-      ]
-    },
-    "positions": {
-      "eyebrow": "Departments & salaries",
-      "h2": "What kind of job are you looking for?",
-      "intro": "Indicative net monthly salaries for seasonal positions. Click a department to see specific roles, language requirements and benefits.",
-      "net": "net",
-      "detail": "Roles & salaries",
-      "names": {
-        "service": "Service & Bar",
-        "kitchen": "Kitchen",
-        "reception": "Reception",
-        "housekeeping": "Housekeeping & Technician"
-      },
-      "modal_role": "Position",
-      "modal_salary": "Net salary / month",
-      "modal_lang": "Languages",
-      "modal_benefits_h": "What you get",
-      "benefits": [
-        "Free accommodation and meals",
-        "Tips on top of your salary",
-        "Help with your contract and documents",
-        "Support throughout the whole season"
-      ],
-      "modal_note": "Salaries are indicative and depend on the employer, your experience and language skills.",
-      "modal_cta": "See current job offers",
-      "close": "Close"
-    },
-    "process": {
-      "eyebrow": "How it works",
-      "h2": "Four steps to your next season",
-      "steps": [
-        [
-          "Send your application",
-          "Fill in our form or send us your CV – show us who you are, what you're looking for and where you want to grow."
-        ],
-        [
-          "Let's talk!",
-          "We'll get in touch for a friendly chat – to get to know you, answer your questions and find out what suits you."
-        ],
-        [
-          "We find your match",
-          "Using our network of hotels and restaurants, we connect you with a workplace that fits you and lets you grow."
-        ],
-        [
-          "Start your adventure!",
-          "We support you all the way – from signing your contract to settling into your new job abroad."
-        ]
-      ],
-      "banner_h": "The questionnaire takes just 2 minutes",
-      "banner_p": "Join our talent pool and we'll send you job offers that genuinely match your experience.",
-      "banner_cta": "Fill in the questionnaire"
-    },
-    "employers": {
-      "eyebrow": "For employers",
-      "h2": "The right people for your business –",
-      "h2_em": "without the endless search.",
-      "p": "We know hotels and restaurants from the inside. That's why we look beyond the CV – at real skills, motivation and whether a candidate will fit your team.",
-      "benefits": [
-        "15+ years of hands-on hospitality experience",
-        "Careful pre-selection – you only get relevant profiles",
-        "Verified experience, language skills and availability",
-        "EU citizens and candidates with valid work permits",
-        "14-day free replacement guarantee"
-      ],
-      "cta": "Send a staffing request",
-      "or": "or e-mail",
-      "card_h": "Positions we fill",
-      "depts": [
-        [
-          "Service & Bar",
-          "Chef de Rang, Commis de Rang, waiters, bartenders"
-        ],
-        [
-          "Kitchen",
-          "Chef de Partie, Commis Chef, Sous Chef, kitchen helpers"
-        ],
-        [
-          "Housekeeping",
-          "Room attendants, cleaning staff, technicians"
-        ],
-        [
-          "Reception & Front Office",
-          "Receptionists, night auditors, guest relations"
-        ],
-        [
-          "Management",
-          "Department heads and selected management roles"
-        ]
-      ],
-      "modal_h": "Staffing request",
-      "modal_p": "Fill in the short form – you'll receive a PDF summary by e-mail and we'll contact you personally.",
-      "modal_full": "Open the form full screen",
-      "rev_label": "Google rating",
-      "rev_count": "9 reviews",
-      "rev_all": "All reviews",
-      "rev_hotel": "Hotel",
-      "rev_candidate": "Candidate"
-    },
-    "cv": {
-      "badge": "Completely free for candidates",
-      "h2": "A professional hospitality CV",
-      "h2_em": "in minutes.",
-      "p": "Our CV Builder guides you step by step – with ready-made job descriptions for hotels and restaurants, in English, German and Czech. No registration, download a finished PDF.",
-      "tpl_label": "Choose a template",
-      "tpl": {
-        "modern": "Modern",
-        "classic": "Classic",
-        "executive": "Executive"
-      },
-      "cta": "Build your CV for free"
-    },
-    "about": {
-      "eyebrow": "About us",
-      "h2": "I know hospitality from the inside.",
-      "p1": "I didn't learn hospitality behind a desk. I learned it in daily operations – serving guests, solving operational challenges and taking on more responsibility across Europe and New Zealand.",
-      "p2": "I founded NorthPeak Staffing to bring a personal, practical approach to recruitment: honest information, realistic expectations and reliable employers.",
-      "quote": "Good recruitment starts with understanding the work itself.",
-      "name": "Vojtěch Machula",
-      "role": "Founder of NorthPeak Staffing",
-      "more": "Read the full story"
-    },
-    "blog": {
-      "eyebrow": "Blog & guides",
-      "h2": "Before you move abroad for work",
-      "all": "All articles",
-      "cats": [
-        "Salaries",
-        "Guide",
-        "Story",
-        "For employers"
-      ]
-    },
-    "reviews_rating": "5.0"
-  },
-  "de": {
-    "title": "NorthPeak Staffing – Saisonjobs in Hotellerie & Gastronomie mit Unterkunft",
-    "desc": "Geprüfte Saisonstellen in Hotels und Restaurants in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen. Kostenlose Unterkunft und Verpflegung, keine Gebühren für Bewerber.",
-    "nav": {
-      "positions": "Stellen",
-      "process": "So funktioniert's",
-      "employers": "Für Arbeitgeber",
-      "cv": "CV Builder",
-      "about": "Über uns",
-      "blog": "Blog"
-    },
-    "cta_jobs": "Aktuelle Jobs",
-    "hero": {
-      "eyebrow": "Österreich · Deutschland · Niederlande · Flusskreuzfahrten",
-      "h1": "Jobs in Hotellerie & Gastronomie in ganz Europa,",
-      "h1_em": "Unterkunft inklusive.",
-      "sub": "Wir bringen Köche, Servicekräfte, Rezeptionisten und Housekeeping-Personal mit verlässlichen Hotels und Restaurants zusammen. NorthPeak wurde nach 15 Jahren in der Branche gegründet – wir wissen, worauf es bei der Arbeit im Ausland ankommt.",
-      "cta1": "Ich suche einen Job im Ausland",
-      "cta2": "Ich suche Personal für meinen Betrieb",
-      "trust": [
-        [
-          "15+",
-          "Jahre Branchenerfahrung"
-        ],
-        [
-          "0 €",
-          "Gebühren für Bewerber"
-        ],
-        [
-          "100 %",
-          "Unterkunft & Verpflegung frei"
-        ],
-        [
-          "4+",
-          "europäische Märkte & Flusskreuzfahrten"
-        ]
-      ]
-    },
-    "positions": {
-      "eyebrow": "Bereiche & Gehälter",
-      "h2": "Welche Stelle suchst du?",
-      "intro": "Orientierungswerte für Netto-Monatsgehälter in Saisonstellen. Klicke auf einen Bereich, um konkrete Positionen, Sprachanforderungen und Benefits zu sehen.",
-      "net": "netto",
-      "detail": "Positionen & Gehälter",
-      "names": {
-        "service": "Service & Bar",
-        "kitchen": "Küche",
-        "reception": "Rezeption",
-        "housekeeping": "Housekeeping & Technik"
-      },
-      "modal_role": "Position",
-      "modal_salary": "Netto / Monat",
-      "modal_lang": "Sprachen",
-      "modal_benefits_h": "Das bekommst du",
-      "benefits": [
-        "Kostenlose Unterkunft und Verpflegung",
-        "Trinkgeld zusätzlich zum Gehalt",
-        "Hilfe bei Vertrag und Unterlagen",
-        "Unterstützung während der ganzen Saison"
-      ],
-      "modal_note": "Die Gehälter sind Richtwerte und hängen vom Arbeitgeber, deiner Erfahrung und deinen Sprachkenntnissen ab.",
-      "modal_cta": "Aktuelle Stellenangebote",
-      "close": "Schließen"
-    },
-    "process": {
-      "eyebrow": "So funktioniert's",
-      "h2": "In vier Schritten zur nächsten Saison",
-      "steps": [
-        [
-          "Bewerbung senden",
-          "Fülle unser Formular aus oder sende uns deinen Lebenslauf – zeig uns, wer du bist, was du suchst und wo du dich weiterentwickeln möchtest."
-        ],
-        [
-          "Lass uns sprechen!",
-          "Wir melden uns für ein lockeres Gespräch – um dich kennenzulernen, deine Fragen zu beantworten und herauszufinden, was zu dir passt."
-        ],
-        [
-          "Wir finden den passenden Job",
-          "Über unser Netzwerk aus Hotels und Restaurants bringen wir dich mit einem Arbeitsplatz zusammen, der zu dir passt."
-        ],
-        [
-          "Starte dein Abenteuer!",
-          "Wir begleiten dich auf dem ganzen Weg – von der Vertragsunterzeichnung bis zum Ankommen im neuen Job."
-        ]
-      ],
-      "banner_h": "Der Fragebogen dauert nur 2 Minuten",
-      "banner_p": "Werde Teil unseres Talent-Pools – wir senden dir Angebote, die wirklich zu deiner Erfahrung passen.",
-      "banner_cta": "Fragebogen ausfüllen"
-    },
-    "employers": {
-      "eyebrow": "Für Arbeitgeber",
-      "h2": "Die richtigen Mitarbeitenden für Ihren Betrieb –",
-      "h2_em": "ohne endlose Suche.",
-      "p": "Wir kennen Hotellerie und Gastronomie aus eigener Praxis. Deshalb schauen wir über den Lebenslauf hinaus – auf echtes Können, Motivation und darauf, ob jemand in Ihr Team passt.",
-      "benefits": [
-        "Über 15 Jahre praktische Erfahrung in Hotellerie und Gastronomie",
-        "Sorgfältige Vorauswahl – Sie erhalten nur passende Profile",
-        "Geprüfte Erfahrung, Sprachkenntnisse und Verfügbarkeit",
-        "EU-Bürger und Bewerber mit gültiger Arbeitserlaubnis",
-        "14 Tage kostenlose Ersatzgarantie"
-      ],
-      "cta": "Unverbindliche Anfrage",
-      "or": "oder schreiben Sie an",
-      "card_h": "Welche Stellen wir besetzen",
-      "depts": [
-        [
-          "Service & Bar",
-          "Chef de Rang, Commis de Rang, Servicekräfte, Barkeeper"
-        ],
-        [
-          "Küche",
-          "Chef de Partie, Commis, Sous Chef, Küchenhilfen"
-        ],
-        [
-          "Housekeeping",
-          "Zimmermädchen, Reinigungskräfte, Haustechnik"
-        ],
-        [
-          "Rezeption & Front Office",
-          "Rezeptionisten, Night Audit, Guest Relations"
-        ],
-        [
-          "Management",
-          "Abteilungsleitungen und ausgewählte Führungspositionen"
-        ]
-      ],
-      "modal_h": "Personalanfrage",
-      "modal_p": "Füllen Sie das kurze Formular aus – Sie erhalten eine PDF-Zusammenfassung per E-Mail und wir melden uns persönlich.",
-      "modal_full": "Formular im Vollbild öffnen",
-      "rev_label": "Google-Bewertung",
-      "rev_count": "9 Bewertungen",
-      "rev_all": "Alle Bewertungen",
-      "rev_hotel": "Hotel",
-      "rev_candidate": "Bewerber/in"
-    },
-    "cv": {
-      "badge": "Für Bewerber komplett kostenlos",
-      "h2": "Ein professioneller Lebenslauf für die Hotellerie –",
-      "h2_em": "in wenigen Minuten.",
-      "p": "Unser CV Builder führt dich Schritt für Schritt – mit fertigen Tätigkeitsbeschreibungen für Hotels und Restaurants, auf Deutsch, Englisch und Tschechisch. Ohne Registrierung, mit fertigem PDF zum Download.",
-      "tpl_label": "Vorlage wählen",
-      "tpl": {
-        "modern": "Modern",
-        "classic": "Klassisch",
-        "executive": "Executive"
-      },
-      "cta": "Lebenslauf kostenlos erstellen"
-    },
-    "about": {
-      "eyebrow": "Über uns",
-      "h2": "Ich kenne die Gastronomie von innen.",
-      "p1": "Ich habe die Hotellerie nicht hinter einem Schreibtisch kennengelernt, sondern im täglichen Betrieb – im Kontakt mit Gästen, beim Lösen operativer Herausforderungen und mit wachsender Verantwortung in Europa und Neuseeland.",
-      "p2": "Ich habe NorthPeak Staffing gegründet, um einen persönlichen und praxisnahen Ansatz in die Personalvermittlung zu bringen: ehrliche Informationen, realistische Erwartungen und verlässliche Arbeitgeber.",
-      "quote": "Gute Personalvermittlung beginnt mit einem echten Verständnis für den Arbeitsalltag.",
-      "name": "Vojtěch Machula",
-      "role": "Gründer von NorthPeak Staffing",
-      "more": "Die ganze Geschichte"
-    },
-    "blog": {
-      "eyebrow": "Blog & Ratgeber",
-      "h2": "Bevor du für die Arbeit ins Ausland gehst",
-      "all": "Alle Artikel",
-      "cats": [
-        "Gehälter",
-        "Ratgeber",
-        "Erfahrungsbericht",
-        "Für Arbeitgeber"
-      ]
+  "reception": {
+   "salary": "1 850 – 2 500 €",
+   "roles": [
+    {
+     "title": "Hotel Receptionist / Front Office",
+     "salary": "1 850 – 2 500 €",
+     "lang": "DE B2+ & EN B2+"
     }
+   ]
   },
-  "reviews": {
-    "rating": "5,0",
-    "count": 9,
-    "items": [
-      {
-        "name": "Hotel Garni Siegmundshof",
-        "role": "hotel",
-        "lang": "de",
-        "text": "Bisher haben alle vorgeschlagenen Kandidatinnen und Kandidaten gepasst, wurden eingestellt und haben unsere Erwartungen voll erfüllt. […] Wir können NorthPeak Staffing jedem Hotel- und Gastronomiebetrieb bestens empfehlen!"
-      },
-      {
-        "name": "Andrea Johnston",
-        "role": "candidate",
-        "lang": "en",
-        "text": "He went above and beyond to secure a job for me, supporting me every step of the way with total transparency and real effort."
-      },
-      {
-        "name": "Miroslav Grossmann",
-        "role": "candidate",
-        "lang": "cs",
-        "text": "Od začátku až do konce skvělá podpora, průběžná kontrola všeho potřebného a ochota pomoci s čímkoliv."
-      },
-      {
-        "name": "Carmen Gheu",
-        "role": "candidate",
-        "lang": "en",
-        "text": "He is a true professional who handles everything with a lot of care and expertise. I highly recommend this agency."
-      },
-      {
-        "name": "Karolína Tomešová",
-        "role": "candidate",
-        "lang": "cs",
-        "text": "Práci v zahraničí jsem hledala poprvé a díky Vojtovi vše proběhlo bezstarostně a s lehkostí."
-      },
-      {
-        "name": "Maria Chmielowicz",
-        "role": "candidate",
-        "lang": "en",
-        "text": "The whole recruitment process went smoothly, and I’m very happy with the job opportunity."
-      },
-      {
-        "name": "Patrícia Liptáková",
-        "role": "candidate",
-        "lang": "sk",
-        "text": "Zakladá si na tom, aby mal osobný kontakt so zamestnávateľom […] Určite odporúčam."
-      }
-    ]
+  "housekeeping": {
+   "salary": "1 600 – 2 200 €",
+   "roles": [
+    {
+     "title": "Housekeeper / Room Attendant",
+     "salary": "1 600 – 2 000 €",
+     "lang": "Basic EN or DE"
+    },
+    {
+     "title": "Technician / Maintenance Worker",
+     "salary": "1 650 – 2 200 €",
+     "lang": "Basic conversational DE"
+    }
+   ]
   }
+ },
+ "blog": [
+  "salary-in-austria-hospitality-jobs-2026-what-you-really-earn",
+  "working-in-austria-vs-switzerland-salary-lifestyle-taxes-and-real-seasonal-job-reality-2026-guide",
+  "what-it-s-really-like-working-on-a-river-cruise-ship-my-8-year-story",
+  "personalmangel-in-der-hotellerie-warum-gute-mitarbeiter-nicht-das-eigentliche-problem-sind"
+ ],
+ "cs": {
+  "title": "Práce v hotelnictví v Rakousku s ubytováním | NorthPeak",
+  "desc": "Ověřená sezónní práce v hotelech a restauracích v Rakousku, Německu, Nizozemsku a na říčních lodích. Ubytování a strava zdarma, žádné poplatky pro kandidáty.",
+  "nav": {
+   "positions": "Pozice",
+   "process": "Jak to funguje",
+   "employers": "Pro zaměstnavatele",
+   "cv": "CV Builder",
+   "about": "O nás",
+   "blog": "Blog"
+  },
+  "cta_jobs": "Aktuální pozice",
+  "hero": {
+   "eyebrow": "Rakousko · Německo · Nizozemsko · Říční lodě",
+   "h1": "Práce v hotelnictví napříč Evropou,",
+   "h1_em": "s ubytováním v ceně.",
+   "sub": "Propojujeme kuchaře, číšníky, recepční a pokojské s prověřenými hotely a restauracemi. Založili jsme NorthPeak po 15 letech v oboru – víme, co od práce v zahraničí čekat.",
+   "cta1": "Hledám práci v zahraničí",
+   "cta2": "Hledám personál do provozu",
+   "trust": [
+    [
+     "15+",
+     "let praxe v hotelnictví"
+    ],
+    [
+     "0 €",
+     "poplatky pro kandidáty"
+    ],
+    [
+     "100 %",
+     "ubytování & strava zdarma"
+    ],
+    [
+     "4+",
+     "evropské trhy & říční lodě"
+    ]
+   ]
+  },
+  "positions": {
+   "eyebrow": "Obory a platy",
+   "h2": "Jakou práci hledáte?",
+   "intro": "Orientační čisté měsíční mzdy pro sezónní pozice. Klikněte na obor a uvidíte konkrétní role, jazykové požadavky a benefity.",
+   "net": "čistého",
+   "detail": "Detail pozic & platů",
+   "names": {
+    "service": "Servis & Bar",
+    "kitchen": "Kuchyně",
+    "reception": "Recepce",
+    "housekeeping": "Housekeeping & Technik"
+   },
+   "modal_role": "Pozice",
+   "modal_salary": "Čistá mzda / měsíc",
+   "modal_lang": "Jazyky",
+   "modal_benefits_h": "Co získáte",
+   "benefits": [
+    "Ubytování a strava zdarma",
+    "Spropitné navíc k mzdě",
+    "Pomoc se smlouvou a dokumenty",
+    "Podpora po celou sezónu"
+   ],
+   "modal_note": "Mzdy jsou orientační a závisí na zaměstnavateli, praxi a jazykových znalostech.",
+   "modal_cta": "Zobrazit aktuální nabídky",
+   "close": "Zavřít"
+  },
+  "process": {
+   "eyebrow": "Jak to funguje",
+   "h2": "Čtyři kroky k vaší další sezóně",
+   "steps": [
+    [
+     "Odešlete svou žádost",
+     "Vyplňte náš formulář nebo nám pošlete životopis – ukažte nám, kdo jste, co hledáte a kde se chcete rozvíjet."
+    ],
+    [
+     "Pojďme si promluvit!",
+     "Ozveme se vám na přátelský rozhovor – poznáme se, zodpovíme vaše otázky a ujasníme si, co vám bude sedět."
+    ],
+    [
+     "Najdeme vám shodu",
+     "Díky naší síti hotelů a restaurací vás propojíme s pracovištěm, které k vám pasuje a kde můžete růst."
+    ],
+    [
+     "Začněte své dobrodružství!",
+     "Podpoříme vás na celé cestě – od podpisu smlouvy až po zabydlení v nové práci v zahraničí."
+    ]
+   ],
+   "banner_h": "Vyplnění dotazníku zabere jen 2 minuty",
+   "banner_p": "Zařadíme vás do našeho talent poolu a pošleme vám nabídky, které opravdu odpovídají vašim zkušenostem.",
+   "banner_cta": "Vyplnit dotazník"
+  },
+  "employers": {
+   "eyebrow": "Pro zaměstnavatele",
+   "h2": "Správní lidé pro váš provoz –",
+   "h2_em": "bez zbytečného hledání.",
+   "p": "Hotelnictví a gastronomii známe z vlastní praxe. Proto u kandidátů nehodnotíme jen životopis, ale i skutečné znalosti, motivaci a to, jestli zapadnou do vašeho týmu.",
+   "benefits": [
+    "Více než 15 let praxe v hotelnictví a gastronomii",
+    "Pečlivý předvýběr – dostanete jen relevantní profily",
+    "Ověřené zkušenosti, jazykové znalosti a dostupnost",
+    "Kandidáti z EU a s platným pracovním oprávněním",
+    "14denní garance bezplatné náhrady"
+   ],
+   "cta": "Nezávazná poptávka",
+   "or": "nebo napište na",
+   "card_h": "Koho obsazujeme",
+   "depts": [
+    [
+     "Servis & Bar",
+     "Chef de Rang, Commis de Rang, číšníci s inkasem, barmani"
+    ],
+    [
+     "Kuchyně",
+     "Chef de Partie, Commis Chef, Sous Chef, pomocné síly"
+    ],
+    [
+     "Housekeeping",
+     "Pokojské, úklid, technici a údržba"
+    ],
+    [
+     "Recepce & Front Office",
+     "Recepční, noční recepční, guest relations"
+    ],
+    [
+     "Management",
+     "Vedoucí oddělení a vybrané manažerské pozice"
+    ]
+   ],
+   "modal_h": "Poptávka personálu",
+   "modal_p": "Vyplňte krátký formulář – shrnutí v PDF vám přijde e-mailem a ozveme se vám osobně.",
+   "modal_full": "Otevřít formulář na celou stránku",
+   "rev_label": "Hodnocení na Googlu",
+   "rev_count": "9 recenzí",
+   "rev_all": "Všechny recenze",
+   "rev_hotel": "Hotel",
+   "rev_candidate": "Kandidát/ka"
+  },
+  "cv": {
+   "badge": "Zcela zdarma pro kandidáty",
+   "h2": "Profesionální CV pro hotelnictví",
+   "h2_em": "za pár minut.",
+   "p": "Náš CV Builder vás provede krok za krokem – s předpřipravenými popisy pozic pro hotely a restaurace, v češtině, angličtině i němčině. Bez registrace, hotové PDF ke stažení.",
+   "tpl_label": "Vyberte šablonu",
+   "tpl": {
+    "modern": "Moderní",
+    "classic": "Klasický",
+    "executive": "Manažerský"
+   },
+   "cta": "Vytvořit CV zdarma"
+  },
+  "about": {
+   "eyebrow": "O nás",
+   "h2": "Hotelnictví znám zevnitř.",
+   "p1": "Hotelnictví a gastronomii jsem nepoznal od pracovního stolu, ale v každodenním provozu – při práci s hosty, řešení provozních problémů a postupném přebírání větší odpovědnosti v Evropě i na Novém Zélandu.",
+   "p2": "NorthPeak Staffing jsem založil, abych do náboru přinesl osobní a praktický přístup: pravdivé informace, realistická očekávání a spolehlivé zaměstnavatele.",
+   "quote": "Kvalitní nábor začíná skutečným pochopením každodenního provozu.",
+   "name": "Vojtěch Machula",
+   "role": "Zakladatel NorthPeak Staffing",
+   "more": "Celý příběh"
+  },
+  "blog": {
+   "eyebrow": "Blog & průvodce",
+   "h2": "Než vyrazíte za prací do zahraničí",
+   "all": "Všechny články",
+   "cats": [
+    "Platy",
+    "Průvodce",
+    "Příběh",
+    "Pro zaměstnavatele"
+   ]
+  },
+  "alts": {
+   "hero": "Zasněžená alpská krajina v Rakousku",
+   "service": "Číšník obsluhuje hosty v hotelové restauraci",
+   "kitchen": "Kuchař připravuje jídlo v hotelové kuchyni",
+   "reception": "Recepční vítá hosty na hotelové recepci",
+   "housekeeping": "Pokojská připravuje hotelový pokoj"
+  }
+ },
+ "en": {
+  "title": "Seasonal Hospitality Jobs with Accommodation | NorthPeak",
+  "desc": "Verified seasonal hotel and restaurant jobs in Austria, Germany, the Netherlands and on river cruise ships. Free accommodation and meals, no fees for candidat",
+  "nav": {
+   "positions": "Positions",
+   "process": "How it works",
+   "employers": "For employers",
+   "cv": "CV Builder",
+   "about": "About us",
+   "blog": "Blog"
+  },
+  "cta_jobs": "Current jobs",
+  "hero": {
+   "eyebrow": "Austria · Germany · Netherlands · River cruises",
+   "h1": "Hospitality jobs across Europe,",
+   "h1_em": "with accommodation included.",
+   "sub": "We connect chefs, waiters, receptionists and housekeepers with trusted hotels and restaurants. NorthPeak was founded after 15 years in the industry – we know what working abroad really looks like.",
+   "cta1": "I'm looking for a job abroad",
+   "cta2": "I need staff for my business",
+   "trust": [
+    [
+     "15+",
+     "years in hospitality"
+    ],
+    [
+     "€0",
+     "fees for candidates"
+    ],
+    [
+     "100%",
+     "free accommodation & meals"
+    ],
+    [
+     "4+",
+     "European markets & river cruises"
+    ]
+   ]
+  },
+  "positions": {
+   "eyebrow": "Departments & salaries",
+   "h2": "What kind of job are you looking for?",
+   "intro": "Indicative net monthly salaries for seasonal positions. Click a department to see specific roles, language requirements and benefits.",
+   "net": "net",
+   "detail": "Roles & salaries",
+   "names": {
+    "service": "Service & Bar",
+    "kitchen": "Kitchen",
+    "reception": "Reception",
+    "housekeeping": "Housekeeping & Technician"
+   },
+   "modal_role": "Position",
+   "modal_salary": "Net salary / month",
+   "modal_lang": "Languages",
+   "modal_benefits_h": "What you get",
+   "benefits": [
+    "Free accommodation and meals",
+    "Tips on top of your salary",
+    "Help with your contract and documents",
+    "Support throughout the whole season"
+   ],
+   "modal_note": "Salaries are indicative and depend on the employer, your experience and language skills.",
+   "modal_cta": "See current job offers",
+   "close": "Close"
+  },
+  "process": {
+   "eyebrow": "How it works",
+   "h2": "Four steps to your next season",
+   "steps": [
+    [
+     "Send your application",
+     "Fill in our form or send us your CV – show us who you are, what you're looking for and where you want to grow."
+    ],
+    [
+     "Let's talk!",
+     "We'll get in touch for a friendly chat – to get to know you, answer your questions and find out what suits you."
+    ],
+    [
+     "We find your match",
+     "Using our network of hotels and restaurants, we connect you with a workplace that fits you and lets you grow."
+    ],
+    [
+     "Start your adventure!",
+     "We support you all the way – from signing your contract to settling into your new job abroad."
+    ]
+   ],
+   "banner_h": "The questionnaire takes just 2 minutes",
+   "banner_p": "Join our talent pool and we'll send you job offers that genuinely match your experience.",
+   "banner_cta": "Fill in the questionnaire"
+  },
+  "employers": {
+   "eyebrow": "For employers",
+   "h2": "The right people for your business –",
+   "h2_em": "without the endless search.",
+   "p": "We know hotels and restaurants from the inside. That's why we look beyond the CV – at real skills, motivation and whether a candidate will fit your team.",
+   "benefits": [
+    "15+ years of hands-on hospitality experience",
+    "Careful pre-selection – you only get relevant profiles",
+    "Verified experience, language skills and availability",
+    "EU citizens and candidates with valid work permits",
+    "14-day free replacement guarantee"
+   ],
+   "cta": "Send a staffing request",
+   "or": "or e-mail",
+   "card_h": "Positions we fill",
+   "depts": [
+    [
+     "Service & Bar",
+     "Chef de Rang, Commis de Rang, waiters, bartenders"
+    ],
+    [
+     "Kitchen",
+     "Chef de Partie, Commis Chef, Sous Chef, kitchen helpers"
+    ],
+    [
+     "Housekeeping",
+     "Room attendants, cleaning staff, technicians"
+    ],
+    [
+     "Reception & Front Office",
+     "Receptionists, night auditors, guest relations"
+    ],
+    [
+     "Management",
+     "Department heads and selected management roles"
+    ]
+   ],
+   "modal_h": "Staffing request",
+   "modal_p": "Fill in the short form – you'll receive a PDF summary by e-mail and we'll contact you personally.",
+   "modal_full": "Open the form full screen",
+   "rev_label": "Google rating",
+   "rev_count": "9 reviews",
+   "rev_all": "All reviews",
+   "rev_hotel": "Hotel",
+   "rev_candidate": "Candidate"
+  },
+  "cv": {
+   "badge": "Completely free for candidates",
+   "h2": "A professional hospitality CV",
+   "h2_em": "in minutes.",
+   "p": "Our CV Builder guides you step by step – with ready-made job descriptions for hotels and restaurants, in English, German and Czech. No registration, download a finished PDF.",
+   "tpl_label": "Choose a template",
+   "tpl": {
+    "modern": "Modern",
+    "classic": "Classic",
+    "executive": "Executive"
+   },
+   "cta": "Build your CV for free"
+  },
+  "about": {
+   "eyebrow": "About us",
+   "h2": "I know hospitality from the inside.",
+   "p1": "I didn't learn hospitality behind a desk. I learned it in daily operations – serving guests, solving operational challenges and taking on more responsibility across Europe and New Zealand.",
+   "p2": "I founded NorthPeak Staffing to bring a personal, practical approach to recruitment: honest information, realistic expectations and reliable employers.",
+   "quote": "Good recruitment starts with understanding the work itself.",
+   "name": "Vojtěch Machula",
+   "role": "Founder of NorthPeak Staffing",
+   "more": "Read the full story"
+  },
+  "blog": {
+   "eyebrow": "Blog & guides",
+   "h2": "Before you move abroad for work",
+   "all": "All articles",
+   "cats": [
+    "Salaries",
+    "Guide",
+    "Story",
+    "For employers"
+   ]
+  },
+  "reviews_rating": "5.0",
+  "alts": {
+   "hero": "Snowy Alpine landscape in Austria",
+   "service": "Waiter serving guests in a hotel restaurant",
+   "kitchen": "Chef cooking in a hotel kitchen",
+   "reception": "Receptionist welcoming guests at a hotel front desk",
+   "housekeeping": "Housekeeper preparing a hotel room"
+  }
+ },
+ "de": {
+  "title": "Saisonjobs in Hotellerie & Gastronomie | NorthPeak Staffing",
+  "desc": "Geprüfte Saisonstellen in Hotels und Restaurants in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen. Unterkunft inklusive.",
+  "nav": {
+   "positions": "Stellen",
+   "process": "So funktioniert's",
+   "employers": "Für Arbeitgeber",
+   "cv": "CV Builder",
+   "about": "Über uns",
+   "blog": "Blog"
+  },
+  "cta_jobs": "Aktuelle Jobs",
+  "hero": {
+   "eyebrow": "Österreich · Deutschland · Niederlande · Flusskreuzfahrten",
+   "h1": "Jobs in Hotellerie & Gastronomie in ganz Europa,",
+   "h1_em": "Unterkunft inklusive.",
+   "sub": "Wir bringen Köche, Servicekräfte, Rezeptionisten und Housekeeping-Personal mit verlässlichen Hotels und Restaurants zusammen. NorthPeak wurde nach 15 Jahren in der Branche gegründet – wir wissen, worauf es bei der Arbeit im Ausland ankommt.",
+   "cta1": "Ich suche einen Job im Ausland",
+   "cta2": "Ich suche Personal für meinen Betrieb",
+   "trust": [
+    [
+     "15+",
+     "Jahre Branchenerfahrung"
+    ],
+    [
+     "0 €",
+     "Gebühren für Bewerber"
+    ],
+    [
+     "100 %",
+     "Unterkunft & Verpflegung frei"
+    ],
+    [
+     "4+",
+     "europäische Märkte & Flusskreuzfahrten"
+    ]
+   ]
+  },
+  "positions": {
+   "eyebrow": "Bereiche & Gehälter",
+   "h2": "Welche Stelle suchst du?",
+   "intro": "Orientierungswerte für Netto-Monatsgehälter in Saisonstellen. Klicke auf einen Bereich, um konkrete Positionen, Sprachanforderungen und Benefits zu sehen.",
+   "net": "netto",
+   "detail": "Positionen & Gehälter",
+   "names": {
+    "service": "Service & Bar",
+    "kitchen": "Küche",
+    "reception": "Rezeption",
+    "housekeeping": "Housekeeping & Technik"
+   },
+   "modal_role": "Position",
+   "modal_salary": "Netto / Monat",
+   "modal_lang": "Sprachen",
+   "modal_benefits_h": "Das bekommst du",
+   "benefits": [
+    "Kostenlose Unterkunft und Verpflegung",
+    "Trinkgeld zusätzlich zum Gehalt",
+    "Hilfe bei Vertrag und Unterlagen",
+    "Unterstützung während der ganzen Saison"
+   ],
+   "modal_note": "Die Gehälter sind Richtwerte und hängen vom Arbeitgeber, deiner Erfahrung und deinen Sprachkenntnissen ab.",
+   "modal_cta": "Aktuelle Stellenangebote",
+   "close": "Schließen"
+  },
+  "process": {
+   "eyebrow": "So funktioniert's",
+   "h2": "In vier Schritten zur nächsten Saison",
+   "steps": [
+    [
+     "Bewerbung senden",
+     "Fülle unser Formular aus oder sende uns deinen Lebenslauf – zeig uns, wer du bist, was du suchst und wo du dich weiterentwickeln möchtest."
+    ],
+    [
+     "Lass uns sprechen!",
+     "Wir melden uns für ein lockeres Gespräch – um dich kennenzulernen, deine Fragen zu beantworten und herauszufinden, was zu dir passt."
+    ],
+    [
+     "Wir finden den passenden Job",
+     "Über unser Netzwerk aus Hotels und Restaurants bringen wir dich mit einem Arbeitsplatz zusammen, der zu dir passt."
+    ],
+    [
+     "Starte dein Abenteuer!",
+     "Wir begleiten dich auf dem ganzen Weg – von der Vertragsunterzeichnung bis zum Ankommen im neuen Job."
+    ]
+   ],
+   "banner_h": "Der Fragebogen dauert nur 2 Minuten",
+   "banner_p": "Werde Teil unseres Talent-Pools – wir senden dir Angebote, die wirklich zu deiner Erfahrung passen.",
+   "banner_cta": "Fragebogen ausfüllen"
+  },
+  "employers": {
+   "eyebrow": "Für Arbeitgeber",
+   "h2": "Die richtigen Mitarbeitenden für Ihren Betrieb –",
+   "h2_em": "ohne endlose Suche.",
+   "p": "Wir kennen Hotellerie und Gastronomie aus eigener Praxis. Deshalb schauen wir über den Lebenslauf hinaus – auf echtes Können, Motivation und darauf, ob jemand in Ihr Team passt.",
+   "benefits": [
+    "Über 15 Jahre praktische Erfahrung in Hotellerie und Gastronomie",
+    "Sorgfältige Vorauswahl – Sie erhalten nur passende Profile",
+    "Geprüfte Erfahrung, Sprachkenntnisse und Verfügbarkeit",
+    "EU-Bürger und Bewerber mit gültiger Arbeitserlaubnis",
+    "14 Tage kostenlose Ersatzgarantie"
+   ],
+   "cta": "Unverbindliche Anfrage",
+   "or": "oder schreiben Sie an",
+   "card_h": "Welche Stellen wir besetzen",
+   "depts": [
+    [
+     "Service & Bar",
+     "Chef de Rang, Commis de Rang, Servicekräfte, Barkeeper"
+    ],
+    [
+     "Küche",
+     "Chef de Partie, Commis, Sous Chef, Küchenhilfen"
+    ],
+    [
+     "Housekeeping",
+     "Zimmermädchen, Reinigungskräfte, Haustechnik"
+    ],
+    [
+     "Rezeption & Front Office",
+     "Rezeptionisten, Night Audit, Guest Relations"
+    ],
+    [
+     "Management",
+     "Abteilungsleitungen und ausgewählte Führungspositionen"
+    ]
+   ],
+   "modal_h": "Personalanfrage",
+   "modal_p": "Füllen Sie das kurze Formular aus – Sie erhalten eine PDF-Zusammenfassung per E-Mail und wir melden uns persönlich.",
+   "modal_full": "Formular im Vollbild öffnen",
+   "rev_label": "Google-Bewertung",
+   "rev_count": "9 Bewertungen",
+   "rev_all": "Alle Bewertungen",
+   "rev_hotel": "Hotel",
+   "rev_candidate": "Bewerber/in"
+  },
+  "cv": {
+   "badge": "Für Bewerber komplett kostenlos",
+   "h2": "Ein professioneller Lebenslauf für die Hotellerie –",
+   "h2_em": "in wenigen Minuten.",
+   "p": "Unser CV Builder führt dich Schritt für Schritt – mit fertigen Tätigkeitsbeschreibungen für Hotels und Restaurants, auf Deutsch, Englisch und Tschechisch. Ohne Registrierung, mit fertigem PDF zum Download.",
+   "tpl_label": "Vorlage wählen",
+   "tpl": {
+    "modern": "Modern",
+    "classic": "Klassisch",
+    "executive": "Executive"
+   },
+   "cta": "Lebenslauf kostenlos erstellen"
+  },
+  "about": {
+   "eyebrow": "Über uns",
+   "h2": "Ich kenne die Gastronomie von innen.",
+   "p1": "Ich habe die Hotellerie nicht hinter einem Schreibtisch kennengelernt, sondern im täglichen Betrieb – im Kontakt mit Gästen, beim Lösen operativer Herausforderungen und mit wachsender Verantwortung in Europa und Neuseeland.",
+   "p2": "Ich habe NorthPeak Staffing gegründet, um einen persönlichen und praxisnahen Ansatz in die Personalvermittlung zu bringen: ehrliche Informationen, realistische Erwartungen und verlässliche Arbeitgeber.",
+   "quote": "Gute Personalvermittlung beginnt mit einem echten Verständnis für den Arbeitsalltag.",
+   "name": "Vojtěch Machula",
+   "role": "Gründer von NorthPeak Staffing",
+   "more": "Die ganze Geschichte"
+  },
+  "blog": {
+   "eyebrow": "Blog & Ratgeber",
+   "h2": "Bevor du für die Arbeit ins Ausland gehst",
+   "all": "Alle Artikel",
+   "cats": [
+    "Gehälter",
+    "Ratgeber",
+    "Erfahrungsbericht",
+    "Für Arbeitgeber"
+   ]
+  },
+  "alts": {
+   "hero": "Verschneite Alpenlandschaft in Österreich",
+   "service": "Kellner bedient Gäste im Hotelrestaurant",
+   "kitchen": "Koch bereitet Speisen in einer Hotelküche zu",
+   "reception": "Rezeptionistin begrüßt Gäste an der Hotelrezeption",
+   "housekeeping": "Zimmermädchen bereitet ein Hotelzimmer vor"
+  }
+ },
+ "reviews": {
+  "rating": "5,0",
+  "count": 9,
+  "items": [
+   {
+    "name": "Hotel Garni Siegmundshof",
+    "role": "hotel",
+    "lang": "de",
+    "text": "Bisher haben alle vorgeschlagenen Kandidatinnen und Kandidaten gepasst, wurden eingestellt und haben unsere Erwartungen voll erfüllt. […] Wir können NorthPeak Staffing jedem Hotel- und Gastronomiebetrieb bestens empfehlen!"
+   },
+   {
+    "name": "Andrea Johnston",
+    "role": "candidate",
+    "lang": "en",
+    "text": "He went above and beyond to secure a job for me, supporting me every step of the way with total transparency and real effort."
+   },
+   {
+    "name": "Miroslav Grossmann",
+    "role": "candidate",
+    "lang": "cs",
+    "text": "Od začátku až do konce skvělá podpora, průběžná kontrola všeho potřebného a ochota pomoci s čímkoliv."
+   },
+   {
+    "name": "Carmen Gheu",
+    "role": "candidate",
+    "lang": "en",
+    "text": "He is a true professional who handles everything with a lot of care and expertise. I highly recommend this agency."
+   },
+   {
+    "name": "Karolína Tomešová",
+    "role": "candidate",
+    "lang": "cs",
+    "text": "Práci v zahraničí jsem hledala poprvé a díky Vojtovi vše proběhlo bezstarostně a s lehkostí."
+   },
+   {
+    "name": "Maria Chmielowicz",
+    "role": "candidate",
+    "lang": "en",
+    "text": "The whole recruitment process went smoothly, and I’m very happy with the job opportunity."
+   },
+   {
+    "name": "Patrícia Liptáková",
+    "role": "candidate",
+    "lang": "sk",
+    "text": "Zakladá si na tom, aby mal osobný kontakt so zamestnávateľom […] Určite odporúčam."
+   }
+  ]
+ }
 }

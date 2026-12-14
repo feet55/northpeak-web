@@ -29,6 +29,8 @@ def page_path(key, lang):
         return '/terms---conditions' if lang == 'en' else pre + '/terms-conditions'
     if key == 'cv':
         return '/cv/'
+    if key.startswith('#'):
+        return (pre + '/' if pre else '/') + key
     return f'{pre}/{key}'
 
 SOCIAL = [
@@ -49,6 +51,41 @@ VER = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d%H%M')
 SOCIAL_ORDER = ['Facebook', 'WhatsApp', 'Instagram', 'LinkedIn']
 SOCIAL = sorted([x for x in SOCIAL if x[0] in SOCIAL_ORDER], key=lambda x: SOCIAL_ORDER.index(x[0]))
 
+OG_DIR = os.path.join(OUT, 'assets', 'og')
+
+def og_image(name):
+    """1200x630 JPG for social sharing, generated from the page image."""
+    if not name:
+        name = HOME['images']['hero']
+    base = os.path.splitext(name)[0] + '.jpg'
+    dst = os.path.join(OG_DIR, base)
+    if not os.path.exists(dst):
+        from PIL import Image
+        os.makedirs(OG_DIR, exist_ok=True)
+        im = Image.open(os.path.join(OUT, 'assets', 'img', name)).convert('RGB')
+        w, h = im.size; r = 1200 / 630
+        if w / h > r:
+            nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:
+            nh = int(w / r); top = int((h - nh) * 0.3); im = im.crop((0, top, w, top + nh))
+        im.resize((1200, 630), Image.LANCZOS).save(dst, quality=82, optimize=True, progressive=True)
+    return '/assets/og/' + base
+
+MONTHS = {'cs': ['ledna', 'února', 'března', 'dubna', 'května', 'června', 'července', 'srpna', 'září', 'října', 'listopadu', 'prosince'],
+          'de': ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+          'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']}
+
+def fmt_date(m, lang):
+    iso = (m.get('iso') or '')[:10]
+    if not iso:
+        return m.get('date', '')
+    y, mo, d = (int(x) for x in iso.split('-'))
+    if lang == 'cs':
+        return f'{d}. {MONTHS["cs"][mo - 1]} {y}'
+    if lang == 'de':
+        return f'{d}. {MONTHS["de"][mo - 1]} {y}'
+    return f'{MONTHS["en"][mo - 1]} {d}, {y}'
+
 def esc(s):
     return html.escape(s or '', quote=True)
 
@@ -57,9 +94,17 @@ def write(path, content):
     os.makedirs(os.path.dirname(fp), exist_ok=True)
     open(fp, 'w').write(content)
 
-def post_cards(lang, exclude=None, limit=None):
-    t = i18n[lang]
+def sorted_posts(lang):
     posts = sorted(meta['posts'].items(), key=lambda kv: kv[1].get('iso', ''), reverse=True)
+    return [p for p in posts if p[1]['lang'] == lang] + [p for p in posts if p[1]['lang'] != lang]
+
+def post_cards(lang, exclude=None, limit=None, only=None):
+    t = i18n[lang]
+    posts = sorted_posts(lang)
+    if only == 'same':
+        posts = [p for p in posts if p[1]['lang'] == lang]
+    elif only == 'other':
+        posts = [p for p in posts if p[1]['lang'] != lang]
     cards = []
     for slug, m in posts:
         if slug == exclude:
@@ -67,15 +112,15 @@ def post_cards(lang, exclude=None, limit=None):
         thumb = m.get('thumb') or m.get('og') or ''
         badge = {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]
         cards.append(
-            f'<a class="card" href="/{slug}"><div class="ph" style="background-image:url(/assets/img/{thumb})"></div>'
-            f'<div class="bd"><div class="meta"><span class="badge">{badge}</span>{esc(m.get("date", ""))}</div>'
+            f'<a class="card" href="/{slug}"><div class="ph" role="img" aria-label="{esc(m.get("list_title") or m["title"])}" style="background-image:url(/assets/img/{thumb})"></div>'
+            f'<div class="bd"><div class="meta"><span class="badge">{badge}</span>{esc(fmt_date(m, lang))}</div>'
             f'<h3>{esc(m.get("list_title") or m["title"])}</h3><p>{esc(m.get("teaser") or m["desc"])}</p>'
             f'<span class="more">{t["read_more"]} →</span></div></a>')
         if limit and len(cards) >= limit:
             break
     return '<div class="posts">' + ''.join(cards) + '</div>'
 
-def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=None, post=False, legal=False, jsonld=None):
+def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=None, post=False, legal=False, jsonld=None, noindex=False):
     t = i18n[lang]
     h = HOME[lang]
     link = lambda k: page_path(k, lang)
@@ -86,12 +131,14 @@ def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=
                       og=og, alternates=alternates or [], switch=switch or [], post=post, legal=legal,
                       link=link, home=link('home'), social=SOCIAL, staging=STAGING, base=BASE_URL, ver=VER,
                       year=datetime.date.today().year, nav=nav, links=HOME['links'], cta_jobs=h['cta_jobs'],
-                      jsonld=jsonld)
+                      jsonld=jsonld, noindex=noindex or STAGING, og_img=og_image(og))
 
 def home_body(lang):
     h = HOME[lang]
     posts = []
-    for slug in HOME['blog']:
+    pick = [s for s, m in sorted_posts(lang) if m['lang'] == lang][:2]
+    pick += [s for s in HOME['blog'] if s not in pick][:4 - len(pick)]
+    for slug in pick:
         m = meta['posts'][slug]
         posts.append({'slug': slug, 'thumb': m.get('thumb') or m.get('og'), 'title': m.get('list_title') or m['title'],
                       'teaser': m.get('teaser') or m['desc'], 'badge': {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]})
@@ -140,7 +187,9 @@ def build():
                         f'<iframe class="req-frame" src="{FORM_URL}" title="{t["request_title"]}" loading="eager" allow="clipboard-write"></iframe>'
                         f'<div class="wrap req-alt"><a href="{FORM_URL}" target="_blank" rel="noopener">{t["request_open"]} ↗</a></div>')
                 html_out = render(key, lang, body, f'{t["request_title"]} | NorthPeak Staffing', t['request_desc'], path,
-                                  og='offering-2.webp', alternates=alternates, switch=switch)
+                                  og='business-meeting-recruitment.webp', alternates=alternates, switch=switch, noindex=True)
+                write(path, html_out)
+                continue
             elif key == 'home':
                 h = HOME[lang]
                 html_out = render(key, lang, home_body(lang), h['title'], h['desc'], path, og=HOME['images']['hero'],
@@ -149,7 +198,8 @@ def build():
                 m = meta['pages'][key][lang]
                 body = fix_links(fragment(lang, key), lang)
                 if key == 'blog':
-                    body = body.replace('<!--BLOGLIST-->', post_cards(lang))
+                    body = body.replace('<!--BLOGLIST-->', post_cards(lang, only='same') +
+                                        f'<h2 class="other-lang">{t["other_lang_posts"]}</h2>' + post_cards(lang, only='other'))
                     if 'class="posts"' not in body:
                         body += f'<section class="sec"><div class="wrap">{post_cards(lang)}</div></section>'
                 if key == 'our-services-for-employers':
@@ -157,7 +207,7 @@ def build():
                 html_out = render(key, lang, body, m['title'], m['desc'], path, og=m.get('og'),
                                   alternates=alternates, switch=switch, legal=key in LEGAL)
             write(path, html_out)
-            urls.append(path)
+            urls.append((path, [(a, b) for a, b in alternates]))
     # blog posts
     for slug, m in meta['posts'].items():
         lang = m['lang']
@@ -179,10 +229,13 @@ def build():
             s = re.sub(r'<p>(&lt;\s*)?(Newer|Older) Post( &gt;)?</p>', '', s)
             content.append(s)
         hero_img = m.get('thumb') or hero_bg
+        content = [re.sub(r'<(/?)h1\b', r'<\1h2', c) for c in content]
         hero = (f'<section class="sec band post-hero" style="--bg:url(/assets/img/{hero_img})"><div class="wrap">'
-                f'<p class="meta">{t["by"]} Vojtech Machula · {esc(m.get("date", ""))}</p>'
+                f'<p class="meta">{t["by"]} <a href="{page_path("about", lang)}">Vojtěch Machula</a> · <time datetime="{m.get("iso", "")[:10]}">{esc(fmt_date(m, lang))}</time></p>'
                 f'<h1>{esc(m.get("list_title") or m["title"])}</h1></div></section>')
         body = hero + '<div class="article">' + '\n'.join(content) + '</div>'
+        body += (f'<section class="sec"><div class="wrap"><div class="post-cta"><h2>{t["post_cta_h"]}</h2><p>{t["post_cta_p"]}</p>'
+                 f'<p class="btns"><a class="btn" href="{HOME["links"]["talent_pool"]}" target="_blank" rel="noopener">{t["post_cta_btn"]} ↗</a></p></div></div></section>')
         body += (f'<section class="sec"><div class="wrap"><h2>{t["more_posts"]}</h2>{post_cards(lang, exclude=slug, limit=3)}'
                  f'<p style="margin-top:24px"><a class="back" href="{page_path("blog", lang)}">← {t["back_blog"]}</a></p></div></section>')
         path = '/' + slug
@@ -190,17 +243,25 @@ def build():
         html_out = render('post', lang, body, m['title'], m['desc'], path, og=m.get('og') or hero_img,
                           alternates=[], switch=switch, post=True)
         write(path, html_out)
-        urls.append(path)
+        urls.append((path, []))
     # sitemap + robots + .htaccess
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in urls:
-        sm.append(f'<url><loc>{BASE_URL}{u}</loc></url>')
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    today = datetime.date.today().isoformat()
+    for u, alts in urls:
+        lm = today
+        slug = u.strip('/')
+        if slug in meta['posts'] and meta['posts'][slug].get('iso'):
+            lm = meta['posts'][slug]['iso'][:10]
+        x = ''.join(f'<xhtml:link rel="alternate" hreflang="{a}" href="{BASE_URL}{b}"/>' for a, b in alts)
+        sm.append(f'<url><loc>{BASE_URL}{u}</loc><lastmod>{lm}</lastmod>{x}</url>')
     sm.append('</urlset>')
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
     robots = 'User-agent: *\nDisallow: /\n' if STAGING else f'User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n'
     open(os.path.join(OUT, 'robots.txt'), 'w').write(robots)
     shutil.copy(os.path.join(SRC, 'htaccess'), os.path.join(OUT, '.htaccess'))
     shutil.copy(os.path.join(SRC, '404.html'), os.path.join(OUT, '404.html'))
+    shutil.copy(os.path.join(SRC, 'php', '_cv.php'), os.path.join(OUT, '_cv.php'))
     tw = os.path.join(ROOT, 'tools', 'tw')
     import subprocess
     subprocess.run(['npx', 'tailwindcss', '-c', 'tailwind.config.js', '-i', os.path.join(SRC, 'assets', 'css', 'input.css'),

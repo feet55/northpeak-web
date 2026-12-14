@@ -10,10 +10,6 @@
         "Home"
       ],
       [
-        "specialities",
-        "Jobs & Opportunities"
-      ],
-      [
         "about",
         "About us"
       ],
@@ -37,7 +33,7 @@
         "About us"
       ],
       [
-        "specialities",
+        "#positions",
         "Jobs & Opportunities"
       ],
       [
@@ -78,7 +74,11 @@
     "footer_claim": "Seasonal and long-term hospitality jobs in Austria, Germany, the Netherlands and on river cruise ships. We grow together.",
     "contact_h": "Contact",
     "gdpr": "Privacy policy",
-    "terms": "Terms & Conditions"
+    "terms": "Terms & Conditions",
+    "other_lang_posts": "Articles in other languages",
+    "post_cta_h": "Looking for a seasonal job in hospitality?",
+    "post_cta_p": "Fill in our 2-minute questionnaire and we will send you offers that match your experience – free of charge for candidates.",
+    "post_cta_btn": "Fill in the questionnaire"
   },
   "cs": {
     "html_lang": "cs",
@@ -89,10 +89,6 @@
       [
         "home",
         "Domovská stránka"
-      ],
-      [
-        "specialities",
-        "Pracovní místa a příležitosti"
       ],
       [
         "our-services-for-employers",
@@ -122,7 +118,7 @@
         "O nás"
       ],
       [
-        "specialities",
+        "#positions",
         "Pracovní místa"
       ],
       [
@@ -163,7 +159,11 @@
     "footer_claim": "Sezónní i dlouhodobá práce v hotelnictví a gastronomii v Rakousku, Německu, Nizozemsku a na říčních lodích. We grow together.",
     "contact_h": "Kontakt",
     "gdpr": "Ochrana osobních údajů (GDPR)",
-    "terms": "Obchodní podmínky"
+    "terms": "Obchodní podmínky",
+    "other_lang_posts": "Články v dalších jazycích",
+    "post_cta_h": "Hledáte sezónní práci v hotelnictví?",
+    "post_cta_p": "Vyplňte náš dvouminutový dotazník a pošleme vám nabídky, které odpovídají vašim zkušenostem – pro kandidáty zdarma.",
+    "post_cta_btn": "Vyplnit dotazník"
   },
   "de": {
     "html_lang": "de-AT",
@@ -174,10 +174,6 @@
       [
         "home",
         "Startseite"
-      ],
-      [
-        "specialities",
-        "Jobs & Stellenangebote"
       ],
       [
         "our-services-for-employers",
@@ -207,7 +203,7 @@
         "Über uns"
       ],
       [
-        "specialities",
+        "#positions",
         "Jobs & Stellenangebote"
       ],
       [
@@ -248,6 +244,10 @@
     "footer_claim": "Saison- und Dauerstellen in Hotellerie und Gastronomie in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen. We grow together.",
     "contact_h": "Kontakt",
     "gdpr": "Datenschutz",
-    "terms": "AGB"
+    "terms": "AGB",
+    "other_lang_posts": "Artikel in anderen Sprachen",
+    "post_cta_h": "Sie suchen einen Saisonjob in Hotellerie & Gastronomie?",
+    "post_cta_p": "Füllen Sie unseren 2-Minuten-Fragebogen aus und wir senden Ihnen passende Angebote – für Bewerber kostenlos.",
+    "post_cta_btn": "Fragebogen ausfüllen"
   }
 }

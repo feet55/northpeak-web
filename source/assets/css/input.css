@@ -192,3 +192,12 @@
   html { scroll-behavior: auto; }
   .animate-ping { animation: none; }
 }
+
+@layer components {
+  .post-cta { @apply rounded-3xl bg-ice p-7 text-center sm:p-10; }
+  .post-cta h2 { @apply mt-0; }
+  .post-cta p { @apply mx-auto max-w-2xl; }
+  h2.other-lang { @apply mt-16 mb-6 text-2xl; }
+  .founder-name { @apply mt-3 text-white/90; }
+  .post-hero .meta a { @apply underline decoration-white/40 underline-offset-4 hover:decoration-white; }
+}

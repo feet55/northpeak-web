@@ -23,40 +23,20 @@
   "about": {
    "en": {
     "path": "/about",
-    "title": "About Us – Our Story & Hospitality Experience | NorthPeak Staffing",
-    "desc": "The story behind NorthPeak Staffing: 15+ years of hands-on hospitality experience in Europe and New Zealand shaped our practical, personal approach to recruitment.",
+    "title": "About Us – Our Story | NorthPeak Staffing",
+    "desc": "15+ years of hands-on hospitality experience in Europe and New Zealand shaped our practical, personal approach to recruitment. Meet founder Vojtěch Machula.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/about",
-    "title": "O nás – náš příběh a zkušenosti z hotelnictví | NorthPeak Staffing",
-    "desc": "Příběh NorthPeak Staffing: více než 15 let praxe v hotelnictví v Evropě a na Novém Zélandu formuje náš osobní a praktický přístup k náboru.",
+    "title": "O nás – náš příběh | NorthPeak Staffing",
+    "desc": "Více než 15 let praxe v hotelnictví v Evropě a na Novém Zélandu formuje náš osobní a praktický přístup k náboru. Seznamte se se zakladatelem Vojtěchem Machulou.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/about",
-    "title": "Über uns – unsere Geschichte & Erfahrung | NorthPeak Staffing",
-    "desc": "Die Geschichte von NorthPeak Staffing: über 15 Jahre Praxis in Hotellerie und Gastronomie in Europa und Neuseeland prägen unseren persönlichen Ansatz in der Personalvermittlung.",
-    "og": "symbol.webp"
-   }
-  },
-  "specialities": {
-   "en": {
-    "path": "/specialities",
-    "title": "Hospitality Jobs Abroad with Accommodation | NorthPeak Staffing",
-    "desc": "Explore seasonal jobs in hotels, restaurants and on river cruise ships in Austria, Germany and the Netherlands. We guide you from application to arrival.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/specialities",
-    "title": "Práce v hotelnictví v zahraničí s ubytováním | NorthPeak Staffing",
-    "desc": "Sezónní práce v hotelech, restauracích a na říčních lodích v Rakousku, Německu a Nizozemsku. Provedeme vás celým procesem – od přihlášky po nástup.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/specialities",
-    "title": "Jobs in Hotellerie & Gastronomie mit Unterkunft | NorthPeak Staffing",
-    "desc": "Saisonstellen in Hotels, Restaurants und auf Flusskreuzfahrtschiffen in Österreich, Deutschland und den Niederlanden – mit Unterkunft und Begleitung von der Bewerbung bis zum Start.",
+    "title": "Über uns – unsere Geschichte | NorthPeak Staffing",
+    "desc": "Über 15 Jahre Praxis in Hotellerie und Gastronomie in Europa und Neuseeland prägen unseren persönlichen Ansatz. Lernen Sie Gründer Vojtěch Machula kennen.",
     "og": "symbol.webp"
    }
   },
@@ -64,7 +44,7 @@
    "en": {
     "path": "/contact",
     "title": "Contact | NorthPeak Staffing",
-    "desc": "Get in touch with NorthPeak Staffing about hospitality jobs abroad or staffing for your hotel or restaurant. Phone +420 773 233 229, info@northpeakstaffing.com.",
+    "desc": "Contact NorthPeak Staffing about hospitality jobs abroad or staff for your hotel or restaurant. Phone and WhatsApp +420 773 233 229, info@northpeakstaffing.com.",
     "og": "symbol.webp"
    },
    "cs": {
@@ -76,7 +56,7 @@
    "de": {
     "path": "/de-at/contact",
     "title": "Kontakt | NorthPeak Staffing",
-    "desc": "Kontaktieren Sie NorthPeak Staffing zu Jobs in Hotellerie und Gastronomie im Ausland oder zu Personal für Ihren Betrieb. Telefon +420 773 233 229, info@northpeakstaffing.com.",
+    "desc": "Kontakt zu NorthPeak Staffing: Jobs in Hotellerie und Gastronomie oder Personal für Ihren Betrieb. Telefon und WhatsApp +420 773 233 229.",
     "og": "symbol.webp"
    }
   },
@@ -95,27 +75,27 @@
    },
    "de": {
     "path": "/de-at/build-your-cv",
-    "title": "Lebenslauf kostenlos erstellen – CV Builder | NorthPeak Staffing",
-    "desc": "Erstelle in wenigen Minuten einen professionellen Lebenslauf für Jobs in Hotellerie und Gastronomie. Kostenlos, ohne Registrierung, auf Deutsch und Englisch – als fertiges PDF.",
+    "title": "Lebenslauf kostenlos erstellen | NorthPeak Staffing",
+    "desc": "Professioneller Lebenslauf für Jobs in Hotellerie und Gastronomie in wenigen Minuten. Kostenlos, ohne Registrierung, auf Deutsch, Englisch und Tschechisch.",
     "og": "symbol.webp"
    }
   },
   "blog": {
    "en": {
     "path": "/blog",
-    "title": "Blog – Seasonal Hospitality Jobs in Austria & Europe | NorthPeak Staffing",
+    "title": "Blog – Hospitality Jobs in Austria | NorthPeak Staffing",
     "desc": "Guides and real stories about seasonal hospitality jobs in Austria and Europe: salaries, best regions, languages and what working abroad is really like.",
     "og": "symbol.webp"
    },
    "cs": {
     "path": "/cs/blog",
-    "title": "Blog – sezónní práce v hotelnictví v Rakousku a Evropě | NorthPeak Staffing",
+    "title": "Blog – práce v hotelnictví v zahraničí | NorthPeak Staffing",
     "desc": "Průvodci a skutečné příběhy o sezónní práci v hotelnictví v Rakousku a Evropě: platy, nejlepší regiony, jazyky a jaká je práce v zahraničí doopravdy.",
     "og": "symbol.webp"
    },
    "de": {
     "path": "/de-at/blog",
-    "title": "Blog – Saisonjobs in Hotellerie & Gastronomie | NorthPeak Staffing",
+    "title": "Blog – Saisonjobs in der Hotellerie | NorthPeak Staffing",
     "desc": "Ratgeber und Erfahrungsberichte zu Saisonjobs in Österreich und Europa: Gehälter, die besten Regionen, Sprachen und wie die Arbeit im Ausland wirklich ist.",
     "og": "symbol.webp"
    }
@@ -164,28 +144,28 @@
  "posts": {
   "can-foreigners-work-in-austria-without-speaking-german-how-to-get-a-seasonal-job-in-hospitality-2026": {
    "path": "/can-foreigners-work-in-austria-without-speaking-german-how-to-get-a-seasonal-job-in-hospitality-2026",
-   "title": "Hospitality Jobs in Austria | Northpeak",
+   "title": "Work in Austria Without German? Seasonal Jobs 2026/27",
    "desc": "Find seasonal hospitality jobs in Austria for English speakers in 2026. Apply now to start your adventure in the DACH region!",
    "lang": "en",
    "date": "April 19, 2026",
-   "og": "german-1.webp",
-   "list_title": "Can Foreigners Work in Austria Without Speaking German? – How to Get a Seasonal Job in Hospitality 2026",
+   "og": "keep-calm-learn-german.webp",
+   "list_title": "Can Foreigners Work in Austria Without Speaking German? – How to Get a Seasonal Job in Hospitality (2026/27)",
    "teaser": "Find seasonal hospitality jobs in Austria for English speakers in 2026. Apply now to start your adventure in the DACH region!",
    "order": 5,
-   "thumb": "german-1.webp",
+   "thumb": "keep-calm-learn-german.webp",
    "iso": "2026-04-19"
   },
   "what-it-s-really-like-working-on-a-river-cruise-ship-my-8-year-story": {
    "path": "/what-it-s-really-like-working-on-a-river-cruise-ship-my-8-year-story",
-   "title": "River Cruise Ship Jobs | Northpeak Staffing",
+   "title": "Working on a River Cruise Ship: My 8-Year Story",
    "desc": "Read about 8 years of life on a river cruise ship. Discover hospitality jobs & the adventure of working abroad. Apply today!",
    "lang": "en",
    "date": "June 17, 2026",
-   "og": "img-6637.webp",
+   "og": "river-cruise-ship.webp",
    "list_title": "What It's Really Like Working on a River Cruise Ship: My 8-Year Story",
    "teaser": "Read about 8 years of life on a river cruise ship. Discover hospitality jobs & the adventure of working abroad. Apply today!",
    "order": 2,
-   "thumb": "img-6637.webp",
+   "thumb": "river-cruise-ship.webp",
    "iso": "2026-06-17"
   },
   "personalmangel-in-der-hotellerie-warum-gute-mitarbeiter-nicht-das-eigentliche-problem-sind": {
@@ -194,16 +174,16 @@
    "desc": "Warum Hotels trotz Fachkräftemangel gute Mitarbeiter finden können – und worauf es bei Saisonpersonal, Auswahl und Recruiting wirklich ankommt.",
    "lang": "de",
    "date": "August 7, 2026",
-   "og": "northpeak-blog-banner.webp",
+   "og": "hotel-managers-mountain-view.webp",
    "list_title": "Personalmangel in der Hotellerie: Warum gute Mitarbeiter nicht das eigentliche Problem sind",
    "teaser": "Warum Hotels trotz Fachkräftemangel gute Mitarbeiter finden können – und worauf es bei Saisonpersonal, Auswahl und Recruiting wirklich ankommt.",
    "order": 1,
-   "thumb": "northpeak-blog-banner.webp",
+   "thumb": "hotel-managers-mountain-view.webp",
    "iso": "2026-08-07"
   },
   "jak-hledat-praci-v-zahranici-a-proc-na-to-nemusis-byt-sam": {
    "path": "/jak-hledat-praci-v-zahranici-a-proc-na-to-nemusis-byt-sam",
-   "title": "Job Abroad in Hospitality | Northpeak Staffing | DACH",
+   "title": "How to Find a Hospitality Job Abroad | NorthPeak",
    "desc": "Learn how to find seasonal hospitality jobs abroad. Get expert tips & connect with recruitment agencies for support.",
    "lang": "en",
    "date": "March 25, 2026",
@@ -215,25 +195,25 @@
   },
   "cestovani-jako-droga": {
    "path": "/cestovani-jako-droga",
-   "title": "Cestování jako Droga",
-   "desc": "Život a práce v zahraničí – svoboda cestování a hledání místa, kterému lze říkat domov.",
+   "title": "Cestování jako droga: práce v zahraničí | NorthPeak",
+   "desc": "Proč cestování a práce v zahraničí návykově lákají – osobní pohled zakladatele NorthPeak Staffing na sezónní práci, svobodu a nové začátky.",
    "lang": "cs",
    "date": "September 7, 2026",
-   "og": "codex-image-sep-7-2026-08-27-07-pm.webp",
-   "list_title": "Cestování jako Droga",
+   "og": "campervan-travel-sunset.webp",
+   "list_title": "Cestování jako droga",
    "teaser": "Život a práce v zahraničí – svoboda cestování a hledání místa, kterému lze říkat domov.",
    "order": 0,
-   "thumb": "codex-image-sep-7-2026-08-27-07-pm.webp",
+   "thumb": "campervan-travel-sunset.webp",
    "iso": "2026-09-07"
   },
   "working-in-austria-vs-switzerland-salary-lifestyle-taxes-and-real-seasonal-job-reality-2026-guide": {
    "path": "/working-in-austria-vs-switzerland-salary-lifestyle-taxes-and-real-seasonal-job-reality-2026-guide",
-   "title": "Seasonal Hospitality Jobs | Northpeak Staffing",
+   "title": "Austria vs Switzerland: Seasonal Jobs Compared (2026/27)",
    "desc": "Compare salaries, lifestyle & taxes for seasonal jobs in Austria & Switzerland. Apply now for opportunities in the Alps!",
    "lang": "en",
    "date": "June 4, 2026",
    "og": "switzerland-flag.webp",
-   "list_title": "Working in Austria vs Switzerland: Salary, lifestyle, taxes and real seasonal job reality (2026 guide)",
+   "list_title": "Working in Austria vs Switzerland: Salary, lifestyle, taxes and real seasonal job reality (2026/27 guide)",
    "teaser": "Compare salaries, lifestyle & taxes for seasonal jobs in Austria & Switzerland. Apply now for opportunities in the Alps!",
    "order": 3,
    "thumb": "switzerland-flag.webp",
@@ -241,66 +221,66 @@
   },
   "20-essential-german-words-every-waiter-should-know-before-working-in-austria": {
    "path": "/20-essential-german-words-every-waiter-should-know-before-working-in-austria",
-   "title": "German Words for Waiters | Northpeak Staffing",
+   "title": "20 German Words Every Waiter Needs in Austria | NorthPeak",
    "desc": "Learn 20 key German words for waiters in Austria. Boost your confidence for seasonal hospitality jobs. Start your journey today!",
    "lang": "en",
    "date": "June 4, 2026",
-   "og": "chatgpt-image-jun-4-2026-at-09-51-09-am.webp",
+   "og": "german-words-for-waiters.webp",
    "list_title": "20 Essential German Words Every Waiter Should Know Before Working in Austria",
    "teaser": "Learn 20 key German words for waiters in Austria. Boost your confidence for seasonal hospitality jobs. Start your journey today!",
    "order": 4,
-   "thumb": "chatgpt-image-jun-4-2026-at-09-51-09-am.webp",
+   "thumb": "german-words-for-waiters.webp",
    "iso": "2026-06-04"
   },
   "how-to-get-a-seasonal-job-in-austria-2026-guide": {
    "path": "/how-to-get-a-seasonal-job-in-austria-2026-guide",
-   "title": "Seasonal Jobs Austria | Northpeak Staffing | DACH",
+   "title": "How to Get a Seasonal Job in Austria (2026/27 Guide)",
    "desc": "Learn how to find seasonal hospitality jobs in Austria. Get tips on applications, language skills, and salary expectations today!",
    "lang": "en",
    "date": "March 24, 2026",
-   "og": "pexels-photo-33213154-c0e425df.webp",
-   "list_title": "How to Get a Seasonal Job in Austria (2026 Guide)",
+   "og": "alpine-lake-clouds.webp",
+   "list_title": "How to Get a Seasonal Job in Austria (2026/27 Guide)",
    "teaser": "Learn how to find seasonal hospitality jobs in Austria. Get tips on applications, language skills, and salary expectations today!",
-   "thumb": "pexels-photo-33213154-c0e425df.webp",
+   "thumb": "alpine-lake-clouds.webp",
    "iso": "2026-03-24"
   },
   "best-places-to-work-in-austria-2026-tyrol-vs-salzburg-vs-vorarlberg": {
    "path": "/best-places-to-work-in-austria-2026-tyrol-vs-salzburg-vs-vorarlberg",
-   "title": "Best Places to Work in Austria | Northpeak Staffing",
+   "title": "Best Places to Work in Austria 2026/27: Tyrol vs Salzburg",
    "desc": "Compare Tyrol, Salzburg & Vorarlberg for seasonal hospitality jobs. Find your ideal work-life balance today!",
    "lang": "en",
    "date": "March 24, 2026",
-   "og": "lech-dorf-omeshorn.webp",
-   "list_title": "Best Places to Work in Austria (2026): Tyrol vs Salzburg vs Vorarlberg",
+   "og": "lech-village-winter.webp",
+   "list_title": "Best Places to Work in Austria (2026/27): Tyrol vs Salzburg vs Vorarlberg",
    "teaser": "Compare Tyrol, Salzburg & Vorarlberg for seasonal hospitality jobs. Find your ideal work-life balance today!",
    "order": 8,
-   "thumb": "lech-dorf-omeshorn.webp",
+   "thumb": "lech-village-winter.webp",
    "iso": "2026-03-24"
   },
   "salary-in-austria-hospitality-jobs-2026-what-you-really-earn": {
    "path": "/salary-in-austria-hospitality-jobs-2026-what-you-really-earn",
-   "title": "Austria Hospitality Salaries | Northpeak Staffing",
+   "title": "Hospitality Salaries in Austria 2026/27 | NorthPeak",
    "desc": "Learn about average salaries in Austria's hospitality jobs for 2026, including tips & tax refunds. Maximize your earnings today!",
    "lang": "en",
    "date": "March 24, 2026",
-   "og": "moeny.webp",
-   "list_title": "Salary in Austria Hospitality Jobs (2026): What You Really Earn",
+   "og": "euro-banknotes.webp",
+   "list_title": "Salary in Austria Hospitality Jobs (2026/27): What You Really Earn",
    "teaser": "Learn about average salaries in Austria's hospitality jobs for 2026, including tips & tax refunds. Maximize your earnings today!",
    "order": 9,
-   "thumb": "moeny.webp",
+   "thumb": "euro-banknotes.webp",
    "iso": "2026-03-24"
   },
   "how-i-completely-misjudged-my-first-job-abroad": {
    "path": "/how-i-completely-misjudged-my-first-job-abroad",
-   "title": "Hospitality Job Abroad | Northpeak Staffing | DE",
+   "title": "How I Misjudged My First Job Abroad | NorthPeak",
    "desc": "Read about my misjudged first job on a river cruise in Germany. Learn how I found my path in seasonal hospitality. Contact us for opportunities!",
    "lang": "en",
    "date": "March 24, 2026",
-   "og": "a-rosa-river-cruises-54-990x660.webp",
+   "og": "river-cruise-ship-a-rosa.webp",
    "list_title": "How I completely misjudged my first job abroad",
    "teaser": "Read about my misjudged first job on a river cruise in Germany. Learn how I found my path in seasonal hospitality. Contact us for opportunities!",
    "order": 7,
-   "thumb": "a-rosa-river-cruises-54-990x660.webp",
+   "thumb": "river-cruise-ship-a-rosa.webp",
    "iso": "2026-03-24"
   }
  }
