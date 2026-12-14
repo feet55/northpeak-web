@@ -7,6 +7,10 @@ AddDefaultCharset utf-8
 RewriteEngine On
 #__STAGING_GATE__
 
+# Removed pages (Dec 2026) -> sections of the homepage
+RewriteRule ^(cs/|de-at/)?our-services-for-employers/?$ /$1#employers [R=301,L,NE]
+RewriteRule ^(cs/|de-at/)?(kitchen|reception|servis|housekeeping-and-technician)/?$ /$1#positions [R=301,L,NE]
+
 # CV builder lives in /cv/ (relative asset paths need the trailing slash)
 RewriteRule ^cv$ /cv/ [R=301,L]
 RewriteRule ^cv/(.*)$ /_cv.php?__cvp=$1 [L,QSA,B]

@@ -60,26 +60,6 @@
     "og": "symbol.webp"
    }
   },
-  "our-services-for-employers": {
-   "en": {
-    "path": "/our-services-for-employers",
-    "title": "Hospitality Staff for Hotels & Restaurants | NorthPeak for Employers",
-    "desc": "Qualified seasonal and long-term staff for hotels and restaurants in Austria, Germany and Europe. Careful pre-selection, verified candidates, 14-day replacement guarantee.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/our-services-for-employers",
-    "title": "Personál pro hotely a restaurace | NorthPeak pro zaměstnavatele",
-    "desc": "Kvalifikovaný sezónní i dlouhodobý personál pro hotely a restaurace v Rakousku, Německu a Evropě. Pečlivý předvýběr, ověření kandidáti, 14denní garance náhrady.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/our-services-for-employers",
-    "title": "Personal für Hotellerie & Gastronomie | NorthPeak für Arbeitgeber",
-    "desc": "Qualifiziertes Saison- und Dauerpersonal für Hotels und Restaurants in Österreich, Deutschland und Europa. Sorgfältige Vorauswahl, geprüfte Bewerber, 14 Tage Ersatzgarantie.",
-    "og": "symbol.webp"
-   }
-  },
   "contact": {
    "en": {
     "path": "/contact",
@@ -137,86 +117,6 @@
     "path": "/de-at/blog",
     "title": "Blog – Saisonjobs in Hotellerie & Gastronomie | NorthPeak Staffing",
     "desc": "Ratgeber und Erfahrungsberichte zu Saisonjobs in Österreich und Europa: Gehälter, die besten Regionen, Sprachen und wie die Arbeit im Ausland wirklich ist.",
-    "og": "symbol.webp"
-   }
-  },
-  "kitchen": {
-   "en": {
-    "path": "/kitchen",
-    "title": "Kitchen Jobs Abroad – Chef, Commis, Kitchen Helper | NorthPeak Staffing",
-    "desc": "Seasonal kitchen jobs in hotels and restaurants in Austria and Germany: Chef de Partie, Commis de Cuisine and kitchen helpers. Accommodation and meals included.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/kitchen",
-    "title": "Práce v kuchyni v zahraničí – kuchař, commis, pomocná síla | NorthPeak Staffing",
-    "desc": "Sezónní práce v kuchyni hotelů a restaurací v Rakousku a Německu: Chef de Partie, Commis de Cuisine i pomocné síly. Ubytování a strava zdarma.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/kitchen",
-    "title": "Küchenjobs – Koch, Commis, Küchenhilfe | NorthPeak Staffing",
-    "desc": "Saisonjobs in der Küche von Hotels und Restaurants in Österreich und Deutschland: Chef de Partie, Commis de Cuisine und Küchenhilfen. Unterkunft und Verpflegung inklusive.",
-    "og": "symbol.webp"
-   }
-  },
-  "reception": {
-   "en": {
-    "path": "/reception",
-    "title": "Hotel Receptionist Jobs Abroad | NorthPeak Staffing",
-    "desc": "Seasonal front office and reception jobs in hotels in Austria and Germany. Net salary €1,850–2,500, free accommodation and meals.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/reception",
-    "title": "Práce na recepci hotelu v zahraničí | NorthPeak Staffing",
-    "desc": "Sezónní práce na recepci a ve front office hotelů v Rakousku a Německu. Čistá mzda 1 850–2 500 €, ubytování a strava zdarma.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/reception",
-    "title": "Jobs an der Hotelrezeption | NorthPeak Staffing",
-    "desc": "Saisonjobs an der Rezeption und im Front Office von Hotels in Österreich und Deutschland. Netto 1.850–2.500 €, kostenlose Unterkunft und Verpflegung.",
-    "og": "symbol.webp"
-   }
-  },
-  "servis": {
-   "en": {
-    "path": "/servis",
-    "title": "Service & Bar Jobs Abroad – Waiter, Bartender, F&B | NorthPeak Staffing",
-    "desc": "Seasonal service and bar jobs in hotels in Austria and Germany: Chef de Rang, Commis de Rang, bartender and F&B manager. Accommodation and meals included.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/servis",
-    "title": "Práce v servisu a na baru – číšník, barman, F&B manager | NorthPeak Staffing",
-    "desc": "Sezónní práce v servisu a na baru hotelů v Rakousku a Německu: Chef de Rang, Commis de Rang, barman i F&B manager. Ubytování a strava zdarma.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/servis",
-    "title": "Jobs im Service & an der Bar – Kellner, Barkeeper, F&B | NorthPeak Staffing",
-    "desc": "Saisonjobs im Service und an der Bar in Hotels in Österreich und Deutschland: Chef de Rang, Commis de Rang, Barkeeper und F&B Manager. Unterkunft und Verpflegung inklusive.",
-    "og": "symbol.webp"
-   }
-  },
-  "housekeeping-and-technician": {
-   "en": {
-    "path": "/housekeeping-and-technician",
-    "title": "Housekeeping & Hotel Technician Jobs | NorthPeak Staffing",
-    "desc": "Seasonal jobs for room attendants, housekeepers and hotel technicians in Austria and Germany. Accommodation and meals included.",
-    "og": "symbol.webp"
-   },
-   "cs": {
-    "path": "/cs/housekeeping-and-technician",
-    "title": "Práce v housekeepingu a údržbě hotelu | NorthPeak Staffing",
-    "desc": "Sezónní práce pro pokojské, úklid a hotelové techniky v Rakousku a Německu. Ubytování a strava zdarma.",
-    "og": "symbol.webp"
-   },
-   "de": {
-    "path": "/de-at/housekeeping-and-technician",
-    "title": "Jobs im Housekeeping & in der Haustechnik | NorthPeak Staffing",
-    "desc": "Saisonjobs als Zimmermädchen, im Housekeeping und in der Haustechnik in Österreich und Deutschland. Unterkunft und Verpflegung inklusive.",
     "og": "symbol.webp"
    }
   },

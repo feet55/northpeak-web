@@ -44,10 +44,10 @@ env = Environment(loader=FileSystemLoader(os.path.join(SRC, 'templates')), autoe
 tpl = env.get_template('base.html')
 home_tpl = env.get_template('home.html')
 HOME = json.load(open(os.path.join(SRC, 'home.json')))
-VER = datetime.datetime.utcnow().strftime('%Y%m%d%H%M')
+VER = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d%H%M')
 
-SOCIAL = [x for x in SOCIAL if x[0] in ('WhatsApp', 'Instagram', 'LinkedIn')]
-SOCIAL.sort(key=lambda x: ['WhatsApp', 'Instagram', 'LinkedIn'].index(x[0]))
+SOCIAL_ORDER = ['Facebook', 'WhatsApp', 'Instagram', 'LinkedIn']
+SOCIAL = sorted([x for x in SOCIAL if x[0] in SOCIAL_ORDER], key=lambda x: SOCIAL_ORDER.index(x[0]))
 
 def esc(s):
     return html.escape(s or '', quote=True)
@@ -96,7 +96,7 @@ def home_body(lang):
         posts.append({'slug': slug, 'thumb': m.get('thumb') or m.get('og'), 'title': m.get('list_title') or m['title'],
                       'teaser': m.get('teaser') or m['desc'], 'badge': {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]})
     return home_tpl.render(h=h, t=i18n[lang], img=HOME['images'], depts=HOME['departments'], links=HOME['links'],
-                           link=lambda k: page_path(k, lang), posts=posts, form_url=FORM_URL)
+                           link=lambda k: page_path(k, lang), posts=posts, form_url=FORM_URL, reviews=HOME['reviews'], lang=lang)
 
 ORG_JSONLD = json.dumps({
     '@context': 'https://schema.org', '@type': 'EmploymentAgency', 'name': 'NorthPeak Staffing s.r.o.',

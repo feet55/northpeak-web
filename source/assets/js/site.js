@@ -63,6 +63,29 @@
     d.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
   });
 
+  // Google reviews strip: one review at a time, rotates every 12 s, pauses on hover/focus
+  document.querySelectorAll('[data-reviews]').forEach(function (box) {
+    var items = box.querySelectorAll('.review');
+    if (items.length < 2) return;
+    var i = 0, paused = false;
+    box.addEventListener('mouseenter', function () { paused = true; });
+    box.addEventListener('mouseleave', function () { paused = false; });
+    box.addEventListener('focusin', function () { paused = true; });
+    box.addEventListener('focusout', function () { paused = false; });
+    setInterval(function () {
+      if (paused || document.hidden) return;
+      var cur = items[i];
+      cur.classList.add('is-fading');
+      setTimeout(function () {
+        cur.hidden = true; cur.classList.remove('is-fading', 'is-active');
+        i = (i + 1) % items.length;
+        var nx = items[i];
+        nx.classList.add('is-fading'); nx.hidden = false; nx.classList.add('is-active');
+        requestAnimationFrame(function () { nx.classList.remove('is-fading'); });
+      }, 450);
+    }, 12000);
+  });
+
   // CV template switcher
   var img = document.getElementById('tpl-img');
   var btns = document.querySelectorAll('.tpl-btn');

@@ -1,14 +1,14 @@
 {# ============ HERO ============ #}
 <section id="top" class="relative isolate overflow-hidden">
   <img src="/assets/img/{{ img.hero }}" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
-  <div class="absolute inset-0 -z-10 bg-gradient-to-b from-navy/85 via-navy/70 to-navy/95"></div>
+  <div class="absolute inset-0 -z-10 bg-gradient-to-b from-navy/75 via-navy/55 to-navy/85"></div>
   <div class="container-x pb-14 pt-20 sm:pt-28 lg:pb-20 lg:pt-36">
     <p class="reveal inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-white backdrop-blur sm:text-sm">
       <span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#F5B08C] opacity-70"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#F5B08C]"></span></span>
       {{ h.hero.eyebrow }}
     </p>
     <h1 class="reveal mt-7 max-w-4xl font-serif text-[2.6rem] font-semibold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl">
-      {{ h.hero.h1 }} <em class="font-medium italic text-[#F5B08C]">{{ h.hero.h1_em }}</em>
+      {{ h.hero.h1 }} <em class="not-italic text-[#F5B08C]">{{ h.hero.h1_em }}</em>
     </h1>
     <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">{{ h.hero.sub }}</p>
     <div class="reveal mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -78,7 +78,6 @@
       <p class="mt-5 text-xs text-slateMuted">{{ h.positions.modal_note }}</p>
       <div class="mt-7 flex flex-col gap-3 sm:flex-row">
         <a href="{{ links.jobs }}" target="_blank" rel="noopener" class="btn-copper justify-center">{{ h.positions.modal_cta }} <span aria-hidden="true">↗</span></a>
-        <a href="{{ link(dep.page) }}" class="btn-outline justify-center">{{ h.positions.modal_more }}</a>
       </div>
     </div>
   </div>
@@ -95,7 +94,7 @@
     <ol class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {% for title, text in h.process.steps %}
       <li class="reveal rounded-3xl border border-borderSubtle bg-alabaster/60 p-7 shadow-card">
-        <span class="font-serif text-5xl font-semibold italic text-copper">0{{ loop.index }}</span>
+        <span class="font-serif text-5xl font-bold text-copper">0{{ loop.index }}</span>
         <h3 class="mt-5 font-serif text-xl font-semibold">{{ title }}</h3>
         <p class="mt-3 text-[0.95rem] leading-relaxed text-slateMuted">{{ text }}</p>
       </li>
@@ -118,7 +117,7 @@
   <div class="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
     <div class="reveal lg:col-span-7">
       <p class="eyebrow !text-[#F5B08C]">{{ h.employers.eyebrow }}</p>
-      <h2 class="h2 !text-white">{{ h.employers.h2 }} <em class="font-medium italic text-[#F5B08C]">{{ h.employers.h2_em }}</em></h2>
+      <h2 class="h2 !text-white">{{ h.employers.h2 }} <em class="not-italic text-[#F5B08C]">{{ h.employers.h2_em }}</em></h2>
       <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{{ h.employers.p }}</p>
       <ul class="mt-8 space-y-3.5">
         {% for b in h.employers.benefits %}<li class="flex gap-3"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-copper text-xs font-bold text-white" aria-hidden="true">✓</span><span class="text-white/90">{{ b }}</span></li>{% endfor %}
@@ -127,6 +126,19 @@
         <button type="button" class="btn-copper btn-lg" data-modal="inquiry" aria-haspopup="dialog">{{ h.employers.cta }} <span aria-hidden="true">→</span></button>
         <span class="text-sm text-white/65">{{ h.employers.or }} <a href="mailto:{{ links.email }}" class="font-semibold text-white underline decoration-[#F5B08C] underline-offset-4 hover:text-[#F5B08C]">{{ links.email }}</a></span>
       </div>
+      <figure class="reviews" data-reviews aria-label="{{ h.employers.rev_label }}">
+        <div class="reviews-head">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>{{ reviews.rating if lang != 'en' else '5.0' }}</strong> · {{ h.employers.rev_label }} · {{ h.employers.rev_count }}</span>
+          <a href="{{ links.google_reviews }}" target="_blank" rel="noopener" class="reviews-all">{{ h.employers.rev_all }} ↗</a>
+        </div>
+        <div class="reviews-body" aria-live="polite">
+          {% for r in reviews['items'] %}<blockquote class="review{% if loop.first %} is-active{% endif %}" lang="{{ r.lang }}"{% if not loop.first %} hidden{% endif %}>
+            <p>„{{ r.text }}“</p>
+            <footer>— {{ r.name }} <span>· {{ h.employers.rev_hotel if r.role == 'hotel' else h.employers.rev_candidate }}</span></footer>
+          </blockquote>{% endfor %}
+        </div>
+      </figure>
     </div>
     <div class="reveal lg:col-span-5">
       <div class="rounded-3xl border border-white/10 bg-navy-light p-7 shadow-elevated sm:p-8">
@@ -156,13 +168,13 @@
     <div class="reveal grid items-center gap-10 overflow-hidden rounded-[2rem] border border-borderSubtle bg-white p-7 shadow-soft sm:p-10 lg:grid-cols-2 lg:gap-14 lg:p-14">
       <div>
         <span class="inline-flex items-center gap-2 rounded-full bg-copper-soft px-3.5 py-1.5 text-xs font-bold text-copper">★ {{ h.cv.badge }}</span>
-        <h2 class="h2 mt-5">{{ h.cv.h2 }} <em class="font-medium italic text-copper">{{ h.cv.h2_em }}</em></h2>
+        <h2 class="h2 mt-5">{{ h.cv.h2 }} <em class="not-italic text-copper">{{ h.cv.h2_em }}</em></h2>
         <p class="mt-5 text-lg leading-relaxed text-slateMuted">{{ h.cv.p }}</p>
         <p class="mt-8 text-xs font-bold uppercase tracking-wider text-slateMuted" id="tpl-label">{{ h.cv.tpl_label }}</p>
         <div class="mt-3 inline-flex rounded-full border border-borderSubtle bg-alabaster p-1" role="group" aria-labelledby="tpl-label">
           {% for k in ['modern', 'classic', 'executive'] %}<button type="button" class="tpl-btn" data-tpl="/assets/img/{{ img['cv_' + k] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ h.cv.tpl[k] }}</button>{% endfor %}
         </div>
-        <div class="mt-8"><a href="{{ links.cv }}" class="btn-copper btn-lg">{{ h.cv.cta }} <span aria-hidden="true">→</span></a></div>
+        <div class="mt-8"><a href="{{ link('build-your-cv') }}" class="btn-copper btn-lg">{{ h.cv.cta }} <span aria-hidden="true">→</span></a></div>
       </div>
       <div class="relative">
         <div class="absolute -inset-4 -z-0 rounded-[2rem] bg-gradient-to-br from-copper-soft via-ice to-white"></div>
@@ -186,7 +198,7 @@
     <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
       <div class="reveal lg:col-span-5">
         <div class="relative">
-          <img src="/assets/img/{{ img.founder }}" alt="{{ h.about.name }}" class="aspect-[4/5] w-full rounded-3xl object-cover shadow-elevated" loading="lazy">
+          <img src="/assets/img/{{ img.founder }}" alt="{{ h.about.name }}" class="aspect-[4/5] w-full rounded-3xl object-cover object-[50%_15%] shadow-elevated" loading="lazy">
           <div class="absolute -bottom-5 left-5 right-5 rounded-2xl bg-white/95 p-4 shadow-soft backdrop-blur sm:left-auto sm:right-[-1.25rem] sm:w-64">
             <span class="block font-serif text-lg font-semibold">{{ h.about.name }}</span><span class="text-sm text-slateMuted">{{ h.about.role }}</span>
           </div>
@@ -197,18 +209,10 @@
         <h2 class="h2">{{ h.about.h2 }}</h2>
         <p class="mt-5 text-lg leading-relaxed text-slateMuted">{{ h.about.p1 }}</p>
         <p class="mt-4 text-lg leading-relaxed text-slateMuted">{{ h.about.p2 }}</p>
-        <blockquote class="mt-8 border-l-4 border-copper pl-6 font-serif text-2xl font-medium italic leading-snug sm:text-3xl">„{{ h.about.quote }}“</blockquote>
+        <blockquote class="mt-8 border-l-4 border-copper pl-6 font-serif text-2xl font-semibold leading-snug sm:text-3xl">„{{ h.about.quote }}“</blockquote>
         <a href="{{ link('about') }}" class="mt-8 inline-flex items-center gap-2 font-semibold text-copper hover:text-copper-hover">{{ h.about.more }} <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <ol class="mt-20 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {% for title, text in h.about.journey %}
-      <li class="reveal group overflow-hidden rounded-3xl border border-borderSubtle bg-alabaster shadow-card">
-        <div class="aspect-[4/3] overflow-hidden"><img src="/assets/img/{{ img.journey[loop.index0] }}" alt="" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></div>
-        <div class="p-6"><span class="text-sm font-bold text-copper">0{{ loop.index }}</span><h3 class="mt-1 font-serif text-xl font-semibold">{{ title }}</h3><p class="mt-2 text-sm leading-relaxed text-slateMuted">{{ text }}</p></div>
-      </li>
-      {% endfor %}
-    </ol>
   </div>
 </section>
 

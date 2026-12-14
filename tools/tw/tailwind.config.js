@@ -4,8 +4,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        serif: ['"Fraunces"', 'Georgia', 'serif'],
-        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        // one typeface for the whole site, set centrally in input.css (--font)
+        sans: ['var(--font)'],
+        serif: ['var(--font)'],
       },
       colors: {
         navy: { DEFAULT: '#0A1E30', light: '#132F4C', dark: '#061421' },
