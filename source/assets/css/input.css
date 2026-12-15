@@ -254,3 +254,15 @@
   .jobs-frame { @apply block w-full border-0; height: 1500px; }
   @media (max-width: 640px) { .jobs-frame { height: 1900px; } }
 }
+
+@layer components {
+  .jobs-hero { padding: clamp(3rem, 2rem + 3vw, 5rem) 0 0; }
+  .jobs-sec { padding-top: 1.5rem !important; }
+  @media (min-width: 1024px) {
+    .jobs-hero { @apply relative bg-cover bg-center text-white; padding: 7.5rem 0 6rem;
+      background-image: linear-gradient(to bottom, rgba(10,30,48,.55), rgba(10,30,48,.78)), url(/assets/img/alpine-hotel-restaurant-service.webp); background-position: 50% 40%; }
+    .jobs-hero h1 { color: #fff !important; }
+    .jobs-hero .lead { color: rgba(255,255,255,.88) !important; }
+    .jobs-sec { margin-top: -3.5rem; padding-top: 0 !important; position: relative; }
+  }
+}
