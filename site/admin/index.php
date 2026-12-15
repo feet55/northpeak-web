@@ -111,6 +111,7 @@ if ($authed && in_array($action, ['setup', 'login'], true)) { header('Location: 
 if ($authed && $action !== '' && $action !== 'logout') {
     header('Content-Type: application/json; charset=utf-8');
     if ($_SERVER['REQUEST_METHOD'] !== 'POST' || ($_SERVER['HTTP_X_CSRF'] ?? '') !== csrf()) { http_response_code(403); echo json_encode(['error' => 'csrf']); exit; }
+    session_write_close();   // release the session lock so both translations can run in parallel
     $in = json_decode((string)file_get_contents('php://input'), true) ?: [];
     try { echo json_encode(api($action, $in), JSON_UNESCAPED_UNICODE); }
     catch (Throwable $e) { http_response_code(400); echo json_encode(['error' => $e->getMessage()], JSON_UNESCAPED_UNICODE); }
