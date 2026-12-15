@@ -7,7 +7,9 @@ AddDefaultCharset utf-8
 RewriteEngine On
 
 # One canonical address: https://www.northpeakstaffing.com
-#__HTTPS_RULE__
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.northpeakstaffing\.com$ [NC]
+RewriteRule ^ https://www.northpeakstaffing.com%{REQUEST_URI} [R=301,L,NE]
 
 # Removed pages (Dec 2026) -> sections of the homepage
 RewriteRule ^(cs/|de-at/)?our-services-for-employers/?$ /$1#employers [R=301,L,NE]
