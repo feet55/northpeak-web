@@ -1,0 +1,189 @@
+{
+ "personalvermittlung-hotellerie-oesterreich": {
+  "lang": "de",
+  "title": "Personalvermittlung Hotellerie Österreich | NorthPeak",
+  "desc": "Saisonpersonal für Hotels und Restaurants in Tirol, Salzburg und Vorarlberg: Service, Küche, Rezeption, Housekeeping. Vorausgewählte EU-Kandidaten, 14 Tage Garantie.",
+  "h1": "Personalvermittlung für Hotellerie und Gastronomie in Österreich",
+  "lead": "Wir finden Saisonpersonal und feste Mitarbeitende für Hotels und Restaurants in Tirol, Salzburg, Vorarlberg und ganz Österreich – vorausgewählt, geprüft und passend zu Ihrem Betrieb.",
+  "image": "hotel-managers-mountain-view.webp",
+  "image_alt": "Hotelmanager besprechen Personalplanung vor verschneiten Bergen",
+  "cta_primary": ["Personalanfrage senden", "request"],
+  "sections": [
+   {"h2": "Welche Stellen wir besetzen", "bullets": [
+     "<strong>Service & Bar:</strong> Chef de Rang, Commis de Rang, Servicekräfte, Barkeeper",
+     "<strong>Küche:</strong> Chef de Partie, Commis de Cuisine, Sous Chef, Küchenhilfen",
+     "<strong>Rezeption & Front Office:</strong> Rezeptionisten, Night Audit, Guest Relations",
+     "<strong>Housekeeping & Technik:</strong> Zimmermädchen, Reinigungskräfte, Haustechnik",
+     "<strong>Management:</strong> Abteilungsleitungen und ausgewählte Führungspositionen"]},
+   {"h2": "Woher unsere Kandidaten kommen", "paras": [
+     "Wir arbeiten mit Bewerberinnen und Bewerbern aus der ganzen EU – von motivierten Einsteigern bis zu erfahrenen Saisonkräften.",
+     "Wir vermitteln EU-Bürger und Bewerber mit gültiger Arbeitserlaubnis. Sprachkenntnisse, Erfahrung und Verfügbarkeit prüfen wir vor jeder Vorstellung."]},
+   {"h2": "So läuft die Zusammenarbeit ab", "steps": [
+     ["Anfrage", "Sie schicken uns über das Formular die offenen Positionen, den Zeitraum und die Konditionen."],
+     ["Vorauswahl", "Wir sprechen mit den Kandidaten persönlich und prüfen Deutschkenntnisse, Erfahrung, Verfügbarkeit und Erwartungen."],
+     ["Profile", "Sie erhalten nur Profile, die wirklich passen – lieber drei gute als fünfzig ungeprüfte."],
+     ["Gespräch und Start", "Sie führen das Gespräch, entscheiden selbst und wir begleiten den Kandidaten bis zum ersten Arbeitstag."]]},
+   {"h2": "Konditionen", "bullets": [
+     "Preis auf Anfrage – abhängig von Position und Anzahl der Stellen",
+     "14 Tage Garantie: Beendet der Kandidat das Arbeitsverhältnis in den ersten 14 Tagen aus berechtigten Gründen, suchen wir kostenlos Ersatz",
+     "Rechnung erst nach Ablauf der Garantiezeit",
+     "Über 15 Jahre eigene Praxis in Hotellerie und Gastronomie"]}
+  ],
+  "faq": [
+   ["Wie schnell bekommen wir Kandidaten?", "Das hängt von Position, Region und Starttermin ab. Melden Sie sich so früh wie möglich – für die Wintersaison idealerweise schon im Spätsommer, für die Sommersaison im Frühjahr. Dringende Anfragen bearbeiten wir trotzdem gern."],
+   ["Was kostet die Vermittlung?", "Den Preis nennen wir auf Anfrage, abhängig von der Position und der Anzahl der Stellen. Die Rechnung stellen wir erst nach Ablauf der 14-tägigen Garantiezeit."],
+   ["Was passiert, wenn ein Kandidat früh kündigt?", "Beendet der Kandidat das Arbeitsverhältnis in den ersten 14 Tagen aus berechtigten Gründen, suchen wir ohne zusätzliche Vermittlungsgebühr Ersatz."],
+   ["Brauchen die Kandidaten eine Arbeitserlaubnis?", "EU-Bürger dürfen in Österreich ohne Arbeitserlaubnis arbeiten. Wir vermitteln EU-Bürger und Bewerber mit gültiger Arbeitserlaubnis."],
+   ["Müssen wir eine Unterkunft anbieten?", "In der Saisonhotellerie wird Personalunterkunft meist erwartet und erhöht die Chance auf gute Bewerber deutlich. Sagen Sie uns einfach offen, was Sie anbieten – klare Konditionen sind wichtiger als perfekte."]
+  ],
+  "cta": ["Offene Stellen für die nächste Saison?", "Senden Sie uns eine unverbindliche Personalanfrage. Wir melden uns persönlich mit passenden Kandidaten.", "Personalanfrage senden", "request"],
+  "related": [["Personalmangel in der Hotellerie: Was wirklich hilft", "/personalmangel-in-der-hotellerie-warum-gute-mitarbeiter-nicht-das-eigentliche-problem-sind"], ["Über uns", "about"]]
+ },
+ "seasonal-hotel-jobs-austria": {
+  "lang": "en",
+  "title": "Seasonal Hotel Jobs in Austria with Accommodation",
+  "desc": "Seasonal hospitality jobs in Austria with free accommodation and meals: waiter, chef, receptionist, housekeeping. Net salaries, requirements and how to apply.",
+  "h1": "Seasonal hotel jobs in Austria with accommodation",
+  "lead": "Work a winter or summer season in an Austrian hotel or restaurant – with free accommodation and meals, tips on top of your salary and no fees for candidates.",
+  "image": "alpine-hotel-restaurant-service.webp",
+  "image_alt": "Waitress setting tables in an Alpine hotel restaurant with mountain views",
+  "cta_primary": ["Fill in the questionnaire", "talent_pool"],
+  "roles_all": true,
+  "sections": [
+   {"h2": "Why work a season in Austria", "bullets": [
+     "Free accommodation and meals at most employers – your living costs stay very low",
+     "Tips on top of your salary, especially in service and bar",
+     "Possible tax refund after a seasonal job and extra employer contributions (Vorsorgekasse)",
+     "Ski resorts and lakes on your doorstep – the season is also an experience"]},
+   {"h2": "When the seasons are", "paras": [
+     "The winter season in Austrian ski resorts usually runs from December to April, the summer season from May to October. Exact start dates depend on the employer and the region – many hotels hire several months in advance, so it pays to apply early."]},
+   {"h2": "What you need", "bullets": [
+     "EU citizenship or a valid work permit",
+     "German helps a lot – for some kitchen and housekeeping jobs basic German and English are enough",
+     "Previous experience in hospitality is an advantage, but not always required",
+     "Willingness to work a full season"]},
+   {"h2": "How it works", "steps": [
+     ["Fill in the questionnaire", "It takes about 2 minutes. Tell us what you are looking for and when you can start."],
+     ["Let's talk", "We call you, get to know you and answer your questions."],
+     ["We find your match", "We introduce you to hotels and restaurants that fit your experience and expectations."],
+     ["Start your season", "We help with the contract and stay in touch throughout the season."]]}
+  ],
+  "faq": [
+   ["Do I have to pay anything?", "No. Our service is free for candidates – the employer pays for the recruitment."],
+   ["Is accommodation really free?", "At most of the employers we work with, accommodation and meals are included. Exact conditions differ by employer and we always tell you before you decide."],
+   ["Can I work in Austria without speaking German?", "For some positions in the kitchen or housekeeping, basic German and English are enough. For service and reception, German is usually required. The better your German, the better the offers."],
+   ["How much can I earn?", "Net monthly salaries range roughly from €1,300 for kitchen helpers to €3,500 for experienced chefs, plus tips. See the overview above and our salary guide for details."],
+   ["When should I apply?", "For the winter season ideally from late summer, for the summer season from early spring. Last-minute positions also come up, so it's worth applying at any time."]
+  ],
+  "cta": ["Ready for your next season?", "Fill in our 2-minute questionnaire and we will send you offers that match your experience.", "Fill in the questionnaire", "talent_pool"],
+  "related": [["Waiter jobs in Austria", "waiter-jobs-austria"], ["Chef jobs in Austria", "chef-jobs-austria"], ["Receptionist jobs in Austria", "receptionist-jobs-austria"], ["Housekeeping jobs in Austria", "housekeeping-jobs-austria"], ["Salary in Austria hospitality jobs", "/salary-in-austria-hospitality-jobs-2026-what-you-really-earn"]]
+ },
+ "waiter-jobs-austria": {
+  "lang": "en",
+  "title": "Waiter Jobs in Austria with Accommodation | NorthPeak",
+  "desc": "Waiter and bartender jobs in Austrian hotels: Chef de Rang, Commis de Rang, bar. Net salary €1,650–2,800 plus tips, free accommodation and meals.",
+  "h1": "Waiter and bartender jobs in Austria",
+  "lead": "Service and bar positions in Austrian hotels and restaurants for the winter and summer season – with free accommodation, meals and tips on top of your salary.",
+  "image": "waiter-hotel-restaurant.webp",
+  "image_alt": "Waiter serving guests in a hotel restaurant",
+  "cta_primary": ["Fill in the questionnaire", "talent_pool"],
+  "dept": "service",
+  "sections": [
+   {"h2": "What the job looks like", "paras": [
+     "You serve guests in the hotel restaurant, bar or terrace – breakfast, à la carte and half-board dinners. In the high season the days are busy, but you work in an international team and tips can add a significant part to your income."]},
+   {"h2": "What you need", "bullets": [
+     "Chef de Rang: experience in service and German at B1 level or higher, plus English",
+     "Commis de Rang: basic German and English are often enough – a good start for a first season",
+     "Bartender: basic German and good English",
+     "EU citizenship or a valid work permit"]}
+  ],
+  "faq": [
+   ["How much do waiters earn in Austria?", "Roughly €1,650 to €2,500 net per month depending on the position, plus tips. Food & Beverage managers earn up to around €2,800 net."],
+   ["Do I need German to work as a waiter?", "For Chef de Rang positions usually yes (B1+). As a Commis de Rang you can often start with basic German and English."],
+   ["Are tips included?", "Tips come on top of your salary and depend on the hotel, region and your position."]
+  ],
+  "cta": ["Looking for a service job this season?", "Fill in our 2-minute questionnaire and we will send you matching waiter and bar offers.", "Fill in the questionnaire", "talent_pool"],
+  "related": [["All seasonal jobs in Austria", "seasonal-hotel-jobs-austria"], ["20 German words every waiter should know", "/20-essential-german-words-every-waiter-should-know-before-working-in-austria"]]
+ },
+ "chef-jobs-austria": {
+  "lang": "en",
+  "title": "Chef and Cook Jobs in Austria with Accommodation",
+  "desc": "Chef de Partie, Commis de Cuisine and kitchen helper jobs in Austrian hotels. Net salary €1,300–3,500, free accommodation and meals, no fees.",
+  "h1": "Chef and kitchen jobs in Austria",
+  "lead": "Kitchen positions in Austrian hotels and restaurants – from kitchen helper to Chef de Partie – with free accommodation and meals during the season.",
+  "image": "chef-hotel-kitchen.webp",
+  "image_alt": "Chef cooking in a hotel kitchen",
+  "cta_primary": ["Fill in the questionnaire", "talent_pool"],
+  "dept": "kitchen",
+  "sections": [
+   {"h2": "What the job looks like", "paras": [
+     "You cook for hotel guests – breakfast, à la carte and half-board menus – in a professional kitchen team. Experienced chefs are in high demand in Austria, which is reflected in the salaries."]},
+   {"h2": "What you need", "bullets": [
+     "Chef de Partie: kitchen experience, English or German at A2–B1 level",
+     "Commis de Cuisine: basic German and English, some experience is an advantage",
+     "Kitchen helper / steward: basic German and English, no experience required",
+     "EU citizenship or a valid work permit"]}
+  ],
+  "faq": [
+   ["How much do chefs earn in Austria?", "Experienced chefs (Chef de Partie) earn roughly €2,200 to €3,500 net per month, Commis de Cuisine €1,800 to €2,500 and kitchen helpers €1,300 to €1,700."],
+   ["Can I work in an Austrian kitchen without German?", "Yes, for many kitchen positions English with basic German is enough."],
+   ["Is accommodation included?", "At most employers we work with, accommodation and meals are included."]
+  ],
+  "cta": ["Looking for a kitchen job this season?", "Fill in our 2-minute questionnaire and we will send you matching offers.", "Fill in the questionnaire", "talent_pool"],
+  "related": [["All seasonal jobs in Austria", "seasonal-hotel-jobs-austria"], ["Salary in Austria hospitality jobs", "/salary-in-austria-hospitality-jobs-2026-what-you-really-earn"]]
+ },
+ "receptionist-jobs-austria": {
+  "lang": "en",
+  "title": "Hotel Receptionist Jobs in Austria | NorthPeak",
+  "desc": "Hotel receptionist and front office jobs in Austria. Net salary €1,850–2,500, German and English B2+, free accommodation and meals, no fees.",
+  "h1": "Hotel receptionist jobs in Austria",
+  "lead": "Front office positions in Austrian hotels for the winter and summer season – for people who enjoy guests, languages and organisation.",
+  "image": "receptionist-hotel-front-desk.webp",
+  "image_alt": "Receptionist welcoming guests at a hotel front desk",
+  "cta_primary": ["Fill in the questionnaire", "talent_pool"],
+  "dept": "reception",
+  "sections": [
+   {"h2": "What the job looks like", "paras": [
+     "You check guests in and out, handle reservations, answer questions and are the first person guests turn to. Good German and English are essential – another language is a plus."]},
+   {"h2": "What you need", "bullets": [
+     "German and English at B2 level or higher",
+     "Experience at a reception or in customer service is an advantage",
+     "Basic computer skills (hotel systems are trained on the job)",
+     "EU citizenship or a valid work permit"]}
+  ],
+  "faq": [
+   ["How much does a hotel receptionist earn in Austria?", "Roughly €1,850 to €2,500 net per month, depending on the hotel and your experience."],
+   ["Do I need to speak German?", "Yes – reception jobs usually require German and English at B2 level or higher."],
+   ["Is accommodation included?", "At most employers we work with, accommodation and meals are included."]
+  ],
+  "cta": ["Looking for a reception job this season?", "Fill in our 2-minute questionnaire and we will send you matching offers.", "Fill in the questionnaire", "talent_pool"],
+  "related": [["All seasonal jobs in Austria", "seasonal-hotel-jobs-austria"], ["How to get a seasonal job in Austria", "/how-to-get-a-seasonal-job-in-austria-2026-guide"]]
+ },
+ "housekeeping-jobs-austria": {
+  "lang": "en",
+  "title": "Housekeeping Jobs in Austria with Accommodation",
+  "desc": "Housekeeper, room attendant and hotel technician jobs in Austria. Net salary €1,600–2,200, basic English or German, free accommodation and meals.",
+  "h1": "Housekeeping and hotel technician jobs in Austria",
+  "lead": "Housekeeping and maintenance positions in Austrian hotels – a great way to start your first season abroad, often with only basic language skills.",
+  "image": "housekeeper-hotel-room.webp",
+  "image_alt": "Housekeeper preparing a hotel room",
+  "cta_primary": ["Fill in the questionnaire", "talent_pool"],
+  "dept": "housekeeping",
+  "sections": [
+   {"h2": "What the job looks like", "paras": [
+     "As a room attendant you take care of guest rooms and public areas so guests feel at home. Technicians look after the hotel building, equipment and small repairs."]},
+   {"h2": "What you need", "bullets": [
+     "Housekeeper / room attendant: basic English or German, no experience required",
+     "Technician / maintenance worker: practical skills and basic conversational German",
+     "Reliability and attention to detail",
+     "EU citizenship or a valid work permit"]}
+  ],
+  "faq": [
+   ["How much does a housekeeper earn in Austria?", "Roughly €1,600 to €2,000 net per month; hotel technicians €1,650 to €2,200."],
+   ["Do I need German for housekeeping?", "Not necessarily – basic English or German is usually enough."],
+   ["Is accommodation included?", "At most employers we work with, accommodation and meals are included."]
+  ],
+  "cta": ["Looking for a housekeeping job this season?", "Fill in our 2-minute questionnaire and we will send you matching offers.", "Fill in the questionnaire", "talent_pool"],
+  "related": [["All seasonal jobs in Austria", "seasonal-hotel-jobs-austria"], ["Can foreigners work in Austria without German?", "/can-foreigners-work-in-austria-without-speaking-german-how-to-get-a-seasonal-job-in-hospitality-2026"]]
+ }
+}

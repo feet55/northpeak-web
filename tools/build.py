@@ -176,6 +176,61 @@ def breadcrumbs(lang, items):
 PERSON = {'@type': 'Person', 'name': 'Vojtěch Machula', 'jobTitle': 'Founder',
           'worksFor': {'@type': 'Organization', 'name': 'NorthPeak Staffing s.r.o.'}}
 
+LANDING = json.load(open(os.path.join(SRC, 'landing.json')))
+
+def landing_link(target, lang):
+    if target == 'talent_pool':
+        return HOME['links']['talent_pool'], True
+    if target.startswith('/'):
+        return target, False
+    return page_path(target, lang), False
+
+def landing_body(key):
+    d = LANDING[key]; lang = d['lang']; h = HOME[lang]
+    def btn(label, target, cls='btn'):
+        href, ext = landing_link(target, lang)
+        x = ' target="_blank" rel="noopener"' if ext else ''
+        return f'<a class="{cls}" href="{href}"{x}>{esc(label)}{" ↗" if ext else ""}</a>'
+    out = [f'<section class="land-hero" style="--bg:url(/assets/img/{d["image"]})"><div class="wrap">'
+           f'<h1>{esc(d["h1"])}</h1><p class="lead">{esc(d["lead"])}</p>'
+           f'<p class="btns">{btn(*d["cta_primary"], cls="btn-copper btn-lg")}</p></div></section>',
+           f'<figure class="sr-only"><img src="/assets/img/{d["image"]}" alt="{esc(d["image_alt"])}"></figure>']
+    depts = list(HOME['departments']) if d.get('roles_all') else ([d['dept']] if d.get('dept') else [])
+    if depts:
+        rows = ''.join(f'<tr><td>{esc(r["title"])}</td><td>{esc(r["salary"])}</td><td>{esc(r["lang"])}</td></tr>'
+                       for k in depts for r in HOME['departments'][k]['roles'])
+        out.append(f'<section class="sec"><div class="wrap"><h2>{esc(h["positions"]["detail"])}</h2>'
+                   f'<div class="table-wrap"><table class="roles"><thead><tr><th>{esc(h["positions"]["modal_role"])}</th>'
+                   f'<th>{esc(h["positions"]["modal_salary"])}</th><th>{esc(h["positions"]["modal_lang"])}</th></tr></thead>'
+                   f'<tbody>{rows}</tbody></table></div><p class="note">{esc(h["positions"]["modal_note"])}</p>'
+                   f'<h3>{esc(h["positions"]["modal_benefits_h"])}</h3><ul>' +
+                   ''.join(f'<li>{esc(b)}</li>' for b in h['positions']['benefits']) + '</ul></div></section>')
+    for sec in d['sections']:
+        body = ''.join(f'<p>{p}</p>' for p in sec.get('paras', []))
+        if sec.get('bullets'):
+            body += '<ul>' + ''.join(f'<li>{b}</li>' for b in sec['bullets']) + '</ul>'
+        if sec.get('steps'):
+            body += '<ol class="land-steps">' + ''.join(f'<li><strong>{esc(a)}</strong><span>{esc(b)}</span></li>' for a, b in sec['steps']) + '</ol>'
+        out.append(f'<section class="sec"><div class="wrap"><h2>{esc(sec["h2"])}</h2>{body}</div></section>')
+    faq_h = {'en': 'Frequently asked questions', 'de': 'Häufige Fragen', 'cs': 'Časté dotazy'}[lang]
+    out.append(f'<section class="sec"><div class="wrap"><h2>{faq_h}</h2><div class="faq">' +
+               ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in d['faq']) + '</div></div></section>')
+    ch, cp, cb, ct = d['cta']
+    out.append(f'<section class="sec"><div class="wrap"><div class="post-cta"><h2>{esc(ch)}</h2><p>{esc(cp)}</p>'
+               f'<p class="btns">{btn(cb, ct)}</p></div></div></section>')
+    if d.get('related'):
+        rel_h = {'en': 'Read more', 'de': 'Weiterlesen', 'cs': 'Další informace'}[lang]
+        out.append(f'<section class="sec"><div class="wrap"><h2>{rel_h}</h2><ul class="related">' +
+                   ''.join(f'<li><a href="{landing_link(t, lang)[0]}">{esc(n)} →</a></li>' for n, t in d['related']) + '</ul></div></section>')
+    return '\n'.join(out)
+
+def landing_jsonld(key):
+    d = LANDING[key]; lang = d['lang']
+    return json.dumps([
+        {'@context': 'https://schema.org', '@type': 'FAQPage',
+         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in d['faq']]},
+        breadcrumbs(lang, [(d['h1'], page_path(key, lang))])], ensure_ascii=False)
+
 def fragment(lang, key):
     return open(os.path.join(SRC, 'pages', lang, key + '.html')).read()
 
@@ -236,6 +291,14 @@ def build():
                                   jsonld=json.dumps(ld, ensure_ascii=False))
             write(path, html_out)
             urls.append((path, [(a, b) for a, b in alternates]))
+    # landing pages (one language each)
+    for key, d in LANDING.items():
+        lang = d['lang']; path = page_path(key, lang)
+        switch = [(l, path if l == lang else page_path('home', l)) for l in LANGS]
+        html_out = render('landing', lang, landing_body(key), d['title'], d['desc'], path, og=d['image'],
+                          alternates=[], switch=switch, jsonld=landing_jsonld(key))
+        write(path, html_out)
+        urls.append((path, []))
     # blog posts
     for slug, m in meta['posts'].items():
         lang = m['lang']

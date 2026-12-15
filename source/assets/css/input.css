@@ -201,3 +201,26 @@
   .founder-name { @apply mt-3 text-white/90; }
   .post-hero .meta a { @apply underline decoration-white/40 underline-offset-4 hover:decoration-white; }
 }
+
+@layer components {
+  .land-hero { @apply relative bg-navy bg-cover bg-center text-white; background-image: linear-gradient(to bottom, rgba(10,30,48,.72), rgba(10,30,48,.82)), var(--bg); padding: clamp(6rem, 5rem + 6vw, 9rem) 0 clamp(3.5rem, 3rem + 3vw, 5.5rem); }
+  .land-hero h1 { @apply max-w-3xl text-white; font-size: var(--fs-h1); line-height: 1.08; font-weight: 800; letter-spacing: -0.02em; }
+  .land-hero .lead { @apply mt-5 max-w-2xl text-white/90; font-size: var(--fs-lead); }
+  .land-hero .btns { @apply mt-8; }
+  .table-wrap { @apply overflow-x-auto rounded-2xl border border-borderSubtle bg-white; }
+  table.roles { @apply w-full text-left text-[0.95rem]; }
+  table.roles th { @apply bg-ice px-4 py-3 font-semibold text-navy; }
+  table.roles td { @apply border-t border-borderSubtle px-4 py-3; }
+  table.roles td:nth-child(2) { @apply whitespace-nowrap font-semibold text-navy; }
+  .note { @apply mt-3 text-sm text-slateMuted; }
+  ol.land-steps { @apply mt-4 grid gap-4 sm:grid-cols-2; counter-reset: s; list-style: none; padding: 0; }
+  ol.land-steps li { @apply rounded-2xl bg-white p-5 shadow-soft; counter-increment: s; }
+  ol.land-steps li strong { @apply block text-navy; }
+  ol.land-steps li strong::before { content: counter(s) ". "; @apply text-copper; }
+  ol.land-steps li span { @apply mt-1 block; }
+  .faq details { @apply border-b border-borderSubtle py-4; }
+  .faq summary { @apply cursor-pointer font-semibold text-navy; }
+  .faq details p { @apply mt-2; }
+  ul.related { @apply list-none space-y-2 p-0; }
+  ul.related a { @apply font-semibold text-copper hover:underline; }
+}
