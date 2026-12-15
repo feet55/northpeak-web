@@ -25,19 +25,19 @@
     "path": "/about",
     "title": "About Us – Our Story | NorthPeak Staffing",
     "desc": "15+ years of hands-on hospitality experience in Europe and New Zealand shaped our practical, personal approach to recruitment. Meet founder Vojtěch Machula.",
-    "og": "symbol.webp"
+    "og": "hotel-team-uniforms.webp"
    },
    "cs": {
     "path": "/cs/about",
     "title": "O nás – náš příběh | NorthPeak Staffing",
     "desc": "Více než 15 let praxe v hotelnictví v Evropě a na Novém Zélandu formuje náš osobní a praktický přístup k náboru. Seznamte se se zakladatelem Vojtěchem Machulou.",
-    "og": "symbol.webp"
+    "og": "hotel-team-uniforms.webp"
    },
    "de": {
     "path": "/de-at/about",
     "title": "Über uns – unsere Geschichte | NorthPeak Staffing",
     "desc": "Über 15 Jahre Praxis in Hotellerie und Gastronomie in Europa und Neuseeland prägen unseren persönlichen Ansatz. Lernen Sie Gründer Vojtěch Machula kennen.",
-    "og": "symbol.webp"
+    "og": "hotel-team-uniforms.webp"
    }
   },
   "contact": {
@@ -45,19 +45,19 @@
     "path": "/contact",
     "title": "Contact | NorthPeak Staffing",
     "desc": "Contact NorthPeak Staffing about hospitality jobs abroad or staff for your hotel or restaurant. Phone and WhatsApp +420 773 233 229, info@northpeakstaffing.com.",
-    "og": "symbol.webp"
+    "og": "hospitality-team-together.webp"
    },
    "cs": {
     "path": "/cs/contact",
     "title": "Kontakt | NorthPeak Staffing",
     "desc": "Ozvěte se nám kvůli práci v hotelnictví v zahraničí nebo personálu pro váš hotel či restauraci. Telefon +420 773 233 229, info@northpeakstaffing.com.",
-    "og": "symbol.webp"
+    "og": "hospitality-team-together.webp"
    },
    "de": {
     "path": "/de-at/contact",
     "title": "Kontakt | NorthPeak Staffing",
     "desc": "Kontakt zu NorthPeak Staffing: Jobs in Hotellerie und Gastronomie oder Personal für Ihren Betrieb. Telefon und WhatsApp +420 773 233 229.",
-    "og": "symbol.webp"
+    "og": "hospitality-team-together.webp"
    }
   },
   "build-your-cv": {
@@ -65,19 +65,19 @@
     "path": "/build-your-cv",
     "title": "Free Hospitality CV Builder | NorthPeak Staffing",
     "desc": "Create a professional CV for hotel and restaurant jobs in minutes. Free, no registration, in English and German – download a finished PDF.",
-    "og": "symbol.webp"
+    "og": "cv-template-modern.webp"
    },
    "cs": {
     "path": "/cs/build-your-cv",
     "title": "Vytvořte si životopis zdarma – CV Builder | NorthPeak Staffing",
     "desc": "Profesionální životopis pro práci v hotelech a restauracích za pár minut. Zdarma, bez registrace, v angličtině i němčině – hotové PDF ke stažení.",
-    "og": "symbol.webp"
+    "og": "cv-template-modern.webp"
    },
    "de": {
     "path": "/de-at/build-your-cv",
     "title": "Lebenslauf kostenlos erstellen | NorthPeak Staffing",
     "desc": "Professioneller Lebenslauf für Jobs in Hotellerie und Gastronomie in wenigen Minuten. Kostenlos, ohne Registrierung, auf Deutsch, Englisch und Tschechisch.",
-    "og": "symbol.webp"
+    "og": "cv-template-modern.webp"
    }
   },
   "blog": {
@@ -85,19 +85,19 @@
     "path": "/blog",
     "title": "Blog – Hospitality Jobs in Austria | NorthPeak Staffing",
     "desc": "Guides and real stories about seasonal hospitality jobs in Austria and Europe: salaries, best regions, languages and what working abroad is really like.",
-    "og": "symbol.webp"
+    "og": "traveler-mountain-lake.webp"
    },
    "cs": {
     "path": "/cs/blog",
     "title": "Blog – práce v hotelnictví v zahraničí | NorthPeak Staffing",
     "desc": "Průvodci a skutečné příběhy o sezónní práci v hotelnictví v Rakousku a Evropě: platy, nejlepší regiony, jazyky a jaká je práce v zahraničí doopravdy.",
-    "og": "symbol.webp"
+    "og": "traveler-mountain-lake.webp"
    },
    "de": {
     "path": "/de-at/blog",
     "title": "Blog – Saisonjobs in der Hotellerie | NorthPeak Staffing",
     "desc": "Ratgeber und Erfahrungsberichte zu Saisonjobs in Österreich und Europa: Gehälter, die besten Regionen, Sprachen und wie die Arbeit im Ausland wirklich ist.",
-    "og": "symbol.webp"
+    "og": "traveler-mountain-lake.webp"
    }
   },
   "privacy-policy": {

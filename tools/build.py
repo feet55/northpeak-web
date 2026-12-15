@@ -55,7 +55,7 @@ OG_DIR = os.path.join(OUT, 'assets', 'og')
 
 def og_image(name):
     """1200x630 JPG for social sharing, generated from the page image."""
-    if not name:
+    if not name or 'logo' in name or 'symbol' in name:
         name = HOME['images']['hero']
     base = os.path.splitext(name)[0] + '.jpg'
     dst = os.path.join(OG_DIR, base)
@@ -67,7 +67,7 @@ def og_image(name):
         if w / h > r:
             nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
         else:
-            nh = int(w / r); top = int((h - nh) * 0.3); im = im.crop((0, top, w, top + nh))
+            nh = int(w / r); top = 0 if name.startswith('cv-') else int((h - nh) * (0.45 if h > w else 0.3)); im = im.crop((0, top, w, top + nh))
         im.resize((1200, 630), Image.LANCZOS).save(dst, quality=82, optimize=True, progressive=True)
     return '/assets/og/' + base
 
