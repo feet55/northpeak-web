@@ -104,7 +104,15 @@ def post_cards(lang, exclude=None, limit=None, only=None):
     if only == 'same':
         posts = [p for p in posts if p[1]['lang'] == lang]
     elif only == 'other':
-        posts = [p for p in posts if p[1]['lang'] != lang]
+        have = {m.get('group') for _, m in posts if m['lang'] == lang and m.get('group')}
+        posts = [p for p in posts if p[1]['lang'] != lang and not (p[1].get('group') and p[1]['group'] in have)]
+        seen = set(); dedup = []
+        for p in sorted(posts, key=lambda x: x[1]['lang'] != 'en'):
+            g = p[1].get('group')
+            if g and g in seen:
+                continue
+            seen.add(g); dedup.append(p)
+        posts = [p for p in posts if p in dedup]
     cards = []
     for slug, m in posts:
         if slug == exclude:
@@ -151,7 +159,22 @@ ORG_JSONLD = json.dumps({
     'telephone': '+420773233229', 'vatID': 'CZ23388161',
     'address': {'@type': 'PostalAddress', 'streetAddress': 'Křepelčí 1019/6', 'addressLocality': 'Brno',
                 'postalCode': '641 00', 'addressCountry': 'CZ'},
-    'sameAs': [x[1] for x in SOCIAL]}, ensure_ascii=False)
+    'sameAs': [x[1] for x in SOCIAL] + ['https://maps.google.com/?cid=17025693413410588925'],
+    'areaServed': ['AT', 'DE', 'CH', 'NL', 'CZ', 'SK'],
+    'founder': {'@type': 'Person', 'name': 'Vojtěch Machula'},
+    'aggregateRating': None}, ensure_ascii=False).replace(', "aggregateRating": null', '')
+
+HREFLANG = {'en': 'en', 'cs': 'cs', 'de': 'de-at'}
+
+def breadcrumbs(lang, items):
+    home = page_path('home', lang)
+    trail = [(i18n[lang]['home_label'], home)] + items
+    return {'@context': 'https://schema.org', '@type': 'BreadcrumbList',
+            'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE_URL + u}
+                                for i, (n, u) in enumerate(trail)]}
+
+PERSON = {'@type': 'Person', 'name': 'Vojtěch Machula', 'jobTitle': 'Founder',
+          'worksFor': {'@type': 'Organization', 'name': 'NorthPeak Staffing s.r.o.'}}
 
 def fragment(lang, key):
     return open(os.path.join(SRC, 'pages', lang, key + '.html')).read()
@@ -204,8 +227,13 @@ def build():
                         body += f'<section class="sec"><div class="wrap">{post_cards(lang)}</div></section>'
                 if key == 'our-services-for-employers':
                     body = re.sub(r'href="mailto:info@northpeakstaffing\.com"', f'href="{page_path("request", lang)}"', body)
+                ld = [breadcrumbs(lang, [(m['title'].split(' | ')[0].split(' – ')[0], path)])]
+                if key == 'about':
+                    ld.append(dict(PERSON, **{'@context': 'https://schema.org', 'url': BASE_URL + path,
+                                              'image': BASE_URL + '/assets/img/' + HOME['images']['founder']}))
                 html_out = render(key, lang, body, m['title'], m['desc'], path, og=m.get('og'),
-                                  alternates=alternates, switch=switch, legal=key in LEGAL)
+                                  alternates=alternates, switch=switch, legal=key in LEGAL,
+                                  jsonld=json.dumps(ld, ensure_ascii=False))
             write(path, html_out)
             urls.append((path, [(a, b) for a, b in alternates]))
     # blog posts
@@ -239,11 +267,21 @@ def build():
         body += (f'<section class="sec"><div class="wrap"><h2>{t["more_posts"]}</h2>{post_cards(lang, exclude=slug, limit=3)}'
                  f'<p style="margin-top:24px"><a class="back" href="{page_path("blog", lang)}">← {t["back_blog"]}</a></p></div></section>')
         path = '/' + slug
-        switch = [(l, page_path('blog', l) if l != lang else path) for l in LANGS]
+        tr = {x['lang']: '/' + sl for sl, x in meta['posts'].items() if m.get('group') and x.get('group') == m['group']}
+        alternates = [(HREFLANG[l], p) for l, p in tr.items()] if len(tr) > 1 else []
+        switch = [(l, tr.get(l) or (page_path('blog', l) if l != lang else path)) for l in LANGS]
+        ld = [{'@context': 'https://schema.org', '@type': 'BlogPosting',
+               'headline': m.get('list_title') or m['title'], 'description': m['desc'],
+               'inLanguage': HREFLANG[lang], 'mainEntityOfPage': BASE_URL + path,
+               'image': BASE_URL + '/assets/img/' + (m.get('og') or hero_img),
+               'datePublished': m.get('iso', '')[:10], 'dateModified': m.get('iso', '')[:10],
+               'author': {'@type': 'Person', 'name': 'Vojtěch Machula', 'url': BASE_URL + page_path('about', lang)},
+               'publisher': {'@type': 'Organization', 'name': 'NorthPeak Staffing', 'logo': {'@type': 'ImageObject', 'url': BASE_URL + '/assets/img/symbol.webp'}}},
+              breadcrumbs(lang, [(i18n[lang]['blog_label'], page_path('blog', lang)), (m.get('list_title') or m['title'], path)])]
         html_out = render('post', lang, body, m['title'], m['desc'], path, og=m.get('og') or hero_img,
-                          alternates=[], switch=switch, post=True)
+                          alternates=alternates, switch=switch, post=True, jsonld=json.dumps(ld, ensure_ascii=False))
         write(path, html_out)
-        urls.append((path, []))
+        urls.append((path, alternates))
     # sitemap + robots + .htaccess
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']

@@ -179,7 +179,8 @@
    "teaser": "Warum Hotels trotz Fachkräftemangel gute Mitarbeiter finden können – und worauf es bei Saisonpersonal, Auswahl und Recruiting wirklich ankommt.",
    "order": 1,
    "thumb": "hotel-managers-mountain-view.webp",
-   "iso": "2026-08-07"
+   "iso": "2026-08-07",
+   "group": "staff-shortage"
   },
   "jak-hledat-praci-v-zahranici-a-proc-na-to-nemusis-byt-sam": {
    "path": "/jak-hledat-praci-v-zahranici-a-proc-na-to-nemusis-byt-sam",
@@ -217,7 +218,8 @@
    "teaser": "Compare salaries, lifestyle & taxes for seasonal jobs in Austria & Switzerland. Apply now for opportunities in the Alps!",
    "order": 3,
    "thumb": "switzerland-flag.webp",
-   "iso": "2026-06-04"
+   "iso": "2026-06-04",
+   "group": "at-vs-ch"
   },
   "20-essential-german-words-every-waiter-should-know-before-working-in-austria": {
    "path": "/20-essential-german-words-every-waiter-should-know-before-working-in-austria",
@@ -268,7 +270,8 @@
    "teaser": "Learn about average salaries in Austria's hospitality jobs for 2026, including tips & tax refunds. Maximize your earnings today!",
    "order": 9,
    "thumb": "euro-banknotes.webp",
-   "iso": "2026-03-24"
+   "iso": "2026-03-24",
+   "group": "salary"
   },
   "how-i-completely-misjudged-my-first-job-abroad": {
    "path": "/how-i-completely-misjudged-my-first-job-abroad",
@@ -282,6 +285,42 @@
    "order": 7,
    "thumb": "river-cruise-ship-a-rosa.webp",
    "iso": "2026-03-24"
+  },
+  "plat-v-rakousku-v-hotelnictvi-kolik-si-opravdu-vydelate": {
+   "title": "Plat v hotelnictví v Rakousku 2026/27 | NorthPeak",
+   "desc": "Reálné čisté platy v rakouském hotelnictví: číšník, kuchař, recepční, pokojská. Plus dýška, vrácení daní a Vorsorgekasse – kolik si opravdu ušetříte.",
+   "lang": "cs",
+   "date": "March 24, 2026",
+   "og": "euro-banknotes.webp",
+   "list_title": "Plat v hotelnictví v Rakousku (2026/27): kolik si opravdu vyděláte",
+   "teaser": "Reálné čisté platy v rakouském hotelnictví, dýška, vrácení daní a Vorsorgekasse – kolik si opravdu ušetříte.",
+   "thumb": "euro-banknotes.webp",
+   "iso": "2026-03-24",
+   "group": "salary"
+  },
+  "rakousko-nebo-svycarsko-plat-dane-zivot-a-realita-sezonni-prace": {
+   "title": "Rakousko, nebo Švýcarsko? Sezónní práce 2026/27",
+   "desc": "Srovnání sezónní práce v hotelnictví v Rakousku a ve Švýcarsku: platy, daně, životní náklady, ubytování a kolik si reálně ušetříte.",
+   "lang": "cs",
+   "date": "June 4, 2026",
+   "og": "switzerland-flag.webp",
+   "list_title": "Rakousko, nebo Švýcarsko: plat, daně, život a realita sezónní práce (2026/27)",
+   "teaser": "Platy, daně, životní náklady a ubytování – praktické srovnání sezónní práce v Rakousku a ve Švýcarsku.",
+   "thumb": "switzerland-flag.webp",
+   "iso": "2026-06-04",
+   "group": "at-vs-ch"
+  },
+  "staff-shortage-in-hospitality-why-good-employees-are-not-the-real-problem": {
+   "title": "Staff Shortage in Hospitality: What Really Helps",
+   "desc": "An honest look at recruiting seasonal hotel staff: why good employees still exist, what they expect today and what really helps against staff shortages.",
+   "lang": "en",
+   "date": "August 7, 2026",
+   "og": "hotel-managers-mountain-view.webp",
+   "list_title": "Staff Shortage in Hospitality: Why Good Employees Are Not the Real Problem",
+   "teaser": "Why good hospitality staff still exist, what they expect today and what really helps hotels against staff shortages.",
+   "thumb": "hotel-managers-mountain-view.webp",
+   "iso": "2026-08-07",
+   "group": "staff-shortage"
   }
  }
 }
