@@ -165,6 +165,7 @@ ORG_JSONLD = json.dumps({
     'aggregateRating': None}, ensure_ascii=False).replace(', "aggregateRating": null', '')
 
 HREFLANG = {'en': 'en', 'cs': 'cs', 'de': 'de-at'}
+HIDDEN_PAGES = {'jobs'}   # built but not linked/indexed until the job feed is connected
 
 def breadcrumbs(lang, items):
     home = page_path('home', lang)
@@ -288,7 +289,10 @@ def build():
                                               'image': BASE_URL + '/assets/img/' + HOME['images']['founder']}))
                 html_out = render(key, lang, body, m['title'], m['desc'], path, og=m.get('og'),
                                   alternates=alternates, switch=switch, legal=key in LEGAL,
-                                  jsonld=json.dumps(ld, ensure_ascii=False))
+                                  jsonld=json.dumps(ld, ensure_ascii=False), noindex=key in HIDDEN_PAGES)
+                if key in HIDDEN_PAGES:
+                    write(path, html_out)
+                    continue
             write(path, html_out)
             urls.append((path, [(a, b) for a, b in alternates]))
     # landing pages (one language each)
