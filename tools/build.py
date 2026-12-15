@@ -294,11 +294,13 @@ def build():
     # landing pages (one language each)
     for key, d in LANDING.items():
         lang = d['lang']; path = page_path(key, lang)
-        switch = [(l, path if l == lang else page_path('home', l)) for l in LANGS]
+        tr = {x['lang']: page_path(k2, x['lang']) for k2, x in LANDING.items() if d.get('group') and x.get('group') == d['group']}
+        alternates = [(HREFLANG[l], p) for l, p in tr.items()] if len(tr) > 1 else []
+        switch = [(l, tr.get(l) or page_path('home', l)) for l in LANGS]
         html_out = render('landing', lang, landing_body(key), d['title'], d['desc'], path, og=d['image'],
-                          alternates=[], switch=switch, jsonld=landing_jsonld(key))
+                          alternates=alternates, switch=switch, jsonld=landing_jsonld(key))
         write(path, html_out)
-        urls.append((path, []))
+        urls.append((path, alternates))
     # blog posts
     for slug, m in meta['posts'].items():
         lang = m['lang']

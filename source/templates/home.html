@@ -1,3 +1,46 @@
+{% set employers_html %}
+{# ============ EMPLOYERS ============ #}
+<section id="employers" class="relative isolate scroll-mt-20 overflow-hidden bg-navy py-20 text-white sm:py-28">
+  <div class="pointer-events-none absolute -right-32 -top-32 -z-10 h-[28rem] w-[28rem] rounded-full bg-copper/25 blur-[120px]"></div>
+  <div class="pointer-events-none absolute -bottom-40 -left-24 -z-10 h-[26rem] w-[26rem] rounded-full bg-[#2B6CB0]/25 blur-[120px]"></div>
+  <div class="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+    <div class="reveal lg:col-span-7">
+      <p class="eyebrow !text-[#F5B08C]">{{ h.employers.eyebrow }}</p>
+      <h2 class="h2 !text-white">{{ h.employers.h2 }} <em class="not-italic text-[#F5B08C]">{{ h.employers.h2_em }}</em></h2>
+      <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{{ h.employers.p }}</p>
+      <ul class="mt-8 space-y-3.5">
+        {% for b in h.employers.benefits %}<li class="flex gap-3"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-copper text-xs font-bold text-white" aria-hidden="true">✓</span><span class="text-white/90">{{ b }}</span></li>{% endfor %}
+      </ul>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center [&>a]:whitespace-nowrap [&>button]:whitespace-nowrap">
+        <button type="button" class="btn-copper btn-lg" data-modal="inquiry" aria-haspopup="dialog">{{ h.employers.cta }} <span aria-hidden="true">→</span></button>
+        {% if lang == 'de' %}<a href="{{ link('personalvermittlung-hotellerie-oesterreich') }}" class="btn-glass btn-lg">Mehr zur Personalvermittlung <span aria-hidden="true">→</span></a>{% endif %}
+        <span class="text-sm text-white/65">{{ h.employers.or }} <a href="mailto:{{ links.email }}" class="font-semibold text-white underline decoration-[#F5B08C] underline-offset-4 hover:text-[#F5B08C]">{{ links.email }}</a></span>
+      </div>
+      <figure class="reviews" data-reviews aria-label="{{ h.employers.rev_label }}">
+        <div class="reviews-head">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>{{ reviews.rating if lang != 'en' else '5.0' }}</strong> · {{ h.employers.rev_label }} · {{ h.employers.rev_count }}</span>
+          <a href="{{ links.google_reviews }}" target="_blank" rel="noopener" class="reviews-all">{{ h.employers.rev_all }} ↗</a>
+        </div>
+        <div class="reviews-body" aria-live="polite">
+          {% for r in reviews['items'] %}<blockquote class="review{% if loop.first %} is-active{% endif %}" lang="{{ r.lang }}"{% if not loop.first %} hidden{% endif %}>
+            <p>„{{ r.text }}“</p>
+            <footer>— {{ r.name }} <span>· {{ h.employers.rev_hotel if r.role == 'hotel' else h.employers.rev_candidate }}</span></footer>
+          </blockquote>{% endfor %}
+        </div>
+      </figure>
+    </div>
+    <div class="reveal lg:col-span-5">
+      <div class="rounded-3xl border border-white/10 bg-navy-light p-7 shadow-elevated sm:p-8">
+        <h3 class="font-serif text-2xl font-semibold">{{ h.employers.card_h }}</h3>
+        <ul class="mt-6 divide-y divide-white/10">
+          {% for name, desc in h.employers.depts %}<li class="py-4"><span class="block font-semibold">{{ name }}</span><span class="mt-1 block text-sm text-white/60">{{ desc }}</span></li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endset %}
 {# ============ HERO ============ #}
 <section id="top" class="relative isolate overflow-hidden">
   <img src="/assets/img/{{ img.hero }}" alt="{{ h.alts.hero }}" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
@@ -12,8 +55,10 @@
     </h1>
     <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">{{ h.hero.sub }}</p>
     <div class="reveal mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+      {% if lang == 'de' %}<a href="#employers" class="btn-copper btn-lg justify-center">{{ h.hero.cta2 }} <span aria-hidden="true">→</span></a>
+      <a href="#positions" class="btn-glass btn-lg justify-center">{{ h.hero.cta1 }}</a>{% else %}
       <a href="#positions" class="btn-copper btn-lg justify-center">{{ h.hero.cta1 }} <span aria-hidden="true">→</span></a>
-      <a href="#employers" class="btn-glass btn-lg justify-center">{{ h.hero.cta2 }}</a>
+      <a href="#employers" class="btn-glass btn-lg justify-center">{{ h.hero.cta2 }}</a>{% endif %}
     </div>
     <ul class="reveal mt-14 grid grid-cols-2 gap-3 lg:mt-20 lg:grid-cols-4 lg:gap-4">
       {% for num, label in h.hero.trust %}
@@ -25,6 +70,7 @@
     </ul>
   </div>
 </section>
+{% if lang == 'de' %}{{ employers_html }}{% endif %}
 
 {# ============ POSITIONS ============ #}
 <section id="positions" class="scroll-mt-20 py-20 sm:py-28">
@@ -111,46 +157,7 @@
   </div>
 </section>
 
-{# ============ EMPLOYERS ============ #}
-<section id="employers" class="relative isolate scroll-mt-20 overflow-hidden bg-navy py-20 text-white sm:py-28">
-  <div class="pointer-events-none absolute -right-32 -top-32 -z-10 h-[28rem] w-[28rem] rounded-full bg-copper/25 blur-[120px]"></div>
-  <div class="pointer-events-none absolute -bottom-40 -left-24 -z-10 h-[26rem] w-[26rem] rounded-full bg-[#2B6CB0]/25 blur-[120px]"></div>
-  <div class="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
-    <div class="reveal lg:col-span-7">
-      <p class="eyebrow !text-[#F5B08C]">{{ h.employers.eyebrow }}</p>
-      <h2 class="h2 !text-white">{{ h.employers.h2 }} <em class="not-italic text-[#F5B08C]">{{ h.employers.h2_em }}</em></h2>
-      <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{{ h.employers.p }}</p>
-      <ul class="mt-8 space-y-3.5">
-        {% for b in h.employers.benefits %}<li class="flex gap-3"><span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-copper text-xs font-bold text-white" aria-hidden="true">✓</span><span class="text-white/90">{{ b }}</span></li>{% endfor %}
-      </ul>
-      <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-        <button type="button" class="btn-copper btn-lg" data-modal="inquiry" aria-haspopup="dialog">{{ h.employers.cta }} <span aria-hidden="true">→</span></button>
-        <span class="text-sm text-white/65">{{ h.employers.or }} <a href="mailto:{{ links.email }}" class="font-semibold text-white underline decoration-[#F5B08C] underline-offset-4 hover:text-[#F5B08C]">{{ links.email }}</a></span>
-      </div>
-      <figure class="reviews" data-reviews aria-label="{{ h.employers.rev_label }}">
-        <div class="reviews-head">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><strong>{{ reviews.rating if lang != 'en' else '5.0' }}</strong> · {{ h.employers.rev_label }} · {{ h.employers.rev_count }}</span>
-          <a href="{{ links.google_reviews }}" target="_blank" rel="noopener" class="reviews-all">{{ h.employers.rev_all }} ↗</a>
-        </div>
-        <div class="reviews-body" aria-live="polite">
-          {% for r in reviews['items'] %}<blockquote class="review{% if loop.first %} is-active{% endif %}" lang="{{ r.lang }}"{% if not loop.first %} hidden{% endif %}>
-            <p>„{{ r.text }}“</p>
-            <footer>— {{ r.name }} <span>· {{ h.employers.rev_hotel if r.role == 'hotel' else h.employers.rev_candidate }}</span></footer>
-          </blockquote>{% endfor %}
-        </div>
-      </figure>
-    </div>
-    <div class="reveal lg:col-span-5">
-      <div class="rounded-3xl border border-white/10 bg-navy-light p-7 shadow-elevated sm:p-8">
-        <h3 class="font-serif text-2xl font-semibold">{{ h.employers.card_h }}</h3>
-        <ul class="mt-6 divide-y divide-white/10">
-          {% for name, desc in h.employers.depts %}<li class="py-4"><span class="block font-semibold">{{ name }}</span><span class="mt-1 block text-sm text-white/60">{{ desc }}</span></li>{% endfor %}
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+{% if lang != 'de' %}{{ employers_html }}{% endif %}
 
 <dialog id="inquiry" class="modal modal-wide" aria-labelledby="inquiry-h">
   <div class="modal-box">
