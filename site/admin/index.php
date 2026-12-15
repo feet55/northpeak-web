@@ -652,9 +652,10 @@ $('#translate').onclick = async () => {
   if (!from || !from.title || !from.content) { toast('Nejdřív vyplňte nadpis a text v původním jazyce (' + NAMES[src] + ').', 'err'); return; }
   const targets = LANGS.filter(l => l !== src);
   if (targets.some(l => post.versions[l] && post.versions[l].title) && !confirm('Přepsat stávající překlady?')) return;
-  busy(b, true, 'Překládám…');
+  busy(b, true, 'Překládám… (obvykle do minuty)');
   try {
-    for (const l of targets) { const j = await api('translate', {from, source_lang: src, target_lang: l}); post.versions[l] = Object.assign({}, j.version, {slug: (post.versions[l]||{}).slug || ''}); }
+    const res = await Promise.all(targets.map(l => api('translate', {from, source_lang: src, target_lang: l})));   // both languages at once
+    targets.forEach((l, i) => { post.versions[l] = Object.assign({}, res[i].version, {slug: (post.versions[l]||{}).slug || ''}); });
     await save(true); toast('Přeloženo. Zkontrolujte prosím překlady v záložkách.', 'ok'); cur = targets[0]; renderTabs(); fill();
   } catch (e) { toast(e.message, 'err'); } finally { busy(b, false); }
 };
