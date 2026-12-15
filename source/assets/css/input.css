@@ -248,3 +248,9 @@
   .job-modal-body ul { @apply mb-3 list-disc pl-5; }
   .job-modal-foot { @apply border-t border-borderSubtle p-5 sm:px-8; }
 }
+
+@layer components {
+  .jobs-frame-wrap { @apply mt-8 overflow-hidden rounded-3xl border border-borderSubtle bg-white shadow-soft; }
+  .jobs-frame { @apply block w-full border-0; height: 1500px; }
+  @media (max-width: 640px) { .jobs-frame { height: 1900px; } }
+}

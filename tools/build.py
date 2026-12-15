@@ -165,7 +165,7 @@ ORG_JSONLD = json.dumps({
     'aggregateRating': None}, ensure_ascii=False).replace(', "aggregateRating": null', '')
 
 HREFLANG = {'en': 'en', 'cs': 'cs', 'de': 'de-at'}
-HIDDEN_PAGES = {'jobs'}   # built but not linked/indexed until the job feed is connected
+HIDDEN_PAGES = set()
 
 def breadcrumbs(lang, items):
     home = page_path('home', lang)
@@ -369,7 +369,6 @@ def build():
     shutil.copy(os.path.join(SRC, 'htaccess'), os.path.join(OUT, '.htaccess'))
     shutil.copy(os.path.join(SRC, '404.html'), os.path.join(OUT, '404.html'))
     shutil.copy(os.path.join(SRC, 'php', '_cv.php'), os.path.join(OUT, '_cv.php'))
-    shutil.copy(os.path.join(SRC, 'php', '_jobs.php'), os.path.join(OUT, '_jobs.php'))
     tw = os.path.join(ROOT, 'tools', 'tw')
     import subprocess
     subprocess.run(['npx', 'tailwindcss', '-c', 'tailwind.config.js', '-i', os.path.join(SRC, 'assets', 'css', 'input.css'),
