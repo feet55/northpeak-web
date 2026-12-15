@@ -63,6 +63,45 @@
     d.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
   });
 
+
+  // Open positions (live from RecruitCRM via /api/jobs)
+  var jl = document.querySelector('[data-jobs]');
+  if (jl) {
+    var T = JSON.parse(jl.dataset.jobs), all = [];
+    var cnt = document.querySelector('[data-jobs-count]'), q = document.querySelector('[data-jobs-search]');
+    var modal = document.getElementById('job-modal');
+    var esc = function (x) { var d = document.createElement('div'); d.textContent = x || ''; return d.innerHTML; };
+    var loc = function (j) { return [j.city, j.locality && j.locality !== j.city ? j.locality : ''].filter(Boolean).join(', '); };
+    var applyUrl = function (j) { return jl.dataset.applyBase + encodeURIComponent(j.id) + '?source=Website'; };
+    var render = function () {
+      var term = (q && q.value || '').toLowerCase().trim();
+      var list = all.filter(function (j) { return !term || (j.title + ' ' + loc(j)).toLowerCase().indexOf(term) > -1; });
+      cnt.textContent = T.count.replace('{n}', list.length);
+      jl.innerHTML = list.length ? list.map(function (j, i) {
+        return '<article class="job-card"><div><h2>' + esc(j.title) + '</h2><p class="job-loc">' + esc(loc(j)) + '</p></div>' +
+          '<div class="job-actions"><button type="button" class="btn-outline" data-job="' + all.indexOf(j) + '">' + esc(T.detail) + '</button>' +
+          '<a class="btn-copper" href="' + applyUrl(j) + '" target="_blank" rel="noopener">' + esc(T.apply) + ' ↗</a></div></article>';
+      }).join('') : '<p class="jobs-msg">' + esc(T.empty) + '</p>';
+    };
+    jl.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-job]'); if (!b || !modal) return;
+      var j = all[+b.dataset.job];
+      modal.querySelector('h2').textContent = j.title;
+      modal.querySelector('.job-modal-loc').textContent = loc(j);
+      modal.querySelector('.job-modal-body').innerHTML = j.html;   // sanitised on the server
+      modal.querySelector('[data-job-apply]').href = applyUrl(j);
+      modal.showModal(); document.documentElement.style.overflow = 'hidden';
+    });
+    if (q) q.addEventListener('input', render);
+    fetch('/api/jobs', { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (d) {
+      all = d.jobs || []; jl.removeAttribute('aria-busy'); render();
+      if (d.error) throw new Error(d.error);
+    }).catch(function () {
+      if (!all.length) jl.innerHTML = '<p class="jobs-msg">' + esc(T.error) + '</p>';
+      var fb = document.querySelector('[data-jobs-fallback]'); if (fb) fb.hidden = false;
+    });
+  }
+
   // Google reviews strip: one review at a time, rotates every 12 s, pauses on hover/focus
   document.querySelectorAll('[data-reviews]').forEach(function (box) {
     var items = box.querySelectorAll('.review');

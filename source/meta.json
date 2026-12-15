@@ -139,6 +139,23 @@
     "desc": "AGB der Personalvermittlung von NorthPeak Staffing: Leistungen, Vermittlungsgebühren, Ersatzregelung und Pflichten des Auftraggebers.",
     "og": "symbol.webp"
    }
+  },
+  "jobs": {
+   "en": {
+    "title": "Current Hospitality Jobs | NorthPeak Staffing",
+    "desc": "Current open positions in hotels and restaurants in Austria and Europe – service, kitchen, reception and housekeeping. Apply online in a few minutes.",
+    "og": "alpine-hotel-restaurant-service.webp"
+   },
+   "cs": {
+    "title": "Aktuální nabídky práce v hotelnictví | NorthPeak",
+    "desc": "Aktuální volná místa v hotelech a restauracích v Rakousku a Evropě – obsluha, kuchyně, recepce a housekeeping. Přihlaste se online během pár minut.",
+    "og": "alpine-hotel-restaurant-service.webp"
+   },
+   "de": {
+    "title": "Aktuelle Jobs in Hotellerie & Gastronomie | NorthPeak",
+    "desc": "Aktuelle offene Stellen in Hotels und Restaurants in Österreich und Europa – Service, Küche, Rezeption und Housekeeping. In wenigen Minuten online bewerben.",
+    "og": "alpine-hotel-restaurant-service.webp"
+   }
   }
  },
  "posts": {

@@ -365,6 +365,7 @@ def build():
     shutil.copy(os.path.join(SRC, 'htaccess'), os.path.join(OUT, '.htaccess'))
     shutil.copy(os.path.join(SRC, '404.html'), os.path.join(OUT, '404.html'))
     shutil.copy(os.path.join(SRC, 'php', '_cv.php'), os.path.join(OUT, '_cv.php'))
+    shutil.copy(os.path.join(SRC, 'php', '_jobs.php'), os.path.join(OUT, '_jobs.php'))
     tw = os.path.join(ROOT, 'tools', 'tw')
     import subprocess
     subprocess.run(['npx', 'tailwindcss', '-c', 'tailwind.config.js', '-i', os.path.join(SRC, 'assets', 'css', 'input.css'),
