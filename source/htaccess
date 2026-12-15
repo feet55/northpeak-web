@@ -15,6 +15,11 @@ RewriteRule ^ https://www.northpeakstaffing.com%{REQUEST_URI} [R=301,L,NE]
 RewriteRule ^(cs/|de-at/)?our-services-for-employers/?$ /$1#employers [R=301,L,NE]
 RewriteRule ^(cs/|de-at/)?(kitchen|reception|servis|housekeeping-and-technician|specialities)/?$ /$1#positions [R=301,L,NE]
 
+# Admin data and templates are read by PHP only
+RewriteRule ^(_tpl|_blogdata)/ - [F,L]
+RewriteRule ^admin$ /admin/ [R=301,L]
+RewriteRule ^admin/$ /admin/index.php [L,QSA]
+
 # CV builder lives in /cv/ (relative asset paths need the trailing slash)
 RewriteRule ^cv$ /cv/ [R=301,L]
 RewriteRule ^cv/(.*)$ /_cv.php?__cvp=$1 [L,QSA,B]

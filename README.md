@@ -20,3 +20,8 @@ Web **northpeakstaffing.com** – statický web (HTML/CSS) hostovaný na Active2
 
 Poptávkový formulář běží v Google Apps Script (projekt NPS SRR) a je vložený na stránce `/request`.
 CV builder je ve složce hostingu `cv/` a na webu je dostupný jako `/cv/` (stejný kód jako cv.northpeakstaffing.com).
+
+## Blog admin (/admin/)
+- PHP app `source/php/admin.php` → `site/admin/index.php`. Private data (password hash, Gemini key, drafts) lives in `../blogdata` next to the web root (never in the repo).
+- It renders posts with the templates exported to `site/_tpl/` by `tools/build.py` and rewrites the regions marked `<!--NP:LIST-SAME-->`, `<!--NP:LIST-OTHER-->`, `<!--NP:HOME-POSTS-->` and `<!--NP:POSTS-->` (sitemap).
+- **After every deploy** open `https://www.northpeakstaffing.com/admin/?a=regen` so admin posts reappear in the lists, the homepage and the sitemap. Admin post folders contain a `.np-admin` marker – do not delete them when deploying.

@@ -76,6 +76,8 @@ MONTHS = {'cs': ['ledna', 'února', 'března', 'dubna', 'května', 'června', '�
           'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']}
 
 def fmt_date(m, lang):
+    if str(m.get('iso', '')).startswith('__'):
+        return '__DATE__'
     iso = (m.get('iso') or '')[:10]
     if not iso:
         return m.get('date', '')
@@ -117,16 +119,32 @@ def post_cards(lang, exclude=None, limit=None, only=None):
     for slug, m in posts:
         if slug == exclude:
             continue
-        thumb = m.get('thumb') or m.get('og') or ''
-        badge = {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]
-        cards.append(
-            f'<a class="card" href="/{slug}"><div class="ph" role="img" aria-label="{esc(m.get("list_title") or m["title"])}" style="background-image:url(/assets/img/{thumb})"></div>'
-            f'<div class="bd"><div class="meta"><span class="badge">{badge}</span>{esc(fmt_date(m, lang))}</div>'
-            f'<h3>{esc(m.get("list_title") or m["title"])}</h3><p>{esc(m.get("teaser") or m["desc"])}</p>'
-            f'<span class="more">{t["read_more"]} →</span></div></a>')
+        cards.append(card_html(slug, m, lang))
         if limit and len(cards) >= limit:
             break
     return '<div class="posts">' + ''.join(cards) + '</div>'
+
+BADGE = {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}
+
+def card_html(slug, m, lang):
+    """One blog card. The admin (PHP) fills the same markup from _tpl/card.<lang>.html."""
+    t = i18n[lang]
+    thumb = m.get('thumb') or m.get('og') or ''
+    title = esc(m.get('list_title') or m['title'])
+    return (f'<a class="card" href="/{slug}"><div class="ph" role="img" aria-label="{title}" style="background-image:url(/assets/img/{thumb})"></div>'
+            f'<div class="bd"><div class="meta"><span class="badge">{BADGE.get(m["lang"], m["lang"])}</span>{esc(fmt_date(m, lang))}</div>'
+            f'<h3>{title}</h3><p>{esc(m.get("teaser") or m["desc"])}</p>'
+            f'<span class="more">{t["read_more"]} →</span></div></a>')
+
+def home_card(p, cat, lang):
+    t = i18n[lang]
+    return (f'<a href="/{p["slug"]}" class="reveal group flex flex-col overflow-hidden rounded-3xl border border-borderSubtle bg-white shadow-card transition hover:-translate-y-1 hover:shadow-elevated">'
+            f'<div class="aspect-[16/10] overflow-hidden"><img src="/assets/img/{p["thumb"]}" alt="{esc(p["title"])}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></div>'
+            f'<div class="flex flex-1 flex-col p-6"><div class="flex items-center gap-2 text-xs font-semibold"><span class="rounded-md bg-copper-soft px-2 py-1 text-copper">{p["badge"]}</span>'
+            f'<span class="uppercase tracking-wider text-slateMuted">{esc(cat)}</span></div>'
+            f'<h3 class="mt-3 font-serif text-lg font-semibold leading-snug">{esc(p["title"])}</h3>'
+            f'<p class="mt-2 line-clamp-3 text-sm leading-relaxed text-slateMuted">{esc(p["teaser"])}</p>'
+            f'<span class="mt-auto pt-4 text-sm font-semibold text-copper">{t["read_more"]} →</span></div></a>')
 
 def render(key, lang, body, title, desc, path, og=None, alternates=None, switch=None, post=False, legal=False, jsonld=None, noindex=False):
     t = i18n[lang]
@@ -150,7 +168,8 @@ def home_body(lang):
         m = meta['posts'][slug]
         posts.append({'slug': slug, 'thumb': m.get('thumb') or m.get('og'), 'title': m.get('list_title') or m['title'],
                       'teaser': m.get('teaser') or m['desc'], 'badge': {'cs': 'CZ', 'de': 'DE', 'en': 'EN'}[m['lang']]})
-    return home_tpl.render(h=h, t=i18n[lang], img=HOME['images'], depts=HOME['departments'], links=HOME['links'],
+    posts_html = '<!--NP:HOME-POSTS-->' + ''.join(home_card(p, h['blog']['cats'][i], lang) for i, p in enumerate(posts)) + '<!--/NP:HOME-POSTS-->'
+    return home_tpl.render(posts_html=posts_html, h=h, t=i18n[lang], img=HOME['images'], depts=HOME['departments'], links=HOME['links'],
                            link=lambda k: page_path(k, lang), posts=posts, form_url=FORM_URL, reviews=HOME['reviews'], lang=lang)
 
 ORG_JSONLD = json.dumps({
@@ -241,6 +260,38 @@ def fix_links(body, lang):
     body = body.replace('href="http://cv.northpeakstaffing.com"', 'href="/cv/"')
     return body
 
+def export_admin_templates():
+    """Templates and data for the blog admin (site/admin, PHP). It renders new posts and
+    the post lists with exactly the same markup as this generator."""
+    d = os.path.join(OUT, '_tpl'); os.makedirs(d, exist_ok=True)
+    for lang in LANGS:
+        t = i18n[lang]
+        fake = {'title': '__TITLE__', 'desc': '__DESC__', 'list_title': '__H1__', 'iso': '__ISO__', 'lang': lang, 'teaser': '__TEASER__', 'thumb': '__THUMB__'}
+        hero = ('<section class="sec band post-hero" style="--bg:url(/assets/img/__THUMB__)"><div class="wrap">'
+                f'<p class="meta">{t["by"]} <a href="{page_path("about", lang)}">__AUTHOR__</a> · <time datetime="__ISO__">__DATE__</time></p>'
+                '<h1>__H1__</h1></div></section>')
+        body = hero + '<div class="article"><section class="sec"><div class="wrap"><div class="grid"><div class="col s12">__CONTENT__</div></div></div></section></div>'
+        body += (f'<section class="sec"><div class="wrap"><div class="post-cta"><h2>{t["post_cta_h"]}</h2><p>{t["post_cta_p"]}</p>'
+                 f'<p class="btns"><a class="btn" href="{HOME["links"]["talent_pool"]}" target="_blank" rel="noopener">{t["post_cta_btn"]} ↗</a></p></div></div></section>')
+        body += (f'<section class="sec"><div class="wrap"><h2>{t["more_posts"]}</h2>__MORE__'
+                 f'<p style="margin-top:24px"><a class="back" href="{page_path("blog", lang)}">← {t["back_blog"]}</a></p></div></section>')
+        out = render('post', lang, body, '__TITLE__', '__DESC__', '/__SLUG__', og=None,
+                     alternates=[('__ALT__', '')], switch=[(l, f'__SW_{l.upper()}__') for l in LANGS], post=True, jsonld='__JSONLD__')
+        out = re.sub(r'<link rel="alternate" hreflang="__ALT__"[^>]*>\n?', '__ALTERNATES__', out)
+        out = re.sub(r'(<meta property="og:image" content=")[^"]*(")', r'\1__OGIMG__\2', out)
+        open(os.path.join(d, f'post.{lang}.html'), 'w').write(out)
+        open(os.path.join(d, f'card.{lang}.html'), 'w').write(card_html('__SLUG__', dict(fake, lang='xx'), lang).replace('>xx<', '>__BADGE__<'))
+        open(os.path.join(d, f'homecard.{lang}.html'), 'w').write(home_card({'slug': '__SLUG__', 'thumb': '__THUMB__', 'title': '__H1__', 'teaser': '__TEASER__', 'badge': '__BADGE__'}, '__CAT__', lang))
+    static = [{'slug': sl, 'lang': m['lang'], 'group': m.get('group', ''), 'iso': m.get('iso', '')[:10], 'title': m['title'],
+               'list_title': m.get('list_title') or m['title'], 'teaser': m.get('teaser') or m['desc'],
+               'thumb': m.get('thumb') or m.get('og') or ''} for sl, m in meta['posts'].items()]
+    conf = {'langs': LANGS, 'hreflang': HREFLANG, 'base': BASE_URL, 'badge': BADGE, 'months': MONTHS,
+            'home_defaults': HOME['blog'], 'cats': {l: HOME[l]['blog']['cats'] for l in LANGS},
+            'blog_path': {l: page_path('blog', l) for l in LANGS}, 'home_path': {l: page_path('home', l) for l in LANGS},
+            'about_path': {l: page_path('about', l) for l in LANGS},
+            'blog_label': {l: i18n[l]['blog_label'] for l in LANGS}, 'home_label': {l: i18n[l]['home_label'] for l in LANGS}}
+    json.dump({'posts': static, 'conf': conf}, open(os.path.join(d, 'static.json'), 'w'), ensure_ascii=False)
+
 def build():
     if os.path.isdir(OUT):
         for name in os.listdir(OUT):
@@ -277,8 +328,9 @@ def build():
                 m = meta['pages'][key][lang]
                 body = fix_links(fragment(lang, key), lang)
                 if key == 'blog':
-                    body = body.replace('<!--BLOGLIST-->', post_cards(lang, only='same') +
-                                        f'<h2 class="other-lang">{t["other_lang_posts"]}</h2>' + post_cards(lang, only='other'))
+                    body = body.replace('<!--BLOGLIST-->', '<!--NP:LIST-SAME-->' + post_cards(lang, only='same') + '<!--/NP:LIST-SAME-->' +
+                                        f'<h2 class="other-lang">{t["other_lang_posts"]}</h2>' +
+                                        '<!--NP:LIST-OTHER-->' + post_cards(lang, only='other') + '<!--/NP:LIST-OTHER-->')
                     if 'class="posts"' not in body:
                         body += f'<section class="sec"><div class="wrap">{post_cards(lang)}</div></section>'
                 if key == 'our-services-for-employers':
@@ -351,17 +403,23 @@ def build():
                           alternates=alternates, switch=switch, post=True, jsonld=json.dumps(ld, ensure_ascii=False))
         write(path, html_out)
         urls.append((path, alternates))
+    export_admin_templates()
     # sitemap + robots + .htaccess
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     today = datetime.date.today().isoformat()
+    post_paths = {'/' + sl for sl in meta['posts']}
+    in_posts = False
     for u, alts in urls:
+        if u in post_paths and not in_posts:
+            sm.append('<!--NP:POSTS-->'); in_posts = True
         lm = today
         slug = u.strip('/')
         if slug in meta['posts'] and meta['posts'][slug].get('iso'):
             lm = meta['posts'][slug]['iso'][:10]
         x = ''.join(f'<xhtml:link rel="alternate" hreflang="{a}" href="{BASE_URL}{b}"/>' for a, b in alts)
         sm.append(f'<url><loc>{BASE_URL}{u}</loc><lastmod>{lm}</lastmod>{x}</url>')
+    sm.append('<!--/NP:POSTS-->' if in_posts else '<!--NP:POSTS--><!--/NP:POSTS-->')
     sm.append('</urlset>')
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
     robots = 'User-agent: *\nDisallow: /\n' if STAGING else f'User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n'
@@ -369,6 +427,8 @@ def build():
     shutil.copy(os.path.join(SRC, 'htaccess'), os.path.join(OUT, '.htaccess'))
     shutil.copy(os.path.join(SRC, '404.html'), os.path.join(OUT, '404.html'))
     shutil.copy(os.path.join(SRC, 'php', '_cv.php'), os.path.join(OUT, '_cv.php'))
+    os.makedirs(os.path.join(OUT, 'admin'), exist_ok=True)
+    shutil.copy(os.path.join(SRC, 'php', 'admin.php'), os.path.join(OUT, 'admin', 'index.php'))
     tw = os.path.join(ROOT, 'tools', 'tw')
     import subprocess
     subprocess.run(['npx', 'tailwindcss', '-c', 'tailwind.config.js', '-i', os.path.join(SRC, 'assets', 'css', 'input.css'),

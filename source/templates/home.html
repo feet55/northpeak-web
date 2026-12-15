@@ -232,17 +232,7 @@
       <a href="{{ link('blog') }}" class="btn-outline shrink-0">{{ h.blog.all }} <span aria-hidden="true">→</span></a>
     </div>
     <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {% for p in posts %}
-      <a href="/{{ p.slug }}" class="reveal group flex flex-col overflow-hidden rounded-3xl border border-borderSubtle bg-white shadow-card transition hover:-translate-y-1 hover:shadow-elevated">
-        <div class="aspect-[16/10] overflow-hidden"><img src="/assets/img/{{ p.thumb }}" alt="{{ p.title }}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"></div>
-        <div class="flex flex-1 flex-col p-6">
-          <div class="flex items-center gap-2 text-xs font-semibold"><span class="rounded-md bg-copper-soft px-2 py-1 text-copper">{{ p.badge }}</span><span class="uppercase tracking-wider text-slateMuted">{{ h.blog.cats[loop.index0] }}</span></div>
-          <h3 class="mt-3 font-serif text-lg font-semibold leading-snug">{{ p.title }}</h3>
-          <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-slateMuted">{{ p.teaser }}</p>
-          <span class="mt-auto pt-4 text-sm font-semibold text-copper">{{ t.read_more }} →</span>
-        </div>
-      </a>
-      {% endfor %}
+      {{ posts_html }}
     </div>
   </div>
 </section>
