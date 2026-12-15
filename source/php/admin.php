@@ -105,6 +105,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && in_array($action, ['setup', 'login'
 if ($action === 'logout') { $_SESSION = []; session_destroy(); header('Location: /admin/'); exit; }
 
 $authed = !empty($_SESSION['ok']);
+if ($authed && in_array($action, ['setup', 'login'], true)) { header('Location: /admin/'); exit; }   // re-submitted form
 
 /* ---------- JSON API (logged in) ---------- */
 if ($authed && $action !== '' && $action !== 'logout') {
