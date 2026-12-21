@@ -1,0 +1,47 @@
+{
+ "_comment": "Digital business cards at /<slug>. 'active': false = not built yet. Photo assets are made with tools/card_assets.py.",
+ "vojtech": {
+  "active": true,
+  "given": "Vojtěch",
+  "family": "Machula",
+  "name": "Vojtěch Machula",
+  "title": {
+   "en": "Founder · Hospitality Recruitment",
+   "de": "Gründer · Personalvermittlung"
+  },
+  "vcard_title": "Founder",
+  "bio": {
+   "en": "More than 15 years in hospitality across Europe and New Zealand – from service and bar to hotel management on river cruise ships. Today I connect Austrian hotels and restaurants with people who fit the role, the team and the season.",
+   "de": "Über 15 Jahre in der Hotellerie in Europa und Neuseeland – vom Service und der Bar bis zum Hotelmanagement auf Flusskreuzfahrtschiffen. Heute bringe ich österreichische Hotels und Restaurants mit Menschen zusammen, die zur Stelle, zum Team und zur Saison passen."
+  },
+  "phone": "+420 773 233 229",
+  "whatsapp": "420773233229",
+  "email": "info@northpeakstaffing.com",
+  "linkedin": "https://www.linkedin.com/company/107560122",
+  "photo": "/assets/card/vojtech.webp",
+  "contact_photo": "site/assets/card/vojtech-contact.jpg",
+  "og": "/assets/card/vojtech-og.jpg"
+ },
+ "michal": {
+  "active": false,
+  "given": "Michal",
+  "family": "",
+  "name": "Michal",
+  "title": {
+   "en": "Business & Recruitment Representative",
+   "de": "Vertriebs- und Recruiting-Repräsentant"
+  },
+  "vcard_title": "Business & Recruitment Representative",
+  "bio": {
+   "en": "",
+   "de": ""
+  },
+  "phone": "",
+  "whatsapp": "",
+  "email": "michal@northpeakstaffing.com",
+  "linkedin": "",
+  "photo": "/assets/card/michal.webp",
+  "contact_photo": "site/assets/card/michal-contact.jpg",
+  "og": "/assets/card/michal-og.jpg"
+ }
+}

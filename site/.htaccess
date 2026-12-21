@@ -39,3 +39,11 @@ RewriteRule ^(.+?)/?$ /$1/index.html [L]
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+
+# Digital business cards: vCard download
+AddType "text/vcard; charset=utf-8" .vcf
+<IfModule mod_headers.c>
+  <FilesMatch "\.vcf$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

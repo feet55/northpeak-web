@@ -251,6 +251,53 @@ def landing_jsonld(key):
          'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in d['faq']]},
         breadcrumbs(lang, [(d['h1'], page_path(key, lang))])], ensure_ascii=False)
 
+def build_cards():
+    """Digital business cards: /<slug>/index.html + vCard with embedded photo."""
+    import base64
+    from PIL import Image as _Im
+    cards = json.load(open(os.path.join(SRC, 'cards.json')))
+    ctpl = env.get_template('card.html')
+    icon = {n: path for n, _, path in SOCIAL}
+    for slug, p in cards.items():
+        if slug.startswith('_') or not p.get('active'):
+            continue
+        tel = p['phone'].replace(' ', '')
+        import unicodedata
+        vcf = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', p['name']).encode('ascii', 'ignore').decode().lower()).strip('-') + '.vcf'
+        def esc_v(x): return x.replace('\\', '\\\\').replace(',', '\\,').replace(';', '\\;')
+        lines = ['BEGIN:VCARD', 'VERSION:3.0',
+                 f'N:{esc_v(p["family"])};{esc_v(p["given"])};;;', f'FN:{esc_v(p["name"])}',
+                 'ORG:NorthPeak Staffing s.r.o.', f'TITLE:{esc_v(p["vcard_title"])}']
+        if tel: lines.append(f'TEL;TYPE=CELL,VOICE:{tel}')
+        if p.get('email'): lines.append(f'EMAIL;TYPE=INTERNET,WORK:{p["email"]}')
+        lines += [f'URL:{BASE_URL}/{slug}', f'URL;TYPE=WORK:{BASE_URL}/']
+        if p.get('linkedin'): lines.append(f'X-SOCIALPROFILE;TYPE=linkedin:{p["linkedin"]}')
+        ph = os.path.join(ROOT, p['contact_photo'])
+        if os.path.exists(ph):
+            b64 = base64.b64encode(open(ph, 'rb').read()).decode()
+            lines.append('PHOTO;ENCODING=b;TYPE=JPEG:' + b64)
+        lines.append('END:VCARD')
+        def fold(l):  # RFC 2425 line folding (75 octets)
+            out, b = [], l.encode('utf-8')
+            while len(b) > 75:
+                cut = 75 if not out else 74
+                while cut > 0 and (b[cut] & 0xC0) == 0x80: cut -= 1
+                out.append(b[:cut].decode()); b = b[cut:]
+            out.append(b.decode())
+            return '\r\n '.join(out)
+        d = os.path.join(OUT, slug); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, vcf), 'w', newline='').write('\r\n'.join(fold(l) for l in lines) + '\r\n')
+        pw = _Im.open(os.path.join(OUT, p['photo'].lstrip('/'))).size
+        ld = {'@context': 'https://schema.org', '@type': 'Person', 'name': p['name'], 'jobTitle': p['vcard_title'],
+              'image': BASE_URL + p['photo'], 'url': f'{BASE_URL}/{slug}', 'telephone': tel or None, 'email': p.get('email') or None,
+              'worksFor': {'@type': 'Organization', 'name': 'NorthPeak Staffing s.r.o.', 'url': BASE_URL + '/'},
+              'sameAs': [p['linkedin']] if p.get('linkedin') and '/in/' in p['linkedin'] else None}
+        ld = {k: v for k, v in ld.items() if v}
+        html_out = ctpl.render(p=p, slug=slug, base=BASE_URL, tel=tel, vcf=vcf, pw=int(pw[0] * 1100 / pw[1]),
+                               wa_icon=icon['WhatsApp'], li_icon=icon['LinkedIn'], jsonld=json.dumps(ld, ensure_ascii=False))
+        open(os.path.join(d, 'index.html'), 'w').write(html_out)
+    return cards
+
 def fragment(lang, key):
     return open(os.path.join(SRC, 'pages', lang, key + '.html')).read()
 
@@ -404,6 +451,7 @@ def build():
         write(path, html_out)
         urls.append((path, alternates))
     export_admin_templates()
+    build_cards()
     # sitemap + robots + .htaccess
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']

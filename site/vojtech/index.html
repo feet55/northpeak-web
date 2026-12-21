@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vojtěch Machula – NorthPeak Staffing</title>
+<meta name="description" content="Founder · Hospitality Recruitment. More than 15 years in hospitality across Europe and New Zealand – from service and bar to hotel management on river cruise ships. Today I co">
+<link rel="canonical" href="https://www.northpeakstaffing.com/vojtech">
+<meta name="theme-color" content="#0A1E30">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vojtěch Machula – NorthPeak Staffing">
+<meta property="og:description" content="Founder · Hospitality Recruitment">
+<meta property="og:url" content="https://www.northpeakstaffing.com/vojtech">
+<meta property="og:image" content="https://www.northpeakstaffing.com/assets/card/vojtech-og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/symbol.webp" type="image/webp">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){
+  var d=document.documentElement, m=new Date().getMonth();          // 0 = January
+  d.className = (m>=3 && m<=9) ? 'summer' : 'winter';                 // Apr–Oct summer, Nov–Mar winter
+  var q=(location.search.match(/[?&]lang=(de|en)/)||[])[1], s=null;
+  try{ s=localStorage.getItem('np-card-lang'); }catch(e){}
+  var nav=(navigator.languages&&navigator.languages[0])||navigator.language||'en';
+  d.lang = q || s || (/^de\b/i.test(nav) ? 'de' : 'en');
+})();
+</script>
+<style>
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--navy:#0A1E30;--navy-2:#132F4C;--navy-3:#061421;--copper:#D96B38;--copper-h:#C05626;--ice:#EDF3F8;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--navy-3);-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:#fff;min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.scene{position:fixed;inset:0;background:var(--navy-3) center/cover no-repeat;transition:opacity .4s}
+.summer .scene{background-image:url(/assets/card/bg-summer.webp)}
+.winter .scene{background-image:url(/assets/card/bg-winter.webp)}
+.scene::after{content:"";position:absolute;inset:0;background:rgba(6,20,33,.25);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card{position:relative;max-width:440px;margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--navy);overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:520px){.card{margin:32px auto;min-height:auto;border-radius:28px;box-shadow:0 30px 80px -20px rgba(0,0,0,.55)}}
+.hero{position:relative;height:clamp(380px,62vh,540px);background:var(--navy-2) center 35%/cover no-repeat;overflow:hidden}
+.summer .hero{background-image:url(/assets/card/bg-summer.webp)}
+.winter .hero{background-image:url(/assets/card/bg-winter.webp)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(to bottom,rgba(10,30,48,0),rgba(10,30,48,.75) 55%,var(--navy));pointer-events:none}
+.top{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;padding:calc(14px + env(safe-area-inset-top)) 16px 0}
+.logo{display:block;width:124px;padding:8px 10px;border-radius:14px;background:rgba(10,30,48,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.logo img{display:block;width:100%;height:auto}
+.lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(10,30,48,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.lang button{font:inherit;font-size:12px;font-weight:700;letter-spacing:.06em;color:rgba(255,255,255,.75);background:none;border:0;border-radius:999px;padding:6px 11px;cursor:pointer}
+html[lang=en] .lang [data-l=en],html[lang=de] .lang [data-l=de]{background:#fff;color:var(--navy)}
+.portrait{position:absolute;z-index:1;left:50%;bottom:0;height:92%;width:auto;transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.body{position:relative;z-index:2;margin-top:-64px;padding:0 22px calc(26px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:18px}
+h1{font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-align:center}
+.role{margin-top:8px;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#F5B08C}
+.bio{font-size:15px;line-height:1.6;color:rgba(255,255,255,.78);text-align:center}
+.save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:16px;background:var(--copper);color:#fff;font-weight:700;font-size:16px;box-shadow:0 12px 28px -10px rgba(217,107,56,.7);transition:background .2s,transform .1s}
+.save:hover{background:var(--copper-h)}.save:active,.act:active{transform:scale(.98)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.act{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:78px;padding:12px 4px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:12px;font-weight:600;color:rgba(255,255,255,.92);text-align:center;transition:background .2s,border-color .2s}
+.act:hover{background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.22)}
+.act svg{width:24px;height:24px;fill:currentColor}
+.act.wa svg{fill:#25D366}
+.row2{display:grid;grid-template-columns:1fr 1.35fr;gap:10px}.row2 a{white-space:nowrap;font-size:14.5px}
+.web{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.28);font-weight:700;font-size:15px}
+.web svg{width:19px;height:19px;fill:currentColor}
+.req{display:flex;align-items:center;justify-content:center;gap:9px;padding:15px 12px;border-radius:16px;background:#fff;color:var(--navy);font-weight:700;font-size:15.5px}
+.req svg,.save svg{width:20px;height:20px;fill:currentColor}
+.foot{text-align:center;font-size:12px;color:rgba(255,255,255,.45);line-height:1.6}
+.foot a{color:rgba(255,255,255,.7)}
+[data-de]{display:none}html[lang=de] [data-de]{display:revert}html[lang=de] [data-en]{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vojtěch Machula", "jobTitle": "Founder", "image": "https://www.northpeakstaffing.com/assets/card/vojtech.webp", "url": "https://www.northpeakstaffing.com/vojtech", "telephone": "+420773233229", "email": "info@northpeakstaffing.com", "worksFor": {"@type": "Organization", "name": "NorthPeak Staffing s.r.o.", "url": "https://www.northpeakstaffing.com/"}}</script>
+</head>
+<body>
+<div class="scene" aria-hidden="true"></div>
+<main class="card">
+  <section class="hero">
+    <div class="top">
+      <a class="logo" href="/" data-href-en="/" data-href-de="/de-at/" aria-label="NorthPeak Staffing"><img src="/assets/img/white-logo-no-background.webp" alt="NorthPeak Staffing" width="236" height="149"></a>
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-label="English">EN</button><button type="button" data-l="de" aria-label="Deutsch">DE</button></div>
+    </div>
+    <img class="portrait" src="/assets/card/vojtech.webp" alt="Vojtěch Machula" width="543" height="1100" fetchpriority="high">
+  </section>
+  <div class="body">
+    <header>
+      <h1>Vojtěch Machula</h1>
+      <p class="role"><span data-en>Founder · Hospitality Recruitment</span><span data-de>Gründer · Personalvermittlung</span></p>
+    </header>
+    <p class="bio"><span data-en>More than 15 years in hospitality across Europe and New Zealand – from service and bar to hotel management on river cruise ships. Today I connect Austrian hotels and restaurants with people who fit the role, the team and the season.</span><span data-de>Über 15 Jahre in der Hotellerie in Europa und Neuseeland – vom Service und der Bar bis zum Hotelmanagement auf Flusskreuzfahrtschiffen. Heute bringe ich österreichische Hotels und Restaurants mit Menschen zusammen, die zur Stelle, zum Team und zur Saison passen.</span></p>
+    <a class="save" href="/vojtech/vojtech-machula.vcf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 12a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm0 2c-2.7 0-6 1.3-6 3v1h12v-1c0-1.7-3.3-3-6-3ZM6 10V7H4v3H1v2h3v3h2v-3h3v-2Z"/></svg>
+      <span data-en>Save contact</span><span data-de>Kontakt speichern</span>
+    </a>
+    <nav class="grid" aria-label="Contact">
+      <a class="act" href="tel:+420773233229"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span data-en>Call</span><span data-de>Anrufen</span></a>
+      <a class="act wa" href="https://wa.me/420773233229" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.8 9.8 0 1 1 8.31 4.6zM20.4 3.6A11.8 11.8 0 0 0 1.82 17.82L.1 24l6.33-1.66a11.8 11.8 0 0 0 5.62 1.43h.01c6.51 0 11.81-5.3 11.81-11.81 0-3.16-1.23-6.12-3.47-8.36z"/></svg>WhatsApp</a>
+      <a class="act" href="mailto:info@northpeakstaffing.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5Z"/></svg>E-mail</a>
+      <a class="act" href="https://www.linkedin.com/company/107560122" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    </nav>
+    <div class="row2">
+      <a class="web" href="/" data-href-en="/" data-href-de="/de-at/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4ZM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4Zm.8 2h3a15.7 15.7 0 0 0 1.3 3.6A8 8 0 0 1 5.1 16ZM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8Zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6A15.7 15.7 0 0 0 16 16h3a8 8 0 0 1-4.4 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4Z"/></svg><span data-en>Website</span><span data-de>Webseite</span></a>
+      <a class="req" href="/request" data-href-en="/request" data-href-de="/de-at/request">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3Zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13Zm8 0c-.3 0-.6 0-1 .1a4.2 4.2 0 0 1 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5Z"/></svg>
+      <span data-en>Request staff</span><span data-de>Personal anfragen</span>
+    </a>
+    </div>
+    <p class="foot">NorthPeak Staffing s.r.o. · <a href="/" data-href-en="/" data-href-de="/de-at/">northpeakstaffing.com</a></p>
+  </div>
+</main>
+<script>
+(function(){
+  var d=document.documentElement;
+  function apply(l){
+    d.lang=l;
+    document.querySelectorAll('[data-href-'+l+']').forEach(function(a){a.setAttribute('href',a.getAttribute('data-href-'+l));});
+  }
+  apply(d.lang==='de'?'de':'en');
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click',function(){var l=b.getAttribute('data-l');apply(l);try{localStorage.setItem('np-card-lang',l);}catch(e){}});
+  });
+})();
+</script>
+</body>
+</html>
