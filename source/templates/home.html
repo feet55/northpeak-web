@@ -13,7 +13,7 @@
       </ul>
       <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center [&>a]:whitespace-nowrap [&>button]:whitespace-nowrap">
         <button type="button" class="btn-copper btn-lg" data-modal="inquiry" aria-haspopup="dialog">{{ h.employers.cta }} <span aria-hidden="true">→</span></button>
-        {% if lang == 'de' %}<a href="{{ link('personalvermittlung-hotellerie-oesterreich') }}" class="btn-glass btn-lg">Mehr zur Personalvermittlung <span aria-hidden="true">→</span></a>{% endif %}
+        <a href="{{ link({'de':'personalvermittlung-hotellerie-oesterreich','en':'hotel-staffing-agency-austria','cs':'nabor-personalu-hotely-rakousko'}[lang]) }}" class="btn-glass btn-lg">{{ h.employers.more }} <span aria-hidden="true">→</span></a>
         <span class="text-sm text-white/65">{{ h.employers.or }} <a href="mailto:{{ links.email }}" class="font-semibold text-white underline decoration-[#F5B08C] underline-offset-4 hover:text-[#F5B08C]">{{ links.email }}</a></span>
       </div>
       <figure class="reviews" data-reviews aria-label="{{ h.employers.rev_label }}">

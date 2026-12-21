@@ -2,7 +2,7 @@
  "personalvermittlung-hotellerie-oesterreich": {
   "lang": "de",
   "title": "Personalvermittlung Hotellerie Österreich | NorthPeak",
-  "desc": "Saisonpersonal für Hotels und Restaurants in Tirol, Salzburg und Vorarlberg: Service, Küche, Rezeption, Housekeeping. Geprüfte Kandidaten, 14 Tage Garantie.",
+  "desc": "Saisonpersonal für Hotels und Restaurants in Tirol, Salzburg und Vorarlberg: Service, Küche, Rezeption, Housekeeping. Geprüfte Kandidaten, 14 Tage Garantie ab Arbeitsantritt.",
   "h1": "Personalvermittlung für Hotellerie und Gastronomie in Österreich",
   "lead": "Wir finden Saisonpersonal und feste Mitarbeitende für Hotels und Restaurants in Tirol, Salzburg, Vorarlberg und ganz Österreich – vorausgewählt, geprüft und passend zu Ihrem Betrieb.",
   "image": "hotel-managers-mountain-view.webp",
@@ -34,52 +34,57 @@
     "steps": [
      [
       "Anfrage",
-      "Sie schicken uns über das Formular die offenen Positionen, den Zeitraum und die Konditionen."
+      "Im Anfrageformular geben Sie die Stelle, den Zeitraum und die Konditionen an."
      ],
      [
       "Vorauswahl",
-      "Wir sprechen mit den Kandidaten persönlich und prüfen Deutschkenntnisse, Erfahrung, Verfügbarkeit und Erwartungen."
+      "Wir sprechen persönlich mit passenden Kandidaten und prüfen Erfahrung, Sprachkenntnisse, Interesse am Angebot und Verfügbarkeit."
      ],
      [
       "Profile",
-      "Sie erhalten nur Profile, die wirklich passen – lieber drei gute als fünfzig ungeprüfte."
+      "Sie erhalten eine Vorauswahl – lieber drei gute als fünfzig ungeprüfte Profile."
      ],
      [
-      "Gespräch und Start",
-      "Sie führen das Gespräch, entscheiden selbst und wir begleiten den Kandidaten bis zum ersten Arbeitstag."
+      "Entscheidung und Start",
+      "Sie entscheiden selbst und schließen den Arbeitsvertrag direkt mit dem Kandidaten. Wir begleiten ihn bis zum ersten Arbeitstag."
      ]
     ]
    },
    {
     "h2": "Konditionen",
     "bullets": [
-     "Preis auf Anfrage – abhängig von Position und Anzahl der Stellen",
-     "14 Tage Garantie: Beendet der Kandidat das Arbeitsverhältnis in den ersten 14 Tagen aus berechtigten Gründen, suchen wir kostenlos Ersatz",
-     "Rechnung erst nach Ablauf der Garantiezeit",
+     "Vermittlungshonorar pro vermittelter Person, vorab vereinbart – Preis auf Anfrage",
+     "Rechnung am Tag des tatsächlichen Arbeitsantritts, in der Regel mit 14 Tagen Zahlungsfrist",
+     "Tritt die Person die Stelle gar nicht an, berechnen wir kein Honorar",
+     "14 Kalendertage Garantie ab Arbeitsantritt: Endet das Arbeitsverhältnis in diesem Zeitraum und sind die Garantiebedingungen erfüllt, suchen wir einmalig Ersatz ohne zusätzliche Vermittlungsgebühr",
      "Über 15 Jahre eigene Praxis in Hotellerie und Gastronomie"
     ]
    }
   ],
   "faq": [
    [
-    "Wie schnell bekommen wir Kandidaten?",
-    "Das hängt von Position, Region und Starttermin ab. Melden Sie sich so früh wie möglich – für die Wintersaison idealerweise schon im Spätsommer, für die Sommersaison im Frühjahr. Dringende Anfragen bearbeiten wir trotzdem gern."
+    "Wie schnell können Sie uns Kandidaten vorstellen?",
+    "Das hängt von der Stelle, den erforderlichen Sprachkenntnissen und dem Starttermin ab. Bei einem kurzfristigen Ausfall geben Sie bitte an, ab wann Sie jemanden brauchen. Wir rufen passende Kandidaten direkt an und klären zuerst, wer tatsächlich anreisen kann."
    ],
    [
-    "Was kostet die Vermittlung?",
-    "Den Preis nennen wir auf Anfrage, abhängig von der Position und der Anzahl der Stellen. Die Rechnung stellen wir erst nach Ablauf der 14-tägigen Garantiezeit."
+    "Wie läuft die Zusammenarbeit ab und was prüfen Sie?",
+    "Im Anfrageformular geben Sie die Stelle, den Zeitraum und die Konditionen an. Wir sprechen persönlich mit passenden Kandidaten und prüfen Berufserfahrung, die für die Stelle nötigen Sprachkenntnisse, Interesse am konkreten Angebot und Verfügbarkeit. Sie erhalten eine Vorauswahl und entscheiden selbst. Den Arbeitsvertrag schließen Sie direkt mit dem Kandidaten."
    ],
    [
-    "Was passiert, wenn ein Kandidat früh kündigt?",
-    "Beendet der Kandidat das Arbeitsverhältnis in den ersten 14 Tagen aus berechtigten Gründen, suchen wir ohne zusätzliche Vermittlungsgebühr Ersatz."
+    "Was kostet die Vermittlung und wann stellen Sie die Rechnung?",
+    "Das Vermittlungshonorar pro vermittelter Person vereinbaren wir vorab. Wir stellen die Rechnung am Tag des tatsächlichen Arbeitsantritts aus, in der Regel mit 14 Tagen Zahlungsfrist. Tritt die Person die Stelle gar nicht an, berechnen wir für diese Vermittlung kein Honorar."
    ],
    [
-    "Brauchen die Kandidaten eine Arbeitserlaubnis?",
-    "EU-Bürger dürfen in Österreich ohne Arbeitserlaubnis arbeiten. Wir vermitteln EU-Bürger und Bewerber mit gültiger Arbeitserlaubnis."
+    "Was passiert, wenn jemand kurz nach dem Start ausscheidet?",
+    "Die Garantie läuft ab dem tatsächlichen Arbeitsantritt für 14 Kalendertage. Endet das Arbeitsverhältnis in diesem Zeitraum und sind die vereinbarten Garantiebedingungen erfüllt, suchen wir einmalig Ersatz ohne zusätzliche Vermittlungsgebühr. Details finden Sie in unseren Geschäftsbedingungen."
+   ],
+   [
+    "Wie prüfen Sie die Arbeitsberechtigung?",
+    "EU-Bürger benötigen in Österreich keine gesonderte Arbeitsbewilligung. Bei anderen Bewerbern kommt es auf eine gültige Berechtigung für das jeweilige Land und die konkrete Tätigkeit an. Wir prüfen die Arbeitsberechtigung vor der Vorstellung."
    ],
    [
     "Müssen wir eine Unterkunft anbieten?",
-    "In der Saisonhotellerie wird Personalunterkunft meist erwartet und erhöht die Chance auf gute Bewerber deutlich. Sagen Sie uns einfach offen, was Sie anbieten – klare Konditionen sind wichtiger als perfekte."
+    "Eine Unterkunft ist keine Voraussetzung für die Zusammenarbeit. Bei Saisonstellen ist sie für viele Bewerber aber entscheidend. Geben Sie bitte an, ob es ein Einzel- oder Mehrbettzimmer ist, was es kostet, wie weit es vom Arbeitsplatz entfernt ist und ob Verpflegung angeboten wird."
    ]
   ],
   "cta": [
@@ -97,7 +102,8 @@
     "Über uns",
     "about"
    ]
-  ]
+  ],
+  "group": "employers"
  },
  "seasonal-hotel-jobs-austria": {
   "lang": "en",
@@ -108,8 +114,8 @@
   "image": "alpine-hotel-restaurant-service.webp",
   "image_alt": "Waitress setting tables in an Alpine hotel restaurant with mountain views",
   "cta_primary": [
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "roles_all": true,
   "sections": [
@@ -141,12 +147,12 @@
     "h2": "How it works",
     "steps": [
      [
-      "Fill in the questionnaire",
-      "It takes about 2 minutes. Tell us what you are looking for and when you can start."
+      "Choose a role",
+      "Pick a vacancy on our job portal, fill in the application and upload your current CV."
      ],
      [
-      "Let's talk",
-      "We call you, get to know you and answer your questions."
+      "We get in touch",
+      "If you’re shortlisted, we’ll usually contact you by email and then talk to you in person."
      ],
      [
       "We find your match",
@@ -161,31 +167,35 @@
   ],
   "faq": [
    [
-    "Do I have to pay anything?",
-    "No. Our service is free for candidates – the employer pays for the recruitment."
+    "Do I pay a recruitment fee?",
+    "No. Our service is free for candidates. The employer pays the recruitment fee."
    ],
    [
-    "Is accommodation really free?",
-    "At most of the employers we work with, accommodation and meals are included. Exact conditions differ by employer and we always tell you before you decide."
+    "How do I apply, and when will I hear back?",
+    "Choose a role on our job portal, fill in the application and upload your current CV. If there’s no suitable vacancy, you can register for our Talent Pool. If you’re shortlisted, we’ll usually contact you by email. We don’t take applications via WhatsApp, email or phone. We sometimes use WhatsApp later for quick coordination."
    ],
    [
-    "Can I work in Austria without speaking German?",
-    "For some positions in the kitchen or housekeeping, basic German and English are enough. For service and reception, German is usually required. The better your German, the better the offers."
+    "Do I need German and the right to work?",
+    "It depends on the job. Some kitchen and housekeeping roles accept English alone. Guest-facing jobs in service and reception usually require German. Check the individual listing. You must have the right to work in the country where the job is based."
    ],
    [
-    "How much can I earn?",
-    "Net monthly salaries range roughly from €1,300 for kitchen helpers to €3,500 for experienced chefs, plus tips. See the overview above and our salary guide for details."
+    "What can I earn, and is accommodation free?",
+    "Pay depends on the position, your experience and the working hours. Check whether the quoted figure is gross or net. Accommodation may be free, charged or not provided. We’ll clarify the room and meal arrangements before you decide. Tips aren’t guaranteed."
    ],
    [
-    "When should I apply?",
-    "For the winter season ideally from late summer, for the summer season from early spring. Last-minute positions also come up, so it's worth applying at any time."
+    "Can we apply as a couple?",
+    "Yes. Apply separately and tell us you’re looking for work together. It depends on whether the employer has two suitable openings and, if needed, accommodation for both of you."
+   ],
+   [
+    "When should I apply for a season?",
+    "For winter, start looking in late summer. For summer, start in spring. Last-minute openings come up too, so it’s worth checking the job portal year-round."
    ]
   ],
   "cta": [
    "Ready for your next season?",
-   "Fill in our 2-minute questionnaire and we will send you offers that match your experience.",
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Choose a role on our job portal and apply directly. No suitable vacancy right now? Register for our Talent Pool.",
+   "Browse current jobs",
+   "jobs"
   ],
   "related": [
    [
@@ -220,8 +230,8 @@
   "image": "waiter-hotel-restaurant.webp",
   "image_alt": "Waiter serving guests in a hotel restaurant",
   "cta_primary": [
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "dept": "service",
   "sections": [
@@ -258,8 +268,8 @@
   "cta": [
    "Looking for a service job this season?",
    "Fill in our 2-minute questionnaire and we will send you matching waiter and bar offers.",
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "related": [
    [
@@ -282,8 +292,8 @@
   "image": "chef-hotel-kitchen.webp",
   "image_alt": "Chef cooking in a hotel kitchen",
   "cta_primary": [
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "dept": "kitchen",
   "sections": [
@@ -320,8 +330,8 @@
   "cta": [
    "Looking for a kitchen job this season?",
    "Fill in our 2-minute questionnaire and we will send you matching offers.",
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "related": [
    [
@@ -344,8 +354,8 @@
   "image": "receptionist-hotel-front-desk.webp",
   "image_alt": "Receptionist welcoming guests at a hotel front desk",
   "cta_primary": [
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "dept": "reception",
   "sections": [
@@ -382,8 +392,8 @@
   "cta": [
    "Looking for a reception job this season?",
    "Fill in our 2-minute questionnaire and we will send you matching offers.",
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "related": [
    [
@@ -406,8 +416,8 @@
   "image": "housekeeper-hotel-room.webp",
   "image_alt": "Housekeeper preparing a hotel room",
   "cta_primary": [
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "dept": "housekeeping",
   "sections": [
@@ -444,8 +454,8 @@
   "cta": [
    "Looking for a housekeeping job this season?",
    "Fill in our 2-minute questionnaire and we will send you matching offers.",
-   "Fill in the questionnaire",
-   "talent_pool"
+   "Browse current jobs",
+   "jobs"
   ],
   "related": [
    [
@@ -469,8 +479,8 @@
   "image": "alpine-hotel-restaurant-service.webp",
   "image_alt": "Servicekraft deckt Tische in einem Alpenhotel mit Bergblick",
   "cta_primary": [
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "roles_all": true,
   "sections": [
@@ -502,12 +512,12 @@
     "h2": "So funktioniert es",
     "steps": [
      [
-      "Fragebogen ausfüllen",
-      "Dauert etwa 2 Minuten. Sag uns, was du suchst und ab wann du verfügbar bist."
+      "Stelle wählen",
+      "Wähle eine Stelle in unserem Jobportal, fülle die Bewerbung aus und lade deinen aktuellen Lebenslauf hoch."
      ],
      [
-      "Wir sprechen",
-      "Wir rufen dich an, lernen dich kennen und beantworten deine Fragen."
+      "Wir melden uns",
+      "Wenn du in die engere Auswahl kommst, melden wir uns in der Regel per E-Mail und sprechen dann persönlich mit dir."
      ],
      [
       "Wir finden den passenden Job",
@@ -522,27 +532,35 @@
   ],
   "faq": [
    [
-    "Muss ich etwas bezahlen?",
-    "Nein. Für Bewerber ist unser Service kostenlos – die Vermittlung bezahlt der Arbeitgeber."
+    "Kostet mich die Vermittlung etwas?",
+    "Nein. Für Bewerber ist unser Service kostenlos. Der Arbeitgeber bezahlt die Vermittlung."
    ],
    [
-    "Ist die Unterkunft wirklich kostenlos?",
-    "Bei den meisten Arbeitgebern, mit denen wir arbeiten, sind Unterkunft und Verpflegung inklusive. Die genauen Bedingungen unterscheiden sich und wir sagen sie dir immer, bevor du dich entscheidest."
+    "Wie bewerbe ich mich und wann meldet ihr euch?",
+    "Wähle eine Stelle in unserem Jobportal, fülle die Bewerbung aus und lade deinen aktuellen Lebenslauf hoch. Ist keine passende Stelle dabei, kannst du dich für unseren Talent Pool registrieren. Wenn du in die engere Auswahl kommst, melden wir uns in der Regel per E-Mail. Bewerbungen nehmen wir nicht per WhatsApp, E-Mail oder Telefon an. WhatsApp nutzen wir manchmal später für kurze Absprachen."
    ],
    [
-    "Wie viel kann ich verdienen?",
-    "Die Netto-Monatsgehälter liegen ungefähr zwischen 1.300 € für Küchenhilfen und 3.500 € für erfahrene Köche, plus Trinkgeld. Details findest du in der Übersicht oben."
+    "Brauche ich Deutschkenntnisse und eine Arbeitsberechtigung?",
+    "Das hängt von der Stelle ab. In manchen Küchen oder im Housekeeping reicht Englisch. Im Service und an der Rezeption ist Deutsch meistens nötig. Schau auf die Anforderungen im konkreten Stellenangebot. Für den Arbeitsantritt brauchst du eine gültige Arbeitsberechtigung im jeweiligen Land."
    ],
    [
-    "Wann sollte ich mich bewerben?",
-    "Für die Wintersaison am besten ab dem Spätsommer, für die Sommersaison ab dem Frühjahr. Kurzfristige Stellen gibt es aber auch – eine Bewerbung lohnt sich jederzeit."
+    "Was verdiene ich und ist die Unterkunft kostenlos?",
+    "Das Gehalt hängt von der Stelle, deiner Erfahrung und der Arbeitszeit ab. Achte darauf, ob der Betrag brutto oder netto angegeben ist. Die Unterkunft kann kostenlos oder kostenpflichtig sein oder nicht angeboten werden. Die Bedingungen für Unterkunft und Verpflegung klären wir mit dir, bevor du dich entscheidest. Trinkgeld ist nicht garantiert."
+   ],
+   [
+    "Können wir uns als Paar bewerben?",
+    "Ja. Bewerbt euch bitte einzeln und gebt an, dass ihr gemeinsam eine Stelle sucht. Ob das klappt, hängt davon ab, ob der Betrieb zwei passende Stellen und bei Bedarf Unterkunft für euch beide anbieten kann."
+   ],
+   [
+    "Wann sollte ich mich für eine Saison bewerben?",
+    "Für den Winter am besten ab Spätsommer, für den Sommer ab Frühling. Kurzfristig werden immer wieder Stellen frei. Deshalb lohnt sich ein Blick ins Jobportal das ganze Jahr über."
    ]
   ],
   "cta": [
    "Bereit für die nächste Saison?",
-   "Füll unseren 2-Minuten-Fragebogen aus und wir schicken dir Angebote, die zu deiner Erfahrung passen.",
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Wähle eine Stelle in unserem Jobportal und bewirb dich direkt. Gerade nichts Passendes dabei? Registriere dich für unseren Talent Pool.",
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "related": [
    [
@@ -574,8 +592,8 @@
   "image": "waiter-hotel-restaurant.webp",
   "image_alt": "Kellner bedient Gäste im Hotelrestaurant",
   "cta_primary": [
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "sections": [
    {
@@ -611,8 +629,8 @@
   "cta": [
    "Suchst du einen Job im Service?",
    "Füll unseren 2-Minuten-Fragebogen aus und wir schicken dir passende Angebote.",
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "related": [
    [
@@ -632,8 +650,8 @@
   "image": "chef-hotel-kitchen.webp",
   "image_alt": "Koch bereitet Speisen in einer Hotelküche zu",
   "cta_primary": [
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "sections": [
    {
@@ -669,8 +687,8 @@
   "cta": [
    "Suchst du einen Job in der Küche?",
    "Füll unseren 2-Minuten-Fragebogen aus und wir schicken dir passende Angebote.",
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "related": [
    [
@@ -690,8 +708,8 @@
   "image": "receptionist-hotel-front-desk.webp",
   "image_alt": "Rezeptionistin begrüßt Gäste an der Hotelrezeption",
   "cta_primary": [
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "sections": [
    {
@@ -727,8 +745,8 @@
   "cta": [
    "Suchst du einen Job an der Rezeption?",
    "Füll unseren 2-Minuten-Fragebogen aus und wir schicken dir passende Angebote.",
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "related": [
    [
@@ -748,8 +766,8 @@
   "image": "housekeeper-hotel-room.webp",
   "image_alt": "Zimmermädchen bereitet ein Hotelzimmer vor",
   "cta_primary": [
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "sections": [
    {
@@ -785,13 +803,333 @@
   "cta": [
    "Suchst du einen Job im Housekeeping?",
    "Füll unseren 2-Minuten-Fragebogen aus und wir schicken dir passende Angebote.",
-   "Fragebogen ausfüllen",
-   "talent_pool"
+   "Offene Stellen ansehen",
+   "jobs"
   ],
   "related": [
    [
     "Alle Saisonjobs in Österreich",
     "saisonjobs-hotel-oesterreich"
+   ]
+  ]
+ },
+ "hotel-staffing-agency-austria": {
+  "lang": "en",
+  "group": "employers",
+  "title": "Hotel Staffing Agency in Austria | NorthPeak",
+  "desc": "Seasonal and permanent staff for hotels and restaurants in Tyrol, Salzburg and Vorarlberg: service, kitchen, reception, housekeeping. 14-day guarantee from start.",
+  "h1": "Hotel and restaurant staffing in Austria",
+  "lead": "We find seasonal and permanent staff for hotels and restaurants in Tyrol, Salzburg, Vorarlberg and across Austria – pre-selected, checked and matched to your business.",
+  "image": "hotel-managers-mountain-view.webp",
+  "image_alt": "Hotel managers discussing staff planning in front of snowy mountains",
+  "cta_primary": [
+   "Send a staffing request",
+   "request"
+  ],
+  "sections": [
+   {
+    "h2": "Roles we fill",
+    "bullets": [
+     "<strong>Service & bar:</strong> Chef de Rang, Commis de Rang, waiting staff, bartenders",
+     "<strong>Kitchen:</strong> Chef de Partie, Commis de Cuisine, Sous Chef, kitchen assistants",
+     "<strong>Reception & front office:</strong> receptionists, night audit, guest relations",
+     "<strong>Housekeeping & maintenance:</strong> room attendants, cleaning staff, hotel technicians",
+     "<strong>Management:</strong> heads of department and selected leadership roles"
+    ]
+   },
+   {
+    "h2": "Where our candidates come from",
+    "paras": [
+     "Our database holds more than 1,200 candidates from across the EU – from motivated newcomers to experienced seasonal workers.",
+     "We place EU citizens and applicants with a valid right to work. We check languages, experience and availability before every introduction."
+    ]
+   },
+   {
+    "h2": "How it works",
+    "steps": [
+     [
+      "Request",
+      "Tell us about the role, dates and terms in the staffing request form."
+     ],
+     [
+      "Pre-selection",
+      "We speak to suitable candidates in person and check experience, languages, interest in the offer and availability."
+     ],
+     [
+      "Shortlist",
+      "You receive a shortlist – three good profiles rather than fifty unchecked ones."
+     ],
+     [
+      "Decision and start",
+      "You make the final decision and sign the employment contract directly with the candidate. We stay in touch until the first day of work."
+     ]
+    ]
+   },
+   {
+    "h2": "Terms",
+    "bullets": [
+     "Placement fee per hire, agreed upfront – price on request",
+     "Invoice issued on the candidate’s actual first day of work, normally with 14 days to pay",
+     "If the candidate never starts, we do not invoice",
+     "14-calendar-day guarantee from the start date: if employment ends during that period and the guarantee terms are met, we look for one replacement at no additional placement fee",
+     "More than 15 years of hands-on experience in hotels and restaurants"
+    ]
+   }
+  ],
+  "cta": [
+   "Open positions for next season?",
+   "Send us a no-obligation staffing request and we’ll get back to you personally with suitable candidates.",
+   "Send a staffing request",
+   "request"
+  ],
+  "related": [
+   [
+    "Staff shortage in hospitality: what really helps",
+    "/staff-shortage-in-hospitality-why-good-employees-are-not-the-real-problem"
+   ],
+   [
+    "About us",
+    "about"
+   ]
+  ],
+  "faq": [
+   [
+    "How quickly can you introduce candidates?",
+    "It depends on the role, the languages needed and the start date. If someone drops out at short notice, tell us when you need cover. We call suitable candidates directly to check who can actually get there in time."
+   ],
+   [
+    "How does it work, and what do you check?",
+    "Tell us about the role, dates and terms in the staffing request form. We speak to suitable candidates and check their relevant experience, the languages needed for the role, interest in the offer and availability. We share a shortlist, and you make the final decision. The employment contract is directly between you and the candidate."
+   ],
+   [
+    "What does recruitment cost, and when do you invoice?",
+    "We agree the placement fee per hire upfront. We issue the invoice on the candidate’s actual first day of work, normally with 14 days to pay. If the candidate never starts, we do not invoice for that placement."
+   ],
+   [
+    "What if someone leaves shortly after starting?",
+    "The guarantee runs for 14 calendar days from the actual start date. If employment ends during that period and the agreed guarantee terms are met, we look for one replacement at no additional placement fee. See our terms for details."
+   ],
+   [
+    "How do you check the right to work?",
+    "EU citizens do not need a separate work permit in Austria. For other applicants, the right to work must cover the country and the specific role. We check work eligibility before introducing a candidate."
+   ],
+   [
+    "Do we have to provide accommodation?",
+    "No, but it can make a real difference for seasonal roles. Tell us whether the room is private or shared, what it costs, how far it is from work and whether meals are provided."
+   ]
+  ]
+ },
+ "nabor-personalu-hotely-rakousko": {
+  "lang": "cs",
+  "group": "employers",
+  "title": "Nábor personálu pro hotely v Rakousku | NorthPeak",
+  "desc": "Sezónní i stálý personál pro hotely a restaurace v Tyrolsku, Salcbursku a Vorarlbersku: obsluha, kuchyně, recepce, housekeeping. Garance 14 dní od nástupu.",
+  "h1": "Nábor personálu pro hotely a restaurace v Rakousku",
+  "lead": "Hledáme sezónní i stálé zaměstnance pro hotely a restaurace v Tyrolsku, Salcbursku, Vorarlbersku a v celém Rakousku – předvybrané, prověřené a vhodné pro váš provoz.",
+  "image": "hotel-managers-mountain-view.webp",
+  "image_alt": "Manažeři hotelu plánují personál na pozadí zasněžených hor",
+  "cta_primary": [
+   "Poptat personál",
+   "request"
+  ],
+  "sections": [
+   {
+    "h2": "Jaké pozice obsazujeme",
+    "bullets": [
+     "<strong>Obsluha a bar:</strong> Chef de Rang, Commis de Rang, číšníci a servírky, barmani",
+     "<strong>Kuchyně:</strong> Chef de Partie, Commis de Cuisine, Sous Chef, pomocní kuchaři",
+     "<strong>Recepce a front office:</strong> recepční, noční audit, guest relations",
+     "<strong>Housekeeping a technika:</strong> pokojské, úklid, údržba",
+     "<strong>Management:</strong> vedoucí úseků a vybrané řídicí pozice"
+    ]
+   },
+   {
+    "h2": "Odkud jsou naši kandidáti",
+    "paras": [
+     "V naší databázi je více než 1 200 uchazečů z celé EU – od motivovaných začátečníků po zkušené sezónní pracovníky.",
+     "Zprostředkováváme občany EU a uchazeče s platným oprávněním k práci. Jazyky, praxi a dostupnost ověřujeme před každým představením."
+    ]
+   },
+   {
+    "h2": "Jak spolupráce probíhá",
+    "steps": [
+     [
+      "Poptávka",
+      "Ve formuláři nám pošlete pozici, termín a podmínky."
+     ],
+     [
+      "Předvýběr",
+      "S vhodnými lidmi mluvíme osobně a ověřujeme praxi, jazyk, zájem o nabídku a dostupnost."
+     ],
+     [
+      "Profily",
+      "Pošleme vám předvybrané profily – raději tři dobré než padesát neověřených."
+     ],
+     [
+      "Rozhodnutí a nástup",
+      "Finální výběr je na vás a pracovní smlouvu uzavíráte přímo s kandidátem. Jsme s ním v kontaktu až do prvního pracovního dne."
+     ]
+    ]
+   },
+   {
+    "h2": "Podmínky",
+    "bullets": [
+     "Odměna za každého umístěného kandidáta, domluvená předem – cena na dotaz",
+     "Fakturu vystavujeme v den skutečného nástupu, standardně se splatností 14 dní",
+     "Pokud kandidát vůbec nenastoupí, nefakturujeme",
+     "Garance 14 kalendářních dní od nástupu: pokud pracovní poměr v této době skončí a jsou splněny podmínky garance, hledáme jednu náhradu bez dalšího poplatku",
+     "Více než 15 let vlastní praxe v hotelnictví a gastronomii"
+    ]
+   }
+  ],
+  "cta": [
+   "Hledáte personál na příští sezónu?",
+   "Pošlete nám nezávaznou poptávku a ozveme se vám osobně s vhodnými kandidáty.",
+   "Poptat personál",
+   "request"
+  ],
+  "related": [
+   [
+    "O nás",
+    "about"
+   ],
+   [
+    "Kontakt",
+    "contact"
+   ]
+  ],
+  "faq": [
+   [
+    "Jak rychle nám představíte kandidáty?",
+    "Záleží na pozici, požadovaných jazycích a termínu nástupu. Když vám někdo vypadne na poslední chvíli, napište do formuláře, od kdy ho potřebujete. Vhodným kandidátům voláme přímo a nejdřív ověřujeme, kdo opravdu může přijet."
+   ],
+   [
+    "Jak spolupráce probíhá a co ověřujete?",
+    "Ve formuláři nám pošlete pozici, termín a podmínky. S vhodnými lidmi mluvíme osobně a ověřujeme praxi, jazyk potřebný pro práci, zájem o konkrétní nabídku a dostupnost. Pošleme vám předvybrané profily, finální výběr je na vás. Pracovní smlouvu uzavíráte přímo s kandidátem."
+   ],
+   [
+    "Kolik stojí zprostředkování a kdy fakturujete?",
+    "Odměnu za každého umístěného kandidáta si domluvíme předem. Fakturu vystavujeme v den skutečného nástupu, standardně se splatností 14 dní. Pokud kandidát vůbec nenastoupí, za jeho umístění nefakturujeme."
+   ],
+   [
+    "Co když kandidát brzy skončí?",
+    "Od skutečného nástupu běží 14 kalendářních dní garance. Pokud pracovní poměr v této době skončí a jsou splněny sjednané podmínky garance, hledáme jednu náhradu bez dalšího poplatku za zprostředkování. Podrobnosti jsou v obchodních podmínkách."
+   ],
+   [
+    "Jak řešíte pracovní oprávnění?",
+    "V Rakousku občané EU nepotřebují samostatné pracovní povolení. U ostatních uchazečů je rozhodující platné oprávnění pro zemi a konkrétní práci. Pracovní oprávnění si ověřujeme před představením kandidáta."
+   ],
+   [
+    "Musíme nabídnout ubytování?",
+    "Není to podmínka spolupráce. U sezonních míst ale dostupné ubytování často rozhoduje. Do poptávky prosím napište, jestli jde o vlastní nebo sdílený pokoj, kolik stojí, jak daleko je od práce a jak je to se stravou."
+   ]
+  ]
+ },
+ "sezonni-prace-hotel-rakousko": {
+  "lang": "cs",
+  "group": "hub",
+  "title": "Sezónní práce v hotelu v Rakousku s ubytováním",
+  "desc": "Sezónní práce v hotelnictví a gastronomii v Rakousku: číšník, kuchař, recepční, housekeeping. Platy, požadavky a jak se přihlásit.",
+  "h1": "Sezónní práce v hotelu v Rakousku – s ubytováním",
+  "lead": "Odpracujte zimní nebo letní sezónu v rakouském hotelu či restauraci – často s ubytováním a stravou, se spropitným navíc k platu a bez poplatků pro uchazeče.",
+  "image": "alpine-hotel-restaurant-service.webp",
+  "image_alt": "Servírka prostírá stoly v alpském hotelu s výhledem na hory",
+  "cta_primary": [
+   "Zobrazit volná místa",
+   "jobs"
+  ],
+  "roles_all": true,
+  "sections": [
+   {
+    "h2": "Proč jet na sezónu do Rakouska",
+    "bullets": [
+     "U většiny zaměstnavatelů ubytování a strava – vaše životní náklady zůstanou nízké",
+     "Spropitné navíc k platu, hlavně v obsluze a na baru",
+     "Možné vrácení daně po sezóně a příspěvky zaměstnavatele navíc (Vorsorgekasse)",
+     "Lyžařská střediska a jezera přímo za dveřmi – sezóna je i zážitek"
+    ]
+   },
+   {
+    "h2": "Kdy jsou sezóny",
+    "paras": [
+     "Zimní sezóna v rakouských lyžařských střediscích trvá obvykle od prosince do dubna, letní od května do října. Přesný začátek záleží na zaměstnavateli a regionu – mnoho hotelů nabírá několik měsíců dopředu, proto se vyplatí hlásit se včas."
+    ]
+   },
+   {
+    "h2": "Co potřebujete",
+    "bullets": [
+     "Občanství EU nebo platné oprávnění k práci",
+     "Němčina hodně pomůže – na některá místa v kuchyni a housekeepingu stačí angličtina",
+     "Praxe v gastronomii je výhodou, ale ne vždy podmínkou",
+     "Ochotu odpracovat celou sezónu"
+    ]
+   },
+   {
+    "h2": "Jak to funguje",
+    "steps": [
+     [
+      "Vyberte pozici",
+      "Vyberte si pozici na našem pracovním portálu, vyplňte přihlášku a nahrajte aktuální CV."
+     ],
+     [
+      "Ozveme se",
+      "Když vás vybereme do dalšího kola, ozveme se zpravidla e-mailem a pak si spolu promluvíme."
+     ],
+     [
+      "Najdeme vám shodu",
+      "Představíme vás hotelům a restauracím, které odpovídají vašim zkušenostem a očekáváním."
+     ],
+     [
+      "Začněte sezónu",
+      "Pomůžeme se smlouvou a jsme s vámi v kontaktu po celou sezónu."
+     ]
+    ]
+   }
+  ],
+  "cta": [
+   "Připraveni na další sezónu?",
+   "Vyberte si pozici na našem pracovním portálu a přihlaste se přímo. Teď nic vhodného? Zaregistrujte se do Talent Poolu.",
+   "Zobrazit volná místa",
+   "jobs"
+  ],
+  "related": [
+   [
+    "Plat v Rakousku v hotelnictví",
+    "/plat-v-rakousku-v-hotelnictvi-kolik-si-opravdu-vydelate"
+   ],
+   [
+    "Rakousko, nebo Švýcarsko?",
+    "/rakousko-nebo-svycarsko-plat-dane-zivot-a-realita-sezonni-prace"
+   ],
+   [
+    "Vytvořit CV",
+    "build-your-cv"
+   ]
+  ],
+  "faq": [
+   [
+    "Platím za zprostředkování?",
+    "Ne, pro uchazeče je naše služba zdarma. Zprostředkování platí zaměstnavatel."
+   ],
+   [
+    "Jak se přihlásím a kdy se ozvete?",
+    "Vyberte si pozici na našem pracovním portálu, vyplňte přihlášku a nahrajte aktuální CV. Pokud pro vás nemáme vhodnou nabídku, můžete se zaregistrovat do Talent Poolu. Když vás vybereme do dalšího kola, ozveme se zpravidla e-mailem. Přihlášky nepřijímáme přes WhatsApp, e-mail ani po telefonu. WhatsApp někdy používáme až později pro rychlou domluvu."
+   ],
+   [
+    "Musím mluvit německy a mít pracovní oprávnění?",
+    "Záleží na pozici. V některých kuchyních nebo v housekeepingu stačí angličtina, v obsluze a na recepci je obvykle potřeba němčina. Vždy se řiďte konkrétní nabídkou. Pro nástup musíte mít oprávnění pracovat v dané zemi."
+   ],
+   [
+    "Kolik si vydělám a je ubytování zdarma?",
+    "Mzda závisí na pozici, praxi a rozvrhu směn. Vždy si ověřte, zda je uvedená částka čistá, nebo hrubá. Ubytování může být zdarma, za poplatek nebo nemusí být k dispozici. Podmínky ubytování a stravy si s vámi upřesníme před rozhodnutím. Spropitné není garantované."
+   ],
+   [
+    "Můžeme se hlásit jako pár?",
+    "Ano. Každý vyplňte vlastní přihlášku a uveďte, že hledáte práci společně. Záleží na tom, zda má zaměstnavatel dvě vhodná místa a případně ubytování pro oba."
+   ],
+   [
+    "Kdy se mám hlásit na sezonu?",
+    "Na zimní sezonu ideálně od konce léta, na letní od jara. Místa se uvolňují i na poslední chvíli, takže má smysl sledovat aktuální nabídky celý rok."
    ]
   ]
  }

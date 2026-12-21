@@ -168,7 +168,7 @@
    "steps": [
     [
      "Odešlete svou žádost",
-     "Vyplňte náš formulář nebo nám pošlete životopis – ukažte nám, kdo jste, co hledáte a kde se chcete rozvíjet."
+     "Vyberte si pozici na našem pracovním portálu, vyplňte přihlášku a nahrajte aktuální CV."
     ],
     [
      "Pojďme si promluvit!",
@@ -232,7 +232,8 @@
    "rev_count": "9 recenzí",
    "rev_all": "Všechny recenze",
    "rev_hotel": "Hotel",
-   "rev_candidate": "Kandidát/ka"
+   "rev_candidate": "Kandidát/ka",
+   "more": "Více o náboru personálu"
   },
   "cv": {
    "badge": "Zcela zdarma pro kandidáty",
@@ -346,7 +347,7 @@
    "steps": [
     [
      "Send your application",
-     "Fill in our form or send us your CV – show us who you are, what you're looking for and where you want to grow."
+     "Choose a role on our job portal, fill in the application and upload your current CV."
     ],
     [
      "Let's talk!",
@@ -410,7 +411,8 @@
    "rev_count": "9 reviews",
    "rev_all": "All reviews",
    "rev_hotel": "Hotel",
-   "rev_candidate": "Candidate"
+   "rev_candidate": "Candidate",
+   "more": "More about hotel staffing"
   },
   "cv": {
    "badge": "Completely free for candidates",
@@ -525,7 +527,7 @@
    "steps": [
     [
      "Bewerbung senden",
-     "Fülle unser Formular aus oder sende uns deinen Lebenslauf – zeig uns, wer du bist, was du suchst und wo du dich weiterentwickeln möchtest."
+     "Wähle eine Stelle in unserem Jobportal, fülle die Bewerbung aus und lade deinen aktuellen Lebenslauf hoch."
     ],
     [
      "Lass uns sprechen!",
@@ -589,7 +591,8 @@
    "rev_count": "9 Bewertungen",
    "rev_all": "Alle Bewertungen",
    "rev_hotel": "Hotel",
-   "rev_candidate": "Bewerber/in"
+   "rev_candidate": "Bewerber/in",
+   "more": "Mehr zur Personalvermittlung"
   },
   "cv": {
    "badge": "Für Bewerber komplett kostenlos",
