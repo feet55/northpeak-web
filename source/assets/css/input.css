@@ -49,10 +49,10 @@
 
   /* header */
   .site-header { @apply sticky top-0 z-50 border-b border-navy/5; background: rgba(247,246,242,.85); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-  .main-nav { @apply hidden items-center gap-1 lg:ml-6 lg:flex; }
-  .main-nav > a { @apply rounded-full px-3 py-2 text-[0.92rem] font-medium text-navy/80 hover:bg-navy/5 hover:text-navy; }
+  .main-nav { @apply hidden items-center gap-1 xl:ml-6 xl:flex; }
+  .main-nav > a { @apply rounded-full px-3 py-2 text-[0.92rem] font-medium whitespace-nowrap text-navy/80 hover:bg-navy/5 hover:text-navy; }
   .main-nav > a[aria-current] { @apply text-copper; }
-  .main-nav.open { @apply absolute inset-x-0 top-[72px] flex flex-col items-stretch gap-1 border-b border-navy/10 bg-alabaster p-4 shadow-elevated lg:static lg:flex-row lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none; }
+  .main-nav.open { @apply absolute inset-x-0 top-[72px] flex flex-col items-stretch gap-1 border-b border-navy/10 bg-alabaster p-4 shadow-elevated xl:static xl:flex-row xl:border-0 xl:bg-transparent xl:p-0 xl:shadow-none; }
   .main-nav.open > a { @apply rounded-xl px-4 py-3 text-base; }
   .lang-pill { @apply flex items-center rounded-full border border-borderSubtle bg-white p-1 text-xs font-bold shadow-card; }
   .lang-pill a { @apply rounded-full px-2.5 py-1.5 text-slateMuted hover:text-navy sm:px-3; }
@@ -265,4 +265,11 @@
     .jobs-hero .lead { color: rgba(255,255,255,.88) !important; }
     .jobs-sec { margin-top: -3.5rem; padding-top: 0 !important; position: relative; }
   }
+}
+
+@layer components {
+  /* Kontakt: dvě stejně vysoké karty, tlačítka zarovnaná vlevo a ve stejné výšce */
+  .sec .contact-card { @apply flex flex-col rounded-3xl border border-borderSubtle bg-white p-7 shadow-soft sm:p-9; align-self: stretch; }
+  .sec .contact-card .btns { @apply mb-0 mt-auto flex flex-col items-start gap-4 pt-4 text-left; }
+  #faq { scroll-margin-top: 72px; }
 }

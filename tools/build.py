@@ -233,7 +233,7 @@ def landing_body(key):
             body += '<ol class="land-steps">' + ''.join(f'<li><strong>{esc(a)}</strong><span>{esc(b)}</span></li>' for a, b in sec['steps']) + '</ol>'
         out.append(f'<section class="sec"><div class="wrap"><h2>{esc(sec["h2"])}</h2>{body}</div></section>')
     faq_h = {'en': 'Frequently asked questions', 'de': 'Häufige Fragen', 'cs': 'Časté dotazy'}[lang]
-    out.append(f'<section class="sec"><div class="wrap"><h2>{faq_h}</h2><div class="faq">' +
+    out.append(f'<section class="sec" id="faq"><div class="wrap"><h2>{faq_h}</h2><div class="faq">' +
                ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in d['faq']) + '</div></div></section>')
     ch, cp, cb, ct = d['cta']
     out.append(f'<section class="sec"><div class="wrap"><div class="post-cta"><h2>{esc(ch)}</h2><p>{esc(cp)}</p>'

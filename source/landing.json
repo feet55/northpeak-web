@@ -1,10 +1,10 @@
 {
  "personalvermittlung-hotellerie-oesterreich": {
   "lang": "de",
-  "title": "Personalvermittlung Hotellerie Österreich | NorthPeak",
-  "desc": "Saisonpersonal für Hotels und Restaurants in Tirol, Salzburg und Vorarlberg: Service, Küche, Rezeption, Housekeeping. Geprüfte Kandidaten, 14 Tage Garantie ab Arbeitsantritt.",
-  "h1": "Personalvermittlung für Hotellerie und Gastronomie in Österreich",
-  "lead": "Wir finden Saisonpersonal und feste Mitarbeitende für Hotels und Restaurants in Tirol, Salzburg, Vorarlberg und ganz Österreich – vorausgewählt, geprüft und passend zu Ihrem Betrieb.",
+  "title": "Personalvermittlung Hotellerie in Europa | NorthPeak",
+  "desc": "Saison- und Stammpersonal für Hotels und Restaurants in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen. 14 Tage Garantie ab Arbeitsantritt.",
+  "h1": "Personalvermittlung für Hotellerie und Gastronomie in Europa",
+  "lead": "Wir finden Saisonpersonal und feste Mitarbeitende für Hotels, Restaurants und Flusskreuzfahrtschiffe in Österreich, Deutschland, den Niederlanden und weiteren Ländern Europas – vorausgewählt, geprüft und passend zu Ihrem Betrieb.",
   "image": "hotel-managers-mountain-view.webp",
   "image_alt": "Hotelmanager besprechen Personalplanung vor verschneiten Bergen",
   "cta_primary": [
@@ -107,10 +107,10 @@
  },
  "seasonal-hotel-jobs-austria": {
   "lang": "en",
-  "title": "Seasonal Hotel Jobs in Austria with Accommodation",
-  "desc": "Seasonal hospitality jobs in Austria with free accommodation and meals: waiter, chef, receptionist, housekeeping. Net salaries, requirements and how to apply.",
-  "h1": "Seasonal hotel jobs in Austria with accommodation",
-  "lead": "Work a winter or summer season in an Austrian hotel or restaurant – with free accommodation and meals, tips on top of your salary and no fees for candidates.",
+  "title": "Seasonal Hotel Jobs in Europe with Accommodation",
+  "desc": "Seasonal hospitality jobs in Austria, Germany, the Netherlands and on river cruise ships: waiter, chef, receptionist, housekeeping. Salaries and how to apply.",
+  "h1": "Seasonal hotel and restaurant jobs in Europe",
+  "lead": "Work a winter or summer season in a hotel, restaurant or on a river cruise ship in Austria, Germany, the Netherlands and other European countries – often with accommodation and meals, and no fees for candidates.",
   "image": "alpine-hotel-restaurant-service.webp",
   "image_alt": "Waitress setting tables in an Alpine hotel restaurant with mountain views",
   "cta_primary": [
@@ -120,18 +120,18 @@
   "roles_all": true,
   "sections": [
    {
-    "h2": "Why work a season in Austria",
+    "h2": "Why work a season abroad",
     "bullets": [
-     "Free accommodation and meals at most employers – your living costs stay very low",
+     "Accommodation and meals with many employers – check the terms in each listing",
      "Tips on top of your salary, especially in service and bar",
-     "Possible tax refund after a seasonal job and extra employer contributions (Vorsorgekasse)",
-     "Ski resorts and lakes on your doorstep – the season is also an experience"
+     "In Austria: possible tax refund after a seasonal job and extra employer contributions (Vorsorgekasse)",
+     "Mountains, lakes, cities or river cruises – the season is also an experience"
     ]
    },
    {
     "h2": "When the seasons are",
     "paras": [
-     "The winter season in Austrian ski resorts usually runs from December to April, the summer season from May to October. Exact start dates depend on the employer and the region – many hotels hire several months in advance, so it pays to apply early."
+     "In Alpine ski resorts, the winter season usually runs from December to April and the summer season from May to October. Exact start dates depend on the country, employer and region – many hotels hire several months in advance, so it pays to apply early."
     ]
    },
    {
@@ -273,7 +273,7 @@
   ],
   "related": [
    [
-    "All seasonal jobs in Austria",
+    "All seasonal jobs",
     "seasonal-hotel-jobs-austria"
    ],
    [
@@ -335,7 +335,7 @@
   ],
   "related": [
    [
-    "All seasonal jobs in Austria",
+    "All seasonal jobs",
     "seasonal-hotel-jobs-austria"
    ],
    [
@@ -397,7 +397,7 @@
   ],
   "related": [
    [
-    "All seasonal jobs in Austria",
+    "All seasonal jobs",
     "seasonal-hotel-jobs-austria"
    ],
    [
@@ -459,7 +459,7 @@
   ],
   "related": [
    [
-    "All seasonal jobs in Austria",
+    "All seasonal jobs",
     "seasonal-hotel-jobs-austria"
    ],
    [
@@ -472,10 +472,10 @@
  "saisonjobs-hotel-oesterreich": {
   "lang": "de",
   "group": "hub",
-  "title": "Saisonjobs im Hotel in Österreich mit Unterkunft",
-  "desc": "Saisonjobs in Hotellerie und Gastronomie in Österreich mit Unterkunft und Verpflegung: Service, Küche, Rezeption, Housekeeping. Gehälter und Bewerbung.",
-  "h1": "Saisonjobs im Hotel in Österreich – mit Unterkunft",
-  "lead": "Arbeite eine Winter- oder Sommersaison in einem österreichischen Hotel oder Restaurant – mit kostenloser Unterkunft und Verpflegung, Trinkgeld zusätzlich zum Gehalt und ohne Gebühren für Bewerber.",
+  "title": "Saisonjobs im Hotel in Europa mit Unterkunft | NorthPeak",
+  "desc": "Saisonjobs in Hotellerie und Gastronomie in Österreich, Deutschland, den Niederlanden und auf Flusskreuzfahrtschiffen: Service, Küche, Rezeption, Housekeeping.",
+  "h1": "Saisonjobs in Hotels und Restaurants in Europa",
+  "lead": "Arbeite eine Winter- oder Sommersaison im Hotel, Restaurant oder auf einem Flusskreuzfahrtschiff in Österreich, Deutschland, den Niederlanden und weiteren Ländern Europas – oft mit Unterkunft und Verpflegung und ohne Gebühren für Bewerber.",
   "image": "alpine-hotel-restaurant-service.webp",
   "image_alt": "Servicekraft deckt Tische in einem Alpenhotel mit Bergblick",
   "cta_primary": [
@@ -485,18 +485,18 @@
   "roles_all": true,
   "sections": [
    {
-    "h2": "Warum eine Saison in Österreich",
+    "h2": "Warum eine Saison im Ausland",
     "bullets": [
-     "Kostenlose Unterkunft und Verpflegung bei den meisten Arbeitgebern – deine Lebenshaltungskosten bleiben sehr niedrig",
+     "Unterkunft und Verpflegung bei vielen Arbeitgebern – die Bedingungen stehen im jeweiligen Stellenangebot",
      "Trinkgeld zusätzlich zum Gehalt, vor allem in Service und Bar",
-     "Mögliche Steuerrückerstattung nach einem Saisonjob und zusätzliche Arbeitgeberbeiträge (Vorsorgekasse)",
-     "Skigebiete und Seen direkt vor der Tür – die Saison ist auch ein Erlebnis"
+     "In Österreich zusätzlich: mögliche Steuerrückerstattung nach einem Saisonjob und Arbeitgeberbeiträge (Vorsorgekasse)",
+     "Berge, Seen, Städte oder Flusskreuzfahrt – die Saison ist auch ein Erlebnis"
     ]
    },
    {
     "h2": "Wann die Saisonen sind",
     "paras": [
-     "Die Wintersaison in österreichischen Skigebieten dauert meist von Dezember bis April, die Sommersaison von Mai bis Oktober. Der genaue Start hängt vom Arbeitgeber und der Region ab – viele Hotels stellen mehrere Monate im Voraus ein, deshalb lohnt sich eine frühe Bewerbung."
+     "In den alpinen Skigebieten dauert die Wintersaison meist von Dezember bis April, die Sommersaison von Mai bis Oktober. Der genaue Start hängt von Land, Arbeitgeber und Region ab – viele Hotels stellen mehrere Monate im Voraus ein, deshalb lohnt sich eine frühe Bewerbung."
     ]
    },
    {
@@ -634,7 +634,7 @@
   ],
   "related": [
    [
-    "Alle Saisonjobs in Österreich",
+    "Alle Saisonjobs",
     "saisonjobs-hotel-oesterreich"
    ]
   ]
@@ -692,7 +692,7 @@
   ],
   "related": [
    [
-    "Alle Saisonjobs in Österreich",
+    "Alle Saisonjobs",
     "saisonjobs-hotel-oesterreich"
    ]
   ]
@@ -750,7 +750,7 @@
   ],
   "related": [
    [
-    "Alle Saisonjobs in Österreich",
+    "Alle Saisonjobs",
     "saisonjobs-hotel-oesterreich"
    ]
   ]
@@ -808,7 +808,7 @@
   ],
   "related": [
    [
-    "Alle Saisonjobs in Österreich",
+    "Alle Saisonjobs",
     "saisonjobs-hotel-oesterreich"
    ]
   ]
@@ -816,10 +816,10 @@
  "hotel-staffing-agency-austria": {
   "lang": "en",
   "group": "employers",
-  "title": "Hotel Staffing Agency in Austria | NorthPeak",
-  "desc": "Seasonal and permanent staff for hotels and restaurants in Tyrol, Salzburg and Vorarlberg: service, kitchen, reception, housekeeping. 14-day guarantee from start.",
-  "h1": "Hotel and restaurant staffing in Austria",
-  "lead": "We find seasonal and permanent staff for hotels and restaurants in Tyrol, Salzburg, Vorarlberg and across Austria – pre-selected, checked and matched to your business.",
+  "title": "Hotel & Restaurant Staffing Agency in Europe | NorthPeak",
+  "desc": "Seasonal and permanent staff for hotels and restaurants in Austria, Germany, the Netherlands and on river cruise ships. 14-day guarantee from the start date.",
+  "h1": "Hotel and restaurant staffing across Europe",
+  "lead": "We find seasonal and permanent staff for hotels, restaurants and river cruise ships in Austria, Germany, the Netherlands and other European countries – pre-selected, checked and matched to your business.",
   "image": "hotel-managers-mountain-view.webp",
   "image_alt": "Hotel managers discussing staff planning in front of snowy mountains",
   "cta_primary": [
@@ -922,10 +922,10 @@
  "nabor-personalu-hotely-rakousko": {
   "lang": "cs",
   "group": "employers",
-  "title": "Nábor personálu pro hotely v Rakousku | NorthPeak",
-  "desc": "Sezónní i stálý personál pro hotely a restaurace v Tyrolsku, Salcbursku a Vorarlbersku: obsluha, kuchyně, recepce, housekeeping. Garance 14 dní od nástupu.",
-  "h1": "Nábor personálu pro hotely a restaurace v Rakousku",
-  "lead": "Hledáme sezónní i stálé zaměstnance pro hotely a restaurace v Tyrolsku, Salcbursku, Vorarlbersku a v celém Rakousku – předvybrané, prověřené a vhodné pro váš provoz.",
+  "title": "Nábor personálu pro hotely a restaurace v Evropě | NorthPeak",
+  "desc": "Sezónní i stálý personál pro hotely a restaurace v Rakousku, Německu, Nizozemsku a na říčních lodích: obsluha, kuchyně, recepce, housekeeping. Garance 14 dní od nástupu.",
+  "h1": "Nábor personálu pro hotely a restaurace v Evropě",
+  "lead": "Hledáme sezónní i stálé zaměstnance pro hotely, restaurace a říční lodě v Rakousku, Německu, Nizozemsku a dalších zemích Evropy – předvybrané, prověřené a vhodné pro váš provoz.",
   "image": "hotel-managers-mountain-view.webp",
   "image_alt": "Manažeři hotelu plánují personál na pozadí zasněžených hor",
   "cta_primary": [
@@ -1028,10 +1028,10 @@
  "sezonni-prace-hotel-rakousko": {
   "lang": "cs",
   "group": "hub",
-  "title": "Sezónní práce v hotelu v Rakousku s ubytováním",
-  "desc": "Sezónní práce v hotelnictví a gastronomii v Rakousku: číšník, kuchař, recepční, housekeeping. Platy, požadavky a jak se přihlásit.",
-  "h1": "Sezónní práce v hotelu v Rakousku – s ubytováním",
-  "lead": "Odpracujte zimní nebo letní sezónu v rakouském hotelu či restauraci – často s ubytováním a stravou, se spropitným navíc k platu a bez poplatků pro uchazeče.",
+  "title": "Sezónní práce v hotelu v Evropě s ubytováním | NorthPeak",
+  "desc": "Sezónní práce v hotelnictví a gastronomii v Rakousku, Německu, Nizozemsku a na říčních lodích: číšník, kuchař, recepční, housekeeping. Platy a jak se přihlásit.",
+  "h1": "Sezónní práce v hotelech a restauracích v Evropě",
+  "lead": "Odpracujte zimní nebo letní sezónu v hotelu, restauraci nebo na říční lodi v Rakousku, Německu, Nizozemsku a dalších zemích Evropy – často s ubytováním a stravou a bez poplatků pro uchazeče.",
   "image": "alpine-hotel-restaurant-service.webp",
   "image_alt": "Servírka prostírá stoly v alpském hotelu s výhledem na hory",
   "cta_primary": [
@@ -1041,18 +1041,18 @@
   "roles_all": true,
   "sections": [
    {
-    "h2": "Proč jet na sezónu do Rakouska",
+    "h2": "Proč jet na sezónu do zahraničí",
     "bullets": [
-     "U většiny zaměstnavatelů ubytování a strava – vaše životní náklady zůstanou nízké",
+     "Ubytování a strava u mnoha zaměstnavatelů – podmínky najdete u konkrétní nabídky",
      "Spropitné navíc k platu, hlavně v obsluze a na baru",
-     "Možné vrácení daně po sezóně a příspěvky zaměstnavatele navíc (Vorsorgekasse)",
-     "Lyžařská střediska a jezera přímo za dveřmi – sezóna je i zážitek"
+     "V Rakousku navíc možné vrácení daně po sezóně a příspěvky zaměstnavatele (Vorsorgekasse)",
+     "Hory, jezera, města i říční lodě – sezóna je i zážitek"
     ]
    },
    {
     "h2": "Kdy jsou sezóny",
     "paras": [
-     "Zimní sezóna v rakouských lyžařských střediscích trvá obvykle od prosince do dubna, letní od května do října. Přesný začátek záleží na zaměstnavateli a regionu – mnoho hotelů nabírá několik měsíců dopředu, proto se vyplatí hlásit se včas."
+     "V alpských lyžařských střediscích trvá zimní sezóna obvykle od prosince do dubna, letní od května do října. Přesný začátek záleží na zemi, zaměstnavateli a regionu – mnoho hotelů nabírá několik měsíců dopředu, proto se vyplatí hlásit se včas."
     ]
    },
    {

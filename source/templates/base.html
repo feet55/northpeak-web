@@ -40,7 +40,7 @@
     <nav class="main-nav" id="nav" aria-label="{{ t.menu }}">
       {% for k, label in nav %}<a href="{{ home }}#{{ k }}" data-anchor="{{ k }}">{{ label }}</a>
       {% endfor %}
-      <div class="mt-3 flex items-center gap-3 lg:hidden">
+      <div class="mt-3 flex items-center gap-3 xl:hidden">
         <a href="{{ link('jobs') }}" class="btn-copper w-full justify-center">{{ cta_jobs }}</a>
       </div>
     </nav>
@@ -48,8 +48,8 @@
       <div class="lang-pill" role="group" aria-label="Language">
         {% for l, href in switch %}<a href="{{ href }}" hreflang="{{ L[l].html_lang }}" lang="{{ L[l].html_lang }}" title="{{ L[l].lang_name }}"{% if l == lang %} aria-current="true"{% endif %}>{{ L[l].short }}</a>{% endfor %}
       </div>
-      <a href="{{ link('jobs') }}" class="btn-copper hidden lg:inline-flex">{{ cta_jobs }}</a>
-      <button class="burger lg:hidden" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{ t.menu }}">
+      <a href="{{ link('jobs') }}" class="btn-copper hidden whitespace-nowrap xl:inline-flex">{{ cta_jobs }}</a>
+      <button class="burger xl:hidden" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{ t.menu }}">
         <span></span><span></span><span></span>
       </button>
     </div>
